@@ -25,7 +25,7 @@
 
         <main>
           <section class="unit">
-            <div class="tool-panel tool-grid">
+            <div class="tool-panel tool-grid" id="panel">
               <label class="tool-field"
                 >科目
                 <select id="f-subj">
@@ -38,6 +38,9 @@
                     <option value="regulations">高業｜證券交易相關法規與實務</option>
                     <option value="investment">高業｜投資學</option>
                     <option value="finance">高業｜財務分析</option>
+                  </optgroup>
+                  <optgroup label="官方題庫">
+                    <option value="bank-investment">官方題庫｜投資學</option>
                   </optgroup>
                   <optgroup label="錯題">
                     <option value="wrong">錯題本（全部科目）</option>
@@ -53,7 +56,9 @@
                 <select id="f-n">
                   <option value="10">10 題</option>
                   <option value="20" selected>20 題</option>
+                  <option value="40">40 題</option>
                   <option value="50">50 題</option>
+                  <option value="60">60 題</option>
                   <option value="0">全部</option>
                 </select>
               </label>
@@ -61,7 +66,7 @@
                 >方式
                 <select id="f-mode">
                   <option value="practice">練習：作答後馬上對答案</option>
-                  <option value="exam">模擬考：每題 72 秒，交卷才對答案</option>
+                  <option value="exam">模擬考：每題 72 秒，各章平均抽題，交卷才對答案</option>
                 </select>
               </label>
               <label class="tool-check"
@@ -77,12 +82,22 @@
               <span id="status-text"></span>
               <span>
                 <span class="mono" id="timer"></span>
+                <button type="button" class="tool-btn ghost" id="reset">重新設定</button>
                 <button type="button" class="tool-btn" id="submit" hidden>
                   交卷
                 </button>
               </span>
             </div>
-            <div class="quiz" id="quiz"></div>
+            <div class="quiz quiz-single" id="quiz"></div>
+            <div class="quiz-nav" id="qnav" hidden>
+              <button type="button" class="tool-btn ghost" id="prev">← 上一題</button>
+              <span class="quiz-pos" id="pos"></span>
+              <button type="button" class="tool-btn" id="next">下一題 →</button>
+            </div>
+            <details class="quiz-map" id="qmap" hidden>
+              <summary>題號總覽（點數字跳題）</summary>
+              <div class="chips" id="chips"></div>
+            </details>
             <div id="result"></div>
           </section>
         </main>
@@ -98,6 +113,7 @@
           "inv-fin": ["/investment/", "/finance/"],
           investment: ["/investment/"],
           finance: ["/finance/"],
+          "bank-investment": ["/bank-investment/"],
         };
         var SEC_PER_Q = 72;
 
@@ -307,9 +323,70 @@
         }
 
         var state = null;
+        var cur = 0;
+        function allQs() {
+          return $("quiz").querySelectorAll(".q-item");
+        }
+        function show(i) {
+          var qs = allQs();
+          if (!qs.length) return;
+          cur = Math.max(0, Math.min(i, qs.length - 1));
+          qs.forEach(function (q, k) {
+            q.classList.toggle("current", k === cur);
+          });
+          $("pos").textContent = cur + 1 + " / " + qs.length;
+          $("prev").disabled = cur === 0;
+          $("next").disabled = cur === qs.length - 1;
+          updateChips();
+          var top = $("status").getBoundingClientRect().top + window.scrollY - 60;
+          window.scrollTo({ top: Math.max(top, 0), behavior: "smooth" });
+        }
+        function updateChips() {
+          var qs = allQs();
+          var chips = $("chips").children;
+          qs.forEach(function (q, k) {
+            var c = chips[k];
+            if (!c) return;
+            var cls = "chip";
+            if (q.classList.contains("answered"))
+              cls += q.querySelector(".opt.picked.right") ? " ok" : " bad";
+            else if (q.querySelector(".opt.picked")) cls += " done";
+            if (k === cur) cls += " cur";
+            c.className = cls;
+          });
+        }
+        // 各章平均抽題：每章先分到 floor(n/章數)，餘數隨機補給還有題的章
+        function pickBalanced(items, n) {
+          var by = {};
+          items.forEach(function (it) {
+            (by[it.ch.url] = by[it.ch.url] || []).push(it);
+          });
+          var keys = Object.keys(by);
+          if (keys.length < 2 || !n || n >= items.length) return shuffle(items.slice());
+          keys.forEach(function (k) {
+            shuffle(by[k]);
+          });
+          var out = [];
+          var base = Math.floor(n / keys.length);
+          keys.forEach(function (k) {
+            out = out.concat(by[k].splice(0, base));
+          });
+          var rest = shuffle(keys.filter(function (k) {
+            return by[k].length;
+          }));
+          while (out.length < n && rest.length) {
+            var k = rest.shift();
+            if (by[k].length) {
+              out.push(by[k].shift());
+              if (by[k].length) rest.push(k);
+            }
+          }
+          return shuffle(out);
+        }
 
         function updateStatus() {
           var qs = $("quiz").querySelectorAll(".q-item");
+          updateChips();
           var done, right;
           if (state.exam) {
             done = $("quiz").querySelectorAll(".opt.picked").length;
@@ -326,13 +403,18 @@
         }
 
         function start() {
-          var items = shuffle(filtered().slice());
           var n = parseInt($("f-n").value, 10);
-          if (n) items = items.slice(0, n);
+          var exam = $("f-mode").value === "exam";
+          var items;
+          if (exam && !$("f-ch").value) items = pickBalanced(filtered(), n);
+          else {
+            items = shuffle(filtered().slice());
+            if (n) items = items.slice(0, n);
+          }
           var quiz = $("quiz");
           quiz.innerHTML = "";
           $("result").innerHTML = "";
-          var exam = $("f-mode").value === "exam";
+          quiz.classList.add("quiz-single");
           quiz.classList.toggle("quiz-exam", exam);
           items.forEach(function (it, i) {
             var q = it.node.cloneNode(true);
@@ -341,16 +423,17 @@
               o.classList.remove("picked");
             });
             var qno = q.querySelector(".qno");
-            if (qno)
-              qno.textContent =
-                "第 " +
-                (i + 1) +
-                " 題 · " +
-                it.ch.subj +
-                " " +
-                it.ch.title +
-                " · " +
-                it.qno;
+            if (qno) {
+              qno.textContent = "";
+              var a = document.createElement("span");
+              a.className = "qn-idx";
+              a.textContent = "第 " + (i + 1) + " 題";
+              var b = document.createElement("span");
+              b.className = "qn-src";
+              b.textContent = it.ch.subj + " · " + it.ch.title + " · " + it.qno;
+              qno.appendChild(a);
+              qno.appendChild(b);
+            }
             quiz.appendChild(q);
           });
           state = {
@@ -371,8 +454,19 @@
               if (state.left <= 0) submitExam();
             }, 1000);
           }
+          $("chips").innerHTML = items
+            .map(function (_, k) {
+              return '<button type="button" class="chip" data-i="' + k + '">' + (k + 1) + "</button>";
+            })
+            .join("");
+          $("panel").hidden = true;
+          document.body.classList.add("quiz-running");
+          $("qnav").hidden = false;
+          $("qmap").hidden = false;
+          $("qmap").open = false;
+          cur = 0;
+          show(0);
           updateStatus();
-          $("status").scrollIntoView({ behavior: "smooth", block: "start" });
         }
 
         function submitExam() {
@@ -385,6 +479,7 @@
           quiz.classList.remove("quiz-exam");
           $("submit").hidden = true;
           showResult();
+          updateChips();
         }
 
         function showResult() {
@@ -408,7 +503,7 @@
               ? "（" + blank + " 題沒作答，考試時不倒扣，一定要猜）"
               : "") +
             '<span class="note">答錯的題目已收進錯題本，記得寫下「錯在哪個動作」。</span></div>' +
-            '<p><a class="tool-btn ghost" href="/wrong-book.html">打開錯題本</a></p>';
+            '<p><button type="button" class="tool-btn" id="review">檢討全部題目</button> <a class="tool-btn ghost" href="/wrong-book.html">打開錯題本</a></p>';
           $("status-text").textContent =
             "完成 · 答對 " + right + " / " + qs.length;
           $("timer").textContent = "";
@@ -427,6 +522,39 @@
           submitExam();
         });
         $("start").addEventListener("click", start);
+        $("reset").addEventListener("click", function () {
+          clearInterval(timerId);
+          $("panel").hidden = false;
+          document.body.classList.remove("quiz-running");
+          $("panel").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        $("prev").addEventListener("click", function () {
+          show(cur - 1);
+        });
+        $("next").addEventListener("click", function () {
+          show(cur + 1);
+        });
+        $("chips").addEventListener("click", function (e) {
+          var c = e.target.closest(".chip");
+          if (c) show(parseInt(c.getAttribute("data-i"), 10));
+        });
+        $("result").addEventListener("click", function (e) {
+          if (e.target.id !== "review") return;
+          $("quiz").classList.remove("quiz-single");
+          $("qnav").hidden = true;
+          $("qmap").hidden = true;
+        });
+        var touchX = null;
+        $("quiz").addEventListener("touchstart", function (e) {
+          touchX = e.touches[0].clientX;
+        }, { passive: true });
+        $("quiz").addEventListener("touchend", function (e) {
+          if (touchX === null || !$("quiz").classList.contains("quiz-single")) return;
+          var dx = e.changedTouches[0].clientX - touchX;
+          touchX = null;
+          if (Math.abs(dx) < 70) return;
+          show(dx < 0 ? cur + 1 : cur - 1);
+        }, { passive: true });
         $("f-subj").addEventListener("change", loadSubject);
         $("f-ch").addEventListener("change", updateInfo);
         $("f-calc").addEventListener("change", updateInfo);

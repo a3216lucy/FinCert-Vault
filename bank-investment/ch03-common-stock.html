@@ -1,0 +1,1407 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>普通股分析｜官方題庫 投資學 CH03</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="site-nav"></div>
+      <div class="content">
+        <header class="masthead">
+          <div class="masthead-inner">
+            <span class="eyebrow"
+              >證券商高級業務員 · 官方題庫｜投資學 · 第 3 章</span
+            >
+            <h1>普通股分析</h1>
+          </div>
+        </header>
+        <p class="crumb">
+          <a href="/index.html">高業考前重點</a> ／ 官方題庫｜投資學 ／ 第 3 章
+        </p>
+
+        <main>
+          <!-- CHAPTER 3 普通股分析 -->
+          <section class="unit">
+            <div class="unit-head"><h2>3-1 股票評價模式</h2></div>
+            <div class="explain">
+              <p class="sub-label">3-1.1 貨幣時間價值</p>
+              <ul>
+                <li>觀念：今天的 1 元比明天的 1 元有價值</li>
+                <li>
+                  <strong>終值（FV）</strong>：資金 P 以報酬率 r 投資，經過 n
+                  期後的價值；m 為一年複利的次數
+                </li>
+                <li>
+                  <strong>現值（PV）</strong>：未來 n 期後的一筆資金
+                  FV，以每期利率 r 折算到目前的價值
+                </li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">FV ＝ P × （1 ＋</span>
+                  <span class="frac"
+                    ><span class="num">1</span><span class="den">m</span></span
+                  >
+                  <span class="seg">× r）<sup>m×n</sup></span>
+                </div>
+                <div class="formula-line">
+                  <span class="seg">PV ＝</span>
+                  <span class="frac"
+                    ><span class="num">FV</span
+                    ><span class="den"
+                      >（1 ＋
+                      <span class="frac"
+                        ><span class="num">1</span
+                        ><span class="den">m</span></span
+                      >
+                      × r）<sup>m×n</sup></span
+                    ></span
+                  >
+                </div>
+              </div>
+
+              <p class="sub-label">3-1.2 股利折現模式</p>
+              <ul>
+                <li>
+                  <strong>一般化公式</strong>：股價 P<sub>s</sub>
+                  等於未來各期股利 D<sub>i</sub> 以折現率 K 折現後加總（i 從 1
+                  到無窮大）
+                </li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">P<sub>s</sub> ＝ Σ</span>
+                  <span class="frac"
+                    ><span class="num">D<sub>i</sub></span
+                    ><span class="den">(1+K)<sup>i</sup></span></span
+                  >
+                </div>
+              </div>
+              <ul>
+                <li>
+                  <strong>股利零成長模式</strong
+                  >：公司獲利表現平平，每期都發放<strong>固定</strong>股利給股東，這種股票稱「零成長股」
+                </li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">P<sub>s</sub> ＝</span>
+                  <span class="frac"
+                    ><span class="num">D</span><span class="den">K</span></span
+                  >
+                </div>
+              </div>
+              <ul>
+                <li>K 為折現率且 K＞0；D 為每年發放之固定現金股利</li>
+                <li>
+                  <strong>股利固定成長模式</strong
+                  >：股利隨公司成長而以固定成長率 g 成長，本期每股股利為
+                  D<sub>0</sub>，則下一期股利為 D<sub>0</sub>×(1＋g)，依此類推
+                </li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">P<sub>s</sub> ＝</span>
+                  <span class="frac"
+                    ><span class="num">D<sub>0</sub>(1+g)</span
+                    ><span class="den">K － g</span></span
+                  >
+                  <span class="seg">＝</span>
+                  <span class="frac"
+                    ><span class="num">D<sub>1</sub></span
+                    ><span class="den">K － g</span></span
+                  >
+                </div>
+              </div>
+              <ul>
+                <li>g 為股利固定成長率，且 <strong>K ＞ g ＞ 0</strong></li>
+                <li>此模式又稱<strong>高登模式（Gordon Model）</strong></li>
+              </ul>
+
+              <p class="sub-label">
+                3-1.3 本益比倍數還原法：P ＝ EPS × 合理的 P/E
+              </p>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">本益比 ＝</span>
+                  <span class="frac"
+                    ><span class="num">每股市價</span
+                    ><span class="den">每股稅後盈餘</span></span
+                  >
+                </div>
+              </div>
+              <ul>
+                <li>
+                  本益比為每股市價與每股盈餘之比，其<strong>反比</strong>即為投資人投資股票所能獲得的預期報酬率；也可衡量股價的合理性：預期每股盈餘
+                  × 合理本益比 ＝ 合理的股價
+                </li>
+                <li>
+                  本益比是否合理須視<strong>產業或公司特性</strong>：成長性愈高的產業或公司，可享受愈高的本益比；傳統產業或成長性低的公司，本益比較低
+                </li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line"><span class="seg">P ＝</span><span class="frac"><span class="num">D<sub>1</sub></span><span class="den">K－g</span></span><span class="seg">＝</span><span class="frac"><span class="num">D<sub>0</sub>(1+g)</span><span class="den">K－g</span></span><span class="seg">＝</span><span class="frac"><span class="num">EPS<sub>0</sub> × d × (1+g)</span><span class="den">K－g</span></span></div>
+                <div class="formula-line"><span class="seg"><span class="arrow">→</span></span><span class="frac"><span class="num">P</span><span class="den">EPS</span></span><span class="seg">＝</span><span class="frac"><span class="num">d × (1+g)</span><span class="den">K－g</span></span></div>
+              </div>
+              <ul>
+                <li>d：股利發放率；g：股利成長率 ＝ (1－d) × ROE</li>
+                <li>
+                  本益比與 K（股東要求報酬率）成<strong>反比</strong>；K ＝
+                  R<sub>f</sub> ＋ β × (R<sub>m</sub> －
+                  R<sub>f</sub>)，國庫券殖利率增加 ＝ R<sub>f</sub> 增加 → K
+                  增加 → P/E ratio 減少
+                </li>
+              </ul>
+
+              <p class="sub-label">
+                3-1.4 股價淨值比還原法：P ＝ 淨值 × 合理的股價淨值比
+              </p>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">股價淨值比 ＝</span>
+                  <span class="frac"
+                    ><span class="num">每股市價</span
+                    ><span class="den">每股帳面價值</span></span
+                  >
+                  <span class="seg">＝ 本益比 ×</span>
+                  <span class="frac"
+                    ><span class="num">每股盈餘</span
+                    ><span class="den">每股帳面價值</span></span
+                  >
+                </div>
+              </div>
+              <ul>
+                <li>
+                  可用來評估股價是否低估：股價淨值比＜1
+                  代表每股市價小於帳面價值；帳面價值係由保守穩健的會計原則計算，因此表示股價被<strong
+                    >低估</strong
+                  >
+                </li>
+              </ul>
+
+              <p class="sub-label">
+                3-1.5 股利殖利率法：P ＝ 每股股利 ÷ 合理股利殖利率
+              </p>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">股利殖利率 ＝</span>
+                  <span class="frac"
+                    ><span class="num">每股現金股利</span
+                    ><span class="den">每股股價</span></span
+                  >
+                </div>
+              </div>
+              <ul>
+                <li>
+                  投資人有時以股利殖利率衡量投資報酬多寡，作為投資判斷參考：公司有盈餘時不一定全數發放股利，而投資人之股票未出售前，每年分配到的股利即為其投資報酬；分析某公司的股利殖利率資料，可藉以評估其股價是否合理
+                </li>
+              </ul>
+
+              <p class="sub-label">3-1.6 成長型股票與價值型股票</p>
+              <div class="tbl-wrap">
+                <table>
+                  <tr>
+                    <th></th>
+                    <th>成長型股票（Growth Stock）</th>
+                    <th>價值型股票（Value Stock）</th>
+                  </tr>
+                  <tr>
+                    <td>定義</td>
+                    <td>
+                      具有高度成長潛力的公司股票，股價大部分來自於未來成長潛力
+                    </td>
+                    <td>
+                      成熟不具高成長潛力公司股票，股價大部分來自於目前營運資產價值
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>本益比</td>
+                    <td>高</td>
+                    <td>低</td>
+                  </tr>
+                  <tr>
+                    <td>市價淨值比</td>
+                    <td>高</td>
+                    <td>低</td>
+                  </tr>
+                  <tr>
+                    <td>股利殖利率</td>
+                    <td>低</td>
+                    <td>高</td>
+                  </tr>
+                  <tr>
+                    <td>說明</td>
+                    <td colspan="2">
+                      成長型股票公司目前盈餘雖低，但投資者預期未來具有相當盈餘潛力，因此股價高而具有高的本益比；此外成長中的公司，其盈餘需保留以應付成長投資資金需求，因而造成股利殖利率較低
+                    </td>
+                  </tr>
+                </table>
+              </div>
+
+              <p class="sub-label">3-1.7 股利政策</p>
+              <ul>
+                <li>
+                  <strong>高度成長</strong
+                  >的公司：需擴張及投資之資金，通常股利發放率較低，甚至以<strong>股票股利</strong>為主，以保留現金供投資
+                </li>
+                <li>
+                  <strong>高度成熟</strong
+                  >的公司：投資需求較低，股利發放較穩定，以<strong>現金股利</strong>為主，股票股利為輔
+                </li>
+                <li>
+                  發放股票股利會使股本擴大，若公司成長速度小於股本擴大速度，將產生<strong>盈餘稀釋</strong>，不利股價表現；因此有些公司採平衡的股利政策（現金與股票股利各半）
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="unit">
+            <div class="unit-head"><h2>3-2 股價指數編製方法</h2></div>
+            <div class="explain">
+              <p class="sub-label">3-2.1 市值加權股價指數</p>
+              <ul>
+                <li>意義：計算當期總市值與基期總市值之比值</li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">Index ＝</span>
+                  <span class="frac"
+                    ><span class="num">ΣP<sub>t</sub>Q<sub>t</sub></span
+                    ><span class="den">P<sub>0</sub>Q<sub>t</sub></span></span
+                  >
+                  <span class="seg">× 100</span>
+                </div>
+              </div>
+              <ul>
+                <li>
+                  P<sub>t</sub>：採樣股票當期之價格；Q<sub>t</sub>：採樣股票當期的發行股數；P<sub>0</sub>：採樣股票基期價格
+                </li>
+                <li>
+                  臺灣加權股價指數與
+                  <strong>S&amp;P 500</strong>
+                  指數皆以<strong>市值加權</strong>方式編製；臺灣以<strong
+                    >民國 55 年</strong
+                  >為基期
+                </li>
+                <li>
+                  臺灣加權股價指數為避免斷層現象，必須<strong>調整基值</strong>。基值調整時機：(1)新增或剔除採樣股票；(2)有償增資發行普通股；(3)公司合併，於合併後新股上市日；(4)轉換公司債轉換的債券換股權證，一併轉換普通股的上市日；(5)可轉換特別股轉換為普通股的上市日；(6)其他非交易競價而影響當期發行市值的因素
+                </li>
+                <li>
+                  採市值加權，因此<strong>市值愈大</strong>的股票，其價格波動對大盤指數的影響愈大
+                </li>
+              </ul>
+
+              <p class="sub-label">3-2.2 價格加權股價指數</p>
+              <ul>
+                <li>
+                  <strong>道瓊工業指數（DJIA）</strong
+                  >的編製方法與臺灣股價指數不同，為<strong>價格加權</strong>指數的一種。最單純情況下，將
+                  30 種採樣股票價格加總再除以 30
+                  得平均值；實際上因股票分割與股票股利的發放，除數必須調整才可反映其影響
+                </li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">DJIA<sub>t</sub> ＝</span>
+                  <span class="frac"
+                    ><span class="num">ΣP<sub>t</sub></span
+                    ><span class="den">n*</span></span
+                  >
+                </div>
+              </div>
+              <ul>
+                <li>
+                  P<sub>t</sub>：當期樣本股票的價格；n*：<strong
+                    >固定除數</strong
+                  >
+                </li>
+                <li>
+                  若發生股票分割或發放股票股利（比例高於
+                  10%），為了不使指數產生斷層，也須<strong>調整</strong>公式中分母之固定除數，以維持指數之連續性
+                </li>
+              </ul>
+            </div>
+          </section>
+          <section class="unit">
+            <div class="unit-head">
+              <h2>題庫與解析</h2>
+            </div>
+            <details class="practice" open>
+              <summary class="practice-label">
+                官方題庫（60 題）（書上題號 1–60）
+              </summary>
+              <div class="q-item">
+                <p class="qno">書 p.137 第 1 題</p>
+                <p class="qtext">
+                  某公司今年每股發放股利2元,在股利零成長的假設下,已知投資人的必要報酬率為10%,則每股普通股的預期價值為:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．25元</div>
+                  <div class="opt">B．30元</div>
+                  <div class="opt">C．33.3元</div>
+                  <div class="opt right">D．20元</div>
+                </div>
+                <p class="why"><strong>解析：</strong>Ps = <span class="frac"><span class="num">D</span><span class="den">K</span></span> = <span class="frac"><span class="num">2</span><span class="den">10%</span></span> = 20</p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.137 第 2 題</p>
+                <p class="qtext">
+                  某公司的預期權益報酬率是6%,若該公司的股利政策為發放60%之現金股利,則在無外部融資假設下,其預期盈餘成長率是:
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．2.4%</div>
+                  <div class="opt">B．3%</div>
+                  <div class="opt">C．4%</div>
+                  <div class="opt">D．5%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >g=ROE×(1-d)=6%×(1-60%)=2.4%<br />其中,g:盈餘成長率;d:股利發放率;ROE:權益報酬率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.137 第 3 題</p>
+                <p class="qtext">
+                  多階段股利折現模式相較於單階段股利折現模式的優點之一是:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．同時考量盈餘與成長</div>
+                  <div class="opt">B．比較常被檢驗</div>
+                  <div class="opt right">C．允許估價期間有不同成長率</div>
+                  <div class="opt">D．使用的折現率較正確</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >單階段股利折現模式假設公司成長率固定不變,但事實上,企業的營運狀況會隨著經濟景氣波動而變化。通常在產品週期的初期階段,其銷售額上會有相對較高的成長率,經過一段成長時期,成長率便趨於穩定。故成長率非固定不變,而多階段股利折現模式可針對產品週期給予不同的成長率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.137 第 4 題</p>
+                <p class="qtext">
+                  某股票預期每股盈餘是5元,保留盈餘率是40%,要求報酬率是10%,預期股東權益報酬率是12%,依據折現模式,預估本益比是:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．7.14</div>
+                  <div class="opt">B．14.29</div>
+                  <div class="opt">C．16.67</div>
+                  <div class="opt right">D．12.09</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >→<span class="frac"><span class="num">P</span><span class="den">EPS</span></span>=d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span><br />=60%×<span class="frac"><span class="num">1+4.8%</span><span class="den">10%-4.8%</span></span>=12.09<br />d:股利發放率=(1-r)=1-40%=60%<br />K:要求報酬率=10%<br />g:股利成長率=ROE×r=12%×40%=4.8%<br />其中g:盈餘成長率;d:股利發放率;ROE:權益報酬率;r:保留盈餘率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.138 第 5 題</p>
+                <p class="qtext">
+                  甲公司明年的股利為1.3元,市場投資組合預期報酬率為13%,無風險利率為5%,該公司的貝它係數為1.25,預期一年後股價為24元,請問甲公司目前股價應為多少?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．19元</div>
+                  <div class="opt">B．20元</div>
+                  <div class="opt">C．21元</div>
+                  <div class="opt right">D．22元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >根據CAPM,要求報酬率=無風險利率+公司β×(市場報酬率-無風險利率)=5%+1.25×(13%-5%)=15%<br />股價=<span class="frac"><span class="num">明年總收入</span><span class="den">1+折現率</span></span>=<span class="frac"><span class="num">股利+股票</span><span class="den">1+要求折現率</span></span>=<span class="frac"><span class="num">1.3+24</span><span class="den">1+15%</span></span>=22
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.138 第 6 題</p>
+                <p class="qtext">
+                  在股東權益報酬率為正的情況下,以下為兩位分析做股票分析時,所下的結論:
+                  分析師甲:當公司把盈餘保留率提高,則股價成長率也會上升。
+                  分析師乙:當公司把盈餘保留率提高,將使股票的本益比提升。
+                  請問上述敘述的正確性為:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．兩位皆正確</div>
+                  <div class="opt right">B．只有分析師甲正確</div>
+                  <div class="opt">C．只有分析師乙正確</div>
+                  <div class="opt">D．兩位皆不正確</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >每個公司的本益比倍數會受到三個因素影響<br />(1)盈餘保留比率(b):<br />b越小,<span class="frac"><span class="num">P</span><span class="den">E</span></span>越大,當ROE小於k。<br />(2)股利成長率(g):<br />g越大,<span class="frac"><span class="num">P</span><span class="den">E</span></span>越大。<br />(3)資金成本率(或投資人要求的必要報酬率)(k):<br />k越小,<span class="frac"><span class="num">P</span><span class="den">E</span></span>越大。<br />分析師甲:成長率(g)=盈餘保留率(b)×ROE,所以提高盈餘保留率,成長率上升<br />分析師乙:本益比P/E=<span class="frac"><span class="num">1-b</span><span class="den">k-ROE×b</span></span>
+                  所以只有當ROE大於k時,b越大,本益比才會提升。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.139 第 7 題</p>
+                <p class="qtext">
+                  假設甲公司之淨利率為4%,資產週轉率為3.6,自有資金比率為60%,請問目前該公司之股東權益報酬率為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．16%</div>
+                  <div class="opt right">B．24%</div>
+                  <div class="opt">C．36%</div>
+                  <div class="opt">D．40%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股東權益報酬率=[<span class="frac"><span class="num">淨利-特別股股利</span><span class="den">銷貨收入</span></span>]×[銷貨收入/平均總資產]×[平均總資產/平均股東權益]<br />=淨利率×資產週轉率×(<span class="frac"><span class="num">1</span><span class="den">自有資金比率</span></span>)<br />=4%×3.6×(<span class="frac"><span class="num">1</span><span class="den">60%</span></span>)=24%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.139 第 8 題</p>
+                <p class="qtext">
+                  甲公司最近一年每股稅前盈餘為5元,公司所得稅率為25%,目前該公司股價為45元,則該公司本益比為何?
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．12</div>
+                  <div class="opt">B．36</div>
+                  <div class="opt">C．11.25</div>
+                  <div class="opt">D．12.5</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股票本益比=<span class="frac"><span class="num">每股股價</span><span class="den">每股稅後盈餘</span></span>=<span class="frac"><span class="num">45</span><span class="den">5×(1-25%)</span></span>=12
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.139 第 9 題</p>
+                <p class="qtext">
+                  甲公司預期明年可發放2元現金股利,且每年成長8%。假設目前無風險利率為6%,市場風險溢酬為8%,若友好公司股票之貝它(Beta)係數為0.75,在CAPM與股利折現模式同時成立,請問其股價應為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．24元</div>
+                  <div class="opt">B．15元</div>
+                  <div class="opt">C．20元</div>
+                  <div class="opt right">D．50元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >Ri=Rf+βi(Rm-Rf)=6%+0.75×8%=12%<br />P=<span class="frac"><span class="num">2</span><span class="den">12%-8%</span></span>=50
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.139 第 10 題</p>
+                <p class="qtext">
+                  甲半導體公司每年發放一次股利,已知今年已發放現金股利10,000萬元,股利每年成長率固定為2%,市場對此類股票的必要報酬率為8%,試問:該公司之股東權益總值應為多少?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．130,000萬元</div>
+                  <div class="opt">B．62,500萬元</div>
+                  <div class="opt">C．45,000萬元</div>
+                  <div class="opt right">D．170,000萬元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong><span class="frac"><span class="num">10,000×(1+2%)</span><span class="den">(8%-2%)</span></span>=170,000萬元
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.139 第 11 題</p>
+                <p class="qtext">
+                  A公司每年固定配發現金股利4元,不配發股票股利,其股票必要報酬率為10%,若其貝它係數為1.1,在零成長之股利折現模式下,其股價為:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．44.4元</div>
+                  <div class="opt">B．33.3元</div>
+                  <div class="opt right">C．40元</div>
+                  <div class="opt">D．48.8元</div>
+                </div>
+                <p class="why"><strong>解析：</strong>P=<span class="frac"><span class="num">4</span><span class="den">10%</span></span>=40</p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.139 第 12 題</p>
+                <p class="qtext">
+                  甲公司目前股價是50元,已知該公司今年每股可賺2.5元,試求該公司目前本益比倍數是多少?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．2</div>
+                  <div class="opt">B．1/2</div>
+                  <div class="opt">C．1/20</div>
+                  <div class="opt right">D．20</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>PE Ratio=<span class="frac"><span class="num">股價</span><span class="den">每股盈餘</span></span>=<span class="frac"><span class="num">50</span><span class="den">2.5</span></span>=20
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.140 第 13 題</p>
+                <p class="qtext">
+                  某公司今年每股發放股利2元,在股利零成長的假設下,已知投資人的必要報酬率為8%,則每股普通股的預期價值為:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．20元</div>
+                  <div class="opt">B．30元</div>
+                  <div class="opt right">C．25元</div>
+                  <div class="opt">D．37.5元</div>
+                </div>
+                <p class="why"><strong>解析：</strong>PS=<span class="frac"><span class="num">D</span><span class="den">K</span></span>=<span class="frac"><span class="num">2</span><span class="den">8%</span></span>=25</p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.140 第 14 題</p>
+                <p class="qtext">下列敘述何者正確?</p>
+                <div class="opts">
+                  <div class="opt">A．本益比與公司負債比率成正比</div>
+                  <div class="opt">B．本益比與公司成長成反比</div>
+                  <div class="opt">C．本益比與公司獲利成反比</div>
+                  <div class="opt right">D．本益比與利率成反比</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span><br />=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span><br />=EPS×d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span><br />→本益比=<span class="frac"><span class="num">P</span><span class="den">EPS</span></span>=d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span><br />其中d為股利發放率;g為預估之股利成長率,因此本益比與g成正比,與K(利率)成反比。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.140 第 15 題</p>
+                <p class="qtext">
+                  A公司在今年會計年度結束時,股東權益總額為1,000萬元,流通在外股數為50萬股。若目前該公司股價為100元,請問該公司之市價淨值比為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．20</div>
+                  <div class="opt">B．2.5</div>
+                  <div class="opt right">C．5</div>
+                  <div class="opt">D．3</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >每股帳面價值=1,000萬元/50萬股=20元<br />市價淨值比=<span class="frac"><span class="num">市價</span><span class="den">帳面價值</span></span>=<span class="frac"><span class="num">100</span><span class="den">20</span></span>=5
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.140 第 16 題</p>
+                <p class="qtext">
+                  小花買入某股票,每股成本為40元,她預期一年後可賣到42元,且可收到現金股利4元,則她的預期股利殖利率是:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．12.5%</div>
+                  <div class="opt right">B．10%</div>
+                  <div class="opt">C．7.5%</div>
+                  <div class="opt">D．5%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >投資股票報酬率R=股利殖利率+資本報酬率=<span class="frac"><span class="num">D1</span><span class="den">P</span></span>+g<br />股利殖利率=<span class="frac"><span class="num">4</span><span class="den">40</span></span>=10%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.140 第 17 題</p>
+                <p class="qtext">
+                  在股利折現模式中,下列哪項因素不會影響要求報酬率?
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．資產報酬率</div>
+                  <div class="opt">B．實質無風險利率</div>
+                  <div class="opt">C．風險溢酬</div>
+                  <div class="opt">D．預期通貨膨脹率</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股票理論價值P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>,又K=Rf+風險溢酬=Rf+β[E(Rm)-Rf],Rf=實質無風險利率+預期通貨膨脹率。所以,影響股價之因素不含資產報酬率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.141 第 18 題</p>
+                <p class="qtext">
+                  其它因素不變下,下列哪種事件最可能降低股票的本益比?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．投資人的風險規避傾向降低</div>
+                  <div class="opt">B．負債比率下降</div>
+                  <div class="opt">C．通貨膨脹預期下跌</div>
+                  <div class="opt right">D．國庫券殖利率增加</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>=EPS0×d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>。其中d為股利發放率,g為股利成長率。又K=Rf+風險溢酬=Rf+β[E(Rm-Rf)],其中Rf可假設為國庫券殖利率。因此,本益比與國庫券殖利率成反比。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.141 第 19 題</p>
+                <p class="qtext">固定成長股利折現模式在何種情況下無法適用?</p>
+                <div class="opts">
+                  <div class="opt">A．預估股利成長率大於歷史平均股利成長率</div>
+                  <div class="opt right">B．預估股利成長率大於要求報酬率</div>
+                  <div class="opt">C．預估股利成長率小於歷史平均股利成長率</div>
+                  <div class="opt">D．預估股利成長率小於要求報酬率</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>,其中K為要求報酬率、g為股利成長率,當g&gt;K時股價會發散。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.141 第 20 題</p>
+                <p class="qtext">
+                  甲公司今年剛發放2元現金股利,若預期其現金股利每年將固定成長3%,且投資人對該公司股票的要求報酬率為10%,請問該公司股票的合理價格最近似下列何選項?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．20元</div>
+                  <div class="opt">B．20.6元</div>
+                  <div class="opt">C．28.57元</div>
+                  <div class="opt right">D．29.43元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股利固定成長模式:P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span><br />=2×<span class="frac"><span class="num">1+3%</span><span class="den">10%-3%</span></span>=$29.43
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.141 第 21 題</p>
+                <p class="qtext">股利折現模式的股利:</p>
+                <div class="opts">
+                  <div class="opt">A．僅包括股票股利</div>
+                  <div class="opt right">B．僅包括現金股利</div>
+                  <div class="opt">C．同時包括現金股利與股票股利</div>
+                  <div class="opt">D．即等於每股盈餘</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >現金流量法評估股票價值方法,是將未來持有普通股所產生的現金流入折現而得,此現金流入來自於日後的現金股利和期末將股票賣掉,並不包含股票股利,因為股票股利並無現金收入。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.141 第 22 題</p>
+                <p class="qtext">
+                  在預估未來股市時,下列哪項指標的增加最可能造成整體股市預估本益比的增加?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．實質無風險利率</div>
+                  <div class="opt">B．財務槓桿</div>
+                  <div class="opt right">C．預期股利成長率</div>
+                  <div class="opt">D．要求報酬率</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>=EPS×d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>,其中g為預估之股利成長率。因此,本益比P/EPS=d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>與g成正比。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.142 第 23 題</p>
+                <p class="qtext">
+                  利用股利永續成長模式來估計普通股票之價值時,如果股利成長率為零,則就像在估計下列哪一種證券之價值?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．可轉換公司債</div>
+                  <div class="opt">B．認購權證</div>
+                  <div class="opt right">C．一般之特別股</div>
+                  <div class="opt">D．零息債券</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=D0<span class="frac"><span class="num">1+g</span><span class="den">k-g</span></span>,若g=0,則P=<span class="frac"><span class="num">D</span><span class="den">k</span></span>,類似一般特別股評價。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.142 第 24 題</p>
+                <p class="qtext">
+                  計算普通股之帳面價值時,需參考下列哪一種報表?
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．資產負債表</div>
+                  <div class="opt">B．損益表</div>
+                  <div class="opt">C．現金流量表</div>
+                  <div class="opt">D．盈餘分配表</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >普通股帳面價值=<span class="frac"><span class="num">股東權益</span><span class="den">普通股股數</span></span>。因此,需由資產負債表查得股東權益、普通股股數。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.142 第 25 題</p>
+                <p class="qtext">
+                  在股利折現模式中,下列何者不是直接影響折現率之因素?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．無風險利率</div>
+                  <div class="opt">B．市場風險溢酬</div>
+                  <div class="opt right">C．股東權益報酬率</div>
+                  <div class="opt">D．股票之貝它係數</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股利折現模式中,通常由CAPM所算出之預期報酬率來決定折現率,即Ri=Rf+βi(Rm-Rf),因此無風險利率、市場風險溢酬、股票之貝它係數皆會影響折現率的大小。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.142 第 26 題</p>
+                <p class="qtext">哪一因素較不會影響股票的理論價值?</p>
+                <div class="opts">
+                  <div class="opt">A．盈餘成長率變化</div>
+                  <div class="opt">B．預期通貨膨脹變化</div>
+                  <div class="opt right">C．立委選舉事件</div>
+                  <div class="opt">D．市場風險變化</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >由股利折現模式P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>得知,盈餘成長率變化會影響股利成長率g,預期通貨膨脹變化及市場風險變化會影響到預期報酬率K。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.142 第 27 題</p>
+                <p class="qtext">
+                  丙公司剛發放每股現金股利3元,已知該公司股利成長率很穩定,每年約5%,所有股利都是現金發放,若該股票之市場折現率為12%,則該公司股票之價格應為:
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．45元</div>
+                  <div class="opt">B．40元</div>
+                  <div class="opt">C．30元</div>
+                  <div class="opt">D．16.67元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>P0=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=3×<span class="frac"><span class="num">1+5%</span><span class="den">12%-5%</span></span>=45
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.142 第 28 題</p>
+                <p class="qtext">
+                  已知甲公司明年股利發放率為30%,股票必要報酬率為8%,股利成長率為2%,請問該公司股票之合理本益比為何?
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．5.1</div>
+                  <div class="opt">B．6.8</div>
+                  <div class="opt">C．8.5</div>
+                  <div class="opt">D．6.375</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  ><span class="frac"><span class="num">P</span><span class="den">EPS</span></span>=d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>=30%×<span class="frac"><span class="num">1+2%</span><span class="den">8%-2%</span></span>=5.1
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.143 第 29 題</p>
+                <p class="qtext">
+                  乙公司股票現在的價格為40元,且預期在一年後可獲得現金股利1元,若小何在此一年期間欲獲得20%之報酬率,則此股票一年後之股價應為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．45元</div>
+                  <div class="opt">B．46元</div>
+                  <div class="opt right">C．47元</div>
+                  <div class="opt">D．48元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>40=<span class="frac"><span class="num">1+P1</span><span class="den">1+20%</span></span>→P1=47
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.143 第 30 題</p>
+                <p class="qtext">
+                  老王對甲公司與乙公司股票之要求報酬率為12%,而預期兩股票均可在未來一年發放2元之現金股利,而甲公司每年股利可成長9%,乙公司可成長8%,則甲股票之價格應較乙股票:
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．高</div>
+                  <div class="opt">B．低</div>
+                  <div class="opt">C．相同</div>
+                  <div class="opt">D．無法計算</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >根據P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>,在其他條件相同下,股利成長率愈高,其股價愈高,反之則愈低。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.143 第 31 題</p>
+                <p class="qtext">
+                  假設某公司合理本益比為15倍,其現金股利發放率為30%,且預期現金股利成長率為10%,若高登模式(Gordon
+                  Model)成立,請問該公司股票之必要報酬率為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．10.2%</div>
+                  <div class="opt">B．11.2%</div>
+                  <div class="opt right">C．12.2%</div>
+                  <div class="opt">D．13.2%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>=EPS0×d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span><br />→<span class="frac"><span class="num">P</span><span class="den">EPS</span></span>=d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>,<br />其中d:股利發放率;g:股利成長率<br />→15=30%×<span class="frac"><span class="num">1+10%</span><span class="den">K-10%</span></span>→K=12.2%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.143 第 32 題</p>
+                <p class="qtext">
+                  甲公司為擴充產能,將盈餘保留再投資,未來兩年年底均不發放股利,而第三年底發放每股現金股利3元,且預期之後每年股利均可成長4%,直至永遠。若要求報酬率為10%,則甲公司目前每股之合理價格為多少?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．50元</div>
+                  <div class="opt">B．52元</div>
+                  <div class="opt right">C．41.32元</div>
+                  <div class="opt">D．42.98元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P2=<span class="frac"><span class="num">D3</span><span class="den">k-g</span></span>=<span class="frac"><span class="num">3</span><span class="den">10%-4%</span></span>=50(第二年年底股價)<br />P0=<span class="frac"><span class="num">P2</span><span class="den">1+10%</span></span>^2=41.32
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.144 第 33 題</p>
+                <p class="qtext">
+                  某公司現金股利每年成長率為8%,若下一次現金股利預期發放3元,且其股東權益報酬率為20%,請問下年度之每股盈餘為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．2元</div>
+                  <div class="opt">B．3元</div>
+                  <div class="opt">C．4元</div>
+                  <div class="opt right">D．5元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股利成長率=ROE×(1-d)=ROE×(1-<span class="frac"><span class="num">D1</span><span class="den">EPS1</span></span>)<br />→8%=20%×(1-<span class="frac"><span class="num">3</span><span class="den">EPS1</span></span>)→EPS1=5
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.144 第 34 題</p>
+                <p class="qtext">
+                  當一檔股票的理論要求報酬率被低估時,其目前股價:
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．被高估</div>
+                  <div class="opt">B．不偏不倚</div>
+                  <div class="opt">C．被低估</div>
+                  <div class="opt">D．可能被低估,也可能不偏不倚</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股票理論價值P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>,其中g為股利之成長率,若要求報酬率K過低,則股價會高估。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.144 第 35 題</p>
+                <p class="qtext">
+                  股票評價可以利用下列哪一種方法?
+                  甲.本益比倍數還原法;乙.股價淨值比還原法;丙.股利折現法
+                </p>
+                <div class="opts">
+                  <div class="opt">A．僅甲</div>
+                  <div class="opt">B．僅甲、乙</div>
+                  <div class="opt">C．僅甲、丙</div>
+                  <div class="opt right">D．甲、乙、丙</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >計算股價之方式有:1.本益比法:P=EPS×合理的P/E。2.股價淨值比法:P=淨值×合理的股價淨值比。3.股利折現法:P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.144 第 36 題</p>
+                <p class="qtext">哪一因素較容易影響股票的理論價值?</p>
+                <div class="opts">
+                  <div class="opt">A．投資人之情緒</div>
+                  <div class="opt">B．政治選舉</div>
+                  <div class="opt right">C．預期通貨膨脹</div>
+                  <div class="opt">D．公司規模大小</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股票理論價值P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span><br />K=Rf+β(Rm-Rf),Rf=實質無風險利率+預期通貨膨脹率。所以,預期通貨膨脹率會影響Rf,進而影響K。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.144 第 37 題</p>
+                <p class="qtext">下列哪一種股票較可能是價值型股票?</p>
+                <div class="opts">
+                  <div class="opt">A．現金股息佔盈餘之百分比低之股票</div>
+                  <div class="opt right">B．市價淨值比趨近於1之股票</div>
+                  <div class="opt">C．本益比高於產業平均之股票</div>
+                  <div class="opt">D．資產週轉率高的股票</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >當一公司的股價低於每股淨值、本益比低於一定倍數、股利收益率偏高等,皆可能是價值型股票。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.144 第 38 題</p>
+                <p class="qtext">
+                  公司股利成長率之值為多少時,就「不可以」應用股利永續成長模式來估計股價?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．低於股票要求報酬率</div>
+                  <div class="opt right">B．高於股票要求報酬率</div>
+                  <div class="opt">C．大於0</div>
+                  <div class="opt">
+                    D．不管公司股利成長率的值是多少,都可以使用股利成長模式估計股價
+                  </div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>,若股利成長率高於股票要求報酬率時,分母會為負值,此時並不適合利用股利永續成長模式來評價,但仍可用股利折現模式來評價(分期折現)。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.145 第 39 題</p>
+                <p class="qtext">
+                  某股票在除權交易日前一天收盤價為100元,若盈餘轉增資配股率15%,資本公積轉增資配股率10%,則除權參考價為:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．64元</div>
+                  <div class="opt">B．72元</div>
+                  <div class="opt">C．69.5元</div>
+                  <div class="opt right">D．80元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >本題的除權參考價計算公式為:<br />P=<span class="frac"><span class="num">除權交易前一天收盤價</span><span class="den">1+盈餘配股率+資本公積配股率</span></span>=<span class="frac"><span class="num">100</span><span class="den">1+0.15+0.1</span></span>=80
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.145 第 40 題</p>
+                <p class="qtext">
+                  有一公司流通在外的普通股有100,000股,每股市價為40元,每股股利為2元,公司股利發放率為40%,則此公司本益比是多少?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．2.5</div>
+                  <div class="opt">B．4</div>
+                  <div class="opt">C．6</div>
+                  <div class="opt right">D．8</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >每股股利=每股盈餘×股利發放率→2元=每股盈餘×40%<br />→每股盈餘=5元→本益比=<span class="frac"><span class="num">40</span><span class="den">5</span></span>=8。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.145 第 41 題</p>
+                <p class="qtext">
+                  某投資人以每股市價$184買進Z公司股票,預期Z公司每年將60%的盈餘保留下來,做為再投資用,並賺取25%的報酬,直到永遠。昨日剛公告去年每股盈餘為$10,試計算投資人對該股票要求年報酬率為多少?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．12.5%</div>
+                  <div class="opt">B．15.98%</div>
+                  <div class="opt">C．17.17%</div>
+                  <div class="opt right">D．17.5%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >g=ROE×盈餘保留率=25%×60%=15%<br />P0=<span class="frac"><span class="num">D1</span><span class="den">r-g</span></span>→r=<span class="frac"><span class="num">D1</span><span class="den">P0</span></span>+g=<span class="frac"><span class="num">$10×(1-60%)(1+15%)</span><span class="den">$184</span></span>+15%=17.5%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.145 第 42 題</p>
+                <p class="qtext">
+                  甲公司每年發放一次股利,已知今年已發放現金股利2,500萬元,股利每年成長率固定為8%,市場對該股票的必要報酬率為12%。試問:該公司之股東權益總值應為多少?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．62,500萬元</div>
+                  <div class="opt">B．31,250萬元</div>
+                  <div class="opt">C．22,500萬元</div>
+                  <div class="opt right">D．67,500萬元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong><span class="frac"><span class="num">2,500×(1+8%)</span><span class="den">12%-8%</span></span>=67,500萬元
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.145 第 43 題</p>
+                <p class="qtext">
+                  估計股票之合理本益比倍數,較「不可能」用到下列哪一種數據?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．股利支付比率</div>
+                  <div class="opt">B．股利成長率</div>
+                  <div class="opt">C．每股盈餘</div>
+                  <div class="opt right">D．連動比率</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  ><span class="frac"><span class="num">P</span><span class="den">EPS0</span></span>=<span class="frac"><span class="num">d(1+g)</span><span class="den">K-g</span></span>,d:股利發放率,g為預期股利成長率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.146 第 44 題</p>
+                <p class="qtext">
+                  三家公司甲、乙、丙的風險相同,要求報酬率同為18%,但股利成長率依序為14%、12%、10%;股利發放率依序是40%、50%、60%,本益比最高的公司股票應是:
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．甲公司</div>
+                  <div class="opt">B．乙公司</div>
+                  <div class="opt">C．丙公司</div>
+                  <div class="opt">D．無法比較</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>由股利折現模式,P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>,→本益比
+                  <span class="frac"><span class="num">P</span><span class="den">E</span></span>=<span class="frac"><span class="num">P</span><span class="den">E</span></span>=<span class="frac"><span class="num"><span class="frac"><span class="num">D1</span><span class="den">EPS</span></span></span><span class="den">K-g</span></span>=<span class="frac"><span class="num">d(1+g)</span><span class="den">K-g</span></span><br />甲公司,<span class="frac"><span class="num">P</span><span class="den">E</span></span>=40%<span class="frac"><span class="num">1+14%</span><span class="den">18%-14%</span></span>=11.4<br />乙公司,<span class="frac"><span class="num">P</span><span class="den">E</span></span>=50%<span class="frac"><span class="num">1+12%</span><span class="den">18%-12%</span></span>=9.33<br />丙公司,<span class="frac"><span class="num">P</span><span class="den">E</span></span>=60%<span class="frac"><span class="num">1+10%</span><span class="den">18%-10%</span></span>=8.25<br />由上可知,甲公司的本益比最高。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.146 第 45 題</p>
+                <p class="qtext">
+                  甲公司股票要求報酬率為10%,股利成長率6%,已知該股票剛除息,每股3元,該公司股利穩定成長,且未曾配股票股利,試求該股票市價應為多少元?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．50元</div>
+                  <div class="opt">B．53元</div>
+                  <div class="opt">C．68.5元</div>
+                  <div class="opt right">D．79.5元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>=3<span class="frac"><span class="num">1+6%</span><span class="den">10%-6%</span></span>=79.5
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.146 第 46 題</p>
+                <p class="qtext">
+                  有一永續年金,每年給800元,年利率為5%,則其現值為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．500元</div>
+                  <div class="opt right">B．16,000元</div>
+                  <div class="opt">C．20,000元</div>
+                  <div class="opt">D．24,000元</div>
+                </div>
+                <p class="why"><strong>解析：</strong>P=<span class="frac"><span class="num">$800</span><span class="den">0.05</span></span>=$16,000</p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.146 第 47 題</p>
+                <p class="qtext">道瓊股價平均數之編製方式與下列何指數相同?</p>
+                <div class="opts">
+                  <div class="opt right">A．日經225股價平均數</div>
+                  <div class="opt">B．臺灣店頭市場股價指數</div>
+                  <div class="opt">C．S&amp;P 500股價指數</div>
+                  <div class="opt">D．臺灣證券交易所發行量加權股價指數</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >道瓊工業指數的編製所採用的方法為算術平均數。選項(1)日經225股價平均數為算術平均數;選項(2)臺灣店頭股價指數採發行量加權;選項(3)S&amp;P
+                  500為發行量加權;選項(4)臺灣證券交易所加權股價指數為發行量加權。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.147 第 48 題</p>
+                <p class="qtext">
+                  公司減資有三種類型,包括有庫藏股減資、現金減資與虧損減資,試問在公司沒有虧損的情況之下,三種減資對公司影響的效果,下列何者正確?
+                  I、均會使公司流通在外股數減少 II、均會使公司每股淨值增加
+                  III、均會使公司股票價格上漲 IV、均會使公司每股盈餘上升
+                </p>
+                <div class="opts">
+                  <div class="opt">A．I、II、III、IV</div>
+                  <div class="opt">B．僅I、II、IV</div>
+                  <div class="opt">C．僅II、III</div>
+                  <div class="opt right">D．僅I、IV</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >II、錯,庫藏股減資時,若股票買回之股價高於面額,則每股淨值會下跌;若股票買回之股價等於或低於面額,則每股淨值會上漲。另外,現金減資及虧損減資則都會造成每股淨值上漲。<br />III、錯,股價不一定漲,需視基本面而定。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.147 第 49 題</p>
+                <p class="qtext">
+                  甲公司決定於明年起發放股利,首發股利為每股$0.60,預期每年股利金額成長4%。假設折現率為12%,請問三年後的今天,該公司股票價格為:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．$7.50</div>
+                  <div class="opt">B．$7.72</div>
+                  <div class="opt">C．$8.23</div>
+                  <div class="opt right">D．$8.44</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >P=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=D0×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>;<br />P3=$0.60(1.04)^<span class="frac"><span class="num">3</span><span class="den">0.12-0.04</span></span>=$8.44
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.147 第 50 題</p>
+                <p class="qtext">
+                  在S&amp;P 500的採樣股中,市值愈大的股票,其價格波動對S&amp;P
+                  500指數的影響將如何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．愈小</div>
+                  <div class="opt">B．沒影響</div>
+                  <div class="opt right">C．愈大</div>
+                  <div class="opt">D．無法直接判斷</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>S&amp;P 500
+                  係採用市值加權編製的股價指數,故市值愈大的股票,其價格波動對S&amp;P
+                  500指數的影響愈大。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.147 第 51 題</p>
+                <p class="qtext">
+                  在股東權益報酬率(ROE)小於資金成本率(K)且為正數的情況下,當公司把盈餘保留率提高時,下列何者正確?
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．股利成長率會上升</div>
+                  <div class="opt">B．股票的本益比會提升</div>
+                  <div class="opt">C．股價成長率會下降</div>
+                  <div class="opt">D．本益比不會變動</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >成長率(g)=盈餘保留率(b)×ROE,所以提高盈餘保留率,成長率上升。<br />本益比
+                  <span class="frac"><span class="num">P</span><span class="den">E</span></span>=<span class="frac"><span class="num">1-b</span><span class="den">k-ROE×b</span></span> 只有當 ROE 大於 k 時,b
+                  越大,本益比才會提升。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.147 第 52 題</p>
+                <p class="qtext">
+                  甲公司股票淨值市價比(book-to-market
+                  ratio)是3倍,每股市價是5元,試問每股淨值為?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．45</div>
+                  <div class="opt">B．50</div>
+                  <div class="opt">C．5</div>
+                  <div class="opt right">D．15</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >淨值市價比=<span class="frac"><span class="num">每股淨值</span><span class="den">每股市價</span></span><br />3=<span class="frac"><span class="num">每股淨值</span><span class="den">5元</span></span><br />所以每股淨值=15元
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.148 第 53 題</p>
+                <p class="qtext">
+                  一般而言,在股市多頭行情時,那種類型之股價漲幅較大?
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．負債比率高的股票</div>
+                  <div class="opt">B．固定成本佔總成本比重低的公司股票</div>
+                  <div class="opt">C．防禦性類股</div>
+                  <div class="opt">D．低貝它股</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >(1)負債比率高代表公司的財務槓桿程度高,股價的波動性大。故在多頭時的漲幅較大,同樣的,空頭時跌幅也較大。(2)固定成本佔總成本低的公司代表公司的營運槓桿程度低,股價的波動性小。故在多頭時的漲幅較小,同樣的,空頭時跌幅也較小。(3)防禦性產業指的是β係數&lt;1的產業,即其報酬率的波動程度會小於市場的變動。故在多頭時的漲幅較小,同樣的,空頭時跌幅也較小。(4)低貝它的股票代表其報酬率的波動程度會小於市場的變動,故在多頭時的漲幅較小,同樣的,空頭時跌幅也較小。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.148 第 54 題</p>
+                <p class="qtext">一般所謂的小型股,是指:</p>
+                <div class="opts">
+                  <div class="opt">A．公司成立歷史較短者</div>
+                  <div class="opt">B．低價股</div>
+                  <div class="opt">C．公司每股銷售額較小者</div>
+                  <div class="opt right">D．公司股票總市值較小者</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>小型股指的是公司股票總市值較小的股票。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.148 第 55 題</p>
+                <p class="qtext">
+                  某公司下年度預期每股盈餘為3元,預期股東權益報酬率是10%,該公司股票的要求報酬率為12%,若其盈餘保留率為30%,則其盈餘成長率為:
+                </p>
+                <div class="opts">
+                  <div class="opt">A．7.00%</div>
+                  <div class="opt">B．2.86%</div>
+                  <div class="opt">C．6.60%</div>
+                  <div class="opt right">D．3%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >g=ROE×(1-d)=ROE×r=10%×30%=3%<br />其中,g:股利成長率,d:股利發放率,ROE:權益報酬率,r:保留盈餘率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.148 第 56 題</p>
+                <p class="qtext">
+                  某公司下年度預期每股盈餘為3元,預期股東權益報酬率是10%,該公司股票的要求報酬率為12%,若其盈餘保留率為30%,則下一期股利應為多少?
+                </p>
+                <div class="opts">
+                  <div class="opt right">A．2.1元</div>
+                  <div class="opt">B．1.50元</div>
+                  <div class="opt">C．4.2元</div>
+                  <div class="opt">D．2.86元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股利發放率=1-盈餘保留率=1-30%=70%<br />下一期預期股利=預期每股盈餘×股利發放率=3元×70%=2.1元。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.149 第 57 題</p>
+                <p class="qtext">股利折現模式的股利:</p>
+                <div class="opts">
+                  <div class="opt right">A．僅包括現金股利</div>
+                  <div class="opt">B．僅包括股票股利</div>
+                  <div class="opt">C．同時包括現金股利與股票股利</div>
+                  <div class="opt">D．即等於每股盈餘</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >股利折現模式為將所有的未來現金流量即現金股利,以適當的折現率折現到現在以推論合理的股價。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.149 第 58 題</p>
+                <p class="qtext">
+                  有一永續年金,每年給600元,年利率為6%,則其現值為何?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．500元</div>
+                  <div class="opt">B．16,000元</div>
+                  <div class="opt">C．20,000元</div>
+                  <div class="opt right">D．10,000元</div>
+                </div>
+                <p class="why"><strong>解析：</strong>P=<span class="frac"><span class="num">$600</span><span class="den">0.06</span></span>=$10,000</p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.149 第 59 題</p>
+                <p class="qtext">
+                  A公司股票淨值市價比(book-to-market
+                  ratio)是5倍,每股淨值是20元,則該股票市價值多少元?
+                </p>
+                <div class="opts">
+                  <div class="opt">A．45</div>
+                  <div class="opt">B．5</div>
+                  <div class="opt right">C．4</div>
+                  <div class="opt">D．15</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >淨值市價比=<span class="frac"><span class="num">每股淨值</span><span class="den">每股市價</span></span><br />5=<span class="frac"><span class="num">20元</span><span class="den">每股市價</span></span><br />所以每股市價=4元
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.149 第 60 題</p>
+                <p class="qtext">有關指數編製,下列何者錯誤?</p>
+                <div class="opts">
+                  <div class="opt">
+                    A．臺灣證券交易所發行量加權股價指數採用市值加權的方式
+                  </div>
+                  <div class="opt right">
+                    B．臺灣證券交易所發行量加權股價指數採用算術平均公式計算股價平均數
+                  </div>
+                  <div class="opt">
+                    C．臺灣指數公司編製的市值型指數則利用自編的自由流通量係數進行指數編製
+                  </div>
+                  <div class="opt">
+                    D．臺灣證券交易所與富時(FTSE)公司合作編製的富時臺灣指數系列,是採用自由流通量係數進行市值調整
+                  </div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >臺灣證券交易所發行量加權股價指數採用市值加權的方式,並非採算術平均公式計算。
+                </p>
+              </div>
+            </details>
+          </section>
+          <section class="unit">
+            <div class="unit-head">
+              <h2>教材試題範例</h2>
+            </div>
+            <details class="practice" open>
+              <summary class="practice-label">教材中的試題範例（1 題）</summary>
+              <div class="q-item">
+                <p class="qno">書 p.136 試題範例</p>
+                <p class="qtext">美國道瓊工業指數(DJIA)的編製方式為何?</p>
+                <div class="opts">
+                  <div class="opt">A．市值加權</div>
+                  <div class="opt right">B．價格加權</div>
+                  <div class="opt">C．量加權</div>
+                  <div class="opt">D．尚未公布</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong
+                  >道瓊工業指數（DJIA）採<strong>價格加權</strong>：把 30
+                  檔採樣股的股價加總後除以除數，股價愈高的股票影響愈大。臺灣加權股價指數與
+                  S&amp;P 500
+                  才是市值加權。遇到股票分割或發放股票股利，須調整除數，指數才不會出現斷層。
+                </p>
+              </div>
+            </details>
+          </section>
+          <section class="unit">
+            <div class="unit-head">
+              <h2>教材計算範例</h2>
+            </div>
+            <details class="practice" open>
+              <summary class="practice-label">
+                教材中的計算範例（6 題，無選項，不進刷題）
+              </summary>
+              <div class="ex-item">
+                <p class="qno">書 p.132 計算範例</p>
+                <p class="qtext">
+                  以本金計算現值:小李正在為其子女作留學計畫,希望在 10 年後有 200
+                  萬元的現金流入可供他們的教育費用,請問小李目前應投資多少金額在年報酬率有
+                  6%的投資工具?
+                </p>
+                <p class="why">
+                  <strong>解答：</strong>PV=<span class="frac"><span class="num">$2,000,000</span><span class="den">1+6%</span></span>^10=$1,116,790
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.132 計算範例</p>
+                <p class="qtext">
+                  以本益比倍數還原法計算股價:若大發企業目前有普通股 300,000
+                  股,稅後盈餘為 2,400,000 元,現金 6,000,000
+                  元。若該企業將所有現金以每股市價 100
+                  元買回其股票。假設買回股票前後之本益比相同,請問大發公司在買回股票前之股價為何?
+                </p>
+                <p class="why">
+                  <strong>解答：</strong>股票買回股數=<span class="frac"><span class="num">$6,000,000</span><span class="den">$100</span></span>=60,000
+                  股,買回後之 EPS=<span class="frac"><span class="num">$2,400,000</span><span class="den">300,000-60,000</span></span>=10
+                  元,買回後本益比=<span class="frac"><span class="num">$100</span><span class="den">$10</span></span>=10 倍,買回前 EPS=<span class="frac"><span class="num">$2,400,000</span><span class="den">300,000</span></span>=8
+                  元,所以買回前本益比=<span class="frac"><span class="num">買回前股價</span><span class="den">$8</span></span>=10,買回前股價=80 元
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.132 計算範例</p>
+                <p class="qtext">
+                  建利公司剛發放每股現金股利 6
+                  元,已知該公司股利成長率很穩定,每年約
+                  5%,且所有股利都是現金發放,若該股票之市場折現率為
+                  15%,請問該公司股票之價格應為何?
+                </p>
+                <p class="why">
+                  <strong>解答：</strong>Ps=<span class="frac"><span class="num">D1</span><span class="den">K-g</span></span>=$6×<span class="frac"><span class="num">1+5%</span><span class="den">15%-5%</span></span>=$63
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.134 計算範例</p>
+                <p class="qtext">
+                  假設 A 公司之淨利率為 6%,資產週轉率為 2.4、自有資金比率為
+                  50%,請問目前該公司之股東權益報酬率為何?
+                </p>
+                <p class="why">
+                  <strong>解答：</strong
+                  >股東權益報酬率=<span class="frac"><span class="num">淨利-特別股股利</span><span class="den">銷貨收入</span></span> ×
+                  銷貨收入/平均總資產 × 平均總資產/平均股東權益<br />=淨利率×資產週轉率×(<span class="frac"><span class="num">1</span><span class="den">自有資金比率</span></span>)<br />=6%×2.4×(<span class="frac"><span class="num">1</span><span class="den">50%</span></span>)=28.8%
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.134 計算範例</p>
+                <p class="qtext">
+                  計算本益比:已知某公司明年股利發放率為 40%,股票必要報酬率為
+                  12%,股利成長率為 7%,請問該公司股票之合理本益比為何?
+                </p>
+                <p class="why">
+                  <strong>解答：</strong
+                  ><span class="frac"><span class="num">P</span><span class="den">EPS</span></span>=d×<span class="frac"><span class="num">1+g</span><span class="den">K-g</span></span>=40%×<span class="frac"><span class="num">1+7%</span><span class="den">12%-7%</span></span>=8.56
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.134 計算範例</p>
+                <p class="qtext">
+                  計算市價淨值比:亞聯公司在今年會計年度結束時,股東權益總額為 500
+                  萬元,流通在外股數為 25 萬股。若目前該公司股價為 75
+                  元,請問該公司之市價淨值比為何?
+                </p>
+                <p class="why">
+                  <strong>解答：</strong>每股帳面價值=<span class="frac"><span class="num">500 萬</span><span class="den">25 萬</span></span>股=20 元<br />市價淨值比=<span class="frac"><span class="num">市價</span><span class="den">帳面價值</span></span>=<span class="frac"><span class="num">75</span><span class="den">20</span></span>=3.75
+                </p>
+              </div>
+            </details>
+          </section>
+        </main>
+
+        <nav class="chapter-nav">
+          <a class="prev" href="/bank-investment/ch02-fixed-income.html"
+            ><span class="dir">← 上一章</span>固定收益證券分析</a
+          >
+          <a class="next" href="/bank-investment/ch04-technical-analysis.html"
+            ><span class="dir">下一章 →</span>證券投資技術分析</a
+          >
+        </nav>
+      </div>
+    </div>
+    <script src="/assets/nav.js"></script>
+  </body>
+</html>

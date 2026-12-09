@@ -1,0 +1,1576 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>投資組合分析｜官方題庫 投資學 CH06</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="site-nav"></div>
+      <div class="content">
+        <header class="masthead">
+          <div class="masthead-inner">
+            <span class="eyebrow"
+              >證券商高級業務員 · 官方題庫｜投資學 · 第 6 章</span
+            >
+            <h1>投資組合分析</h1>
+          </div>
+        </header>
+        <p class="crumb">
+          <a href="/index.html">高業考前重點</a> ／ 官方題庫｜投資學 ／ 第 6 章
+        </p>
+
+        <main>
+          <p class="crumb" style="margin:0 0 14px">知識點整理自教材（書 p.247–257），題庫在下方</p>
+          <section class="unit">
+            <div class="unit-head"><h2>6-1 投資組合之報酬</h2></div>
+            <div class="explain">
+              <p class="sub-label">6-1.1 投資組合之意義</p>
+              <ul>
+                <li>
+                  <strong>投資組合</strong>：將多種投資標的集合起來，避免風險過度集中於單一投資標的，以達<strong>風險分散</strong>之目的；由一種以上的證券或資產所構成的集合皆可稱為投資組合
+                </li>
+                <li>若有 n 種資產，通式：投資組合 ＝ Σ W<sub>i</sub> × X<sub>i</sub>（W<sub>i</sub> 為分配在各類資產 X<sub>i</sub> 的權數，總和為 1）</li>
+              </ul>
+
+              <p class="sub-label">6-1.2 投資組合報酬之計算</p>
+              <ul>
+                <li>投資組合的<strong>預期報酬</strong>＝個別資產預期報酬的<strong>加權平均</strong></li>
+                <li>W<sub>i</sub>：各資產權數的大小；R<sub>i</sub>：投資各資產所能獲得的預期報酬率</li>
+              </ul>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">投資組合預期報酬率 ＝ W<sub>1</sub>×R<sub>1</sub> ＋ W<sub>2</sub>×R<sub>2</sub> ＋ … ＋ W<sub>n</sub>×R<sub>n</sub> ＝ Σ W<sub>i</sub> × R<sub>i</sub></span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="unit">
+            <div class="unit-head"><h2>6-2 投資組合之風險</h2></div>
+            <div class="explain">
+              <ul>
+                <li>投資組合以<strong>標準差</strong>衡量風險，標準差愈大風險愈高</li>
+                <li>要算投資組合的標準差，須先求<strong>總合的變異數</strong>；投資組合的變異數<strong>並非</strong>由個別資產的變異數直接加權平均而得</li>
+              </ul>
+              <p class="sub-label">兩個資產組成的投資組合</p>
+              <div class="formula">
+                <div class="formula-line"><span class="seg">投資組合 ＝ W<sub>1</sub>×X<sub>1</sub> ＋ W<sub>2</sub>×X<sub>2</sub></span></div>
+                <div class="formula-line"><span class="seg">投資組合預期報酬率 ＝ W<sub>1</sub>×R<sub>1</sub> ＋ W<sub>2</sub>×R<sub>2</sub></span></div>
+                <div class="formula-line"><span class="seg">投資組合變異數 ＝ Var(W<sub>1</sub>R<sub>1</sub> ＋ W<sub>2</sub>R<sub>2</sub>)</span></div>
+                <div class="formula-line">
+                  <span class="seg">＝ W<sub>1</sub><sup>2</sup>×Var(R<sub>1</sub>) ＋ W<sub>2</sub><sup>2</sup>×Var(R<sub>2</sub>) ＋ 2×W<sub>1</sub>×W<sub>2</sub>×Cov(R<sub>1</sub>,R<sub>2</sub>)</span>
+                </div>
+                <div class="formula-line">
+                  <span class="seg">共變異數 Cov(R<sub>1</sub>,R<sub>2</sub>) ＝ ρ<sub>12</sub> × √Var(R<sub>1</sub>) × √Var(R<sub>2</sub>)</span>
+                </div>
+                <div class="formula-line">
+                  <span class="seg">投資組合變異數 ＝ W<sub>1</sub><sup>2</sup>×Var(R<sub>1</sub>) ＋ W<sub>2</sub><sup>2</sup>×Var(R<sub>2</sub>) ＋ 2×W<sub>1</sub>×W<sub>2</sub>×ρ<sub>12</sub>×√Var(R<sub>1</sub>)×√Var(R<sub>2</sub>)</span>
+                </div>
+              </div>
+              <ul>
+                <li>ρ<sub>12</sub> 為兩資產報酬率的<strong>相關係數</strong></li>
+              </ul>
+              <p class="sub-label">符號說明（看公式前先看這裡）</p>
+              <ul>
+                <li>W<sub>1</sub>、W<sub>2</sub>：兩個資產各占投資組合的<strong>比重</strong>（兩者相加＝1）；R<sub>1</sub>、R<sub>2</sub>：兩個資產的報酬率</li>
+                <li>Var(R)：報酬率的<strong>變異數</strong>，數字越大代表波動越大；σ（標準差）＝√Var，所以 √Var(R<sub>1</sub>) 就是 σ<sub>1</sub></li>
+                <li>Cov(R<sub>1</sub>,R<sub>2</sub>)：<strong>共變異數</strong>，看兩個資產報酬「一起漲跌」的程度</li>
+                <li>ρ<sub>12</sub>：<strong>相關係數</strong>，介於 －1 到 ＋1：＋1 代表完全同漲同跌、－1 代表一漲一跌完全相反、0 代表互不相干</li>
+                <li>說明：組合變異數 ＝ 兩個資產「各自的風險」（前兩項）＋ 兩者「互相影響」的部分（最後一項，由 ρ 決定）</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="unit">
+            <div class="unit-head"><h2>6-3 多角化與風險分散</h2></div>
+            <div class="explain">
+              <p class="sub-label">6-3.1 相關係數 V.S. 風險分散</p>
+              <ul>
+                <li>「不要將雞蛋放在同一個籃子裡」即說明風險分散的道理；透過多角化投資可分散風險，效果視組合內個別資產間的<strong>相關係數</strong>而定</li>
+                <li>相關係數<strong>愈大</strong>，分散效果愈差；相關係數<strong>愈小甚至為負</strong>，分散效果愈佳</li>
+              </ul>
+              <p class="sub-label">1. 相關係數 ＝ 1（完全正相關，無風險分散效果）</p>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">變異數 ＝ W<sub>1</sub><sup>2</sup>×Var(R<sub>1</sub>) ＋ W<sub>2</sub><sup>2</sup>×Var(R<sub>2</sub>) ＋ 2×W<sub>1</sub>×W<sub>2</sub>×1×√Var(R<sub>1</sub>)×√Var(R<sub>2</sub>) ＝ (W<sub>1</sub>×σ<sub>1</sub> ＋ W<sub>2</sub>×σ<sub>2</sub>)<sup>2</sup></span>
+                </div>
+                <div class="formula-line">
+                  <span class="seg"><span class="arrow">→</span> σ<sub>P</sub> ＝ W<sub>1</sub>×σ<sub>1</sub> ＋ W<sub>2</sub>×σ<sub>2</sub></span>
+                </div>
+              </div>
+              <ul>
+                <li>投資組合標準差為個別資產標準差之<strong>加權平均</strong>，無風險分散效果</li>
+                <li>說明：ρ＝1 時代入公式，右邊剛好是 (a＋b)<sup>2</sup> 的完全平方，開根號就得到 σ<sub>P</sub>＝W<sub>1</sub>σ<sub>1</sub>＋W<sub>2</sub>σ<sub>2</sub>。兩資產永遠同漲同跌，漲跌沒有互相抵銷，風險只是簡單加權，分散不到風險</li>
+              </ul>
+              <p class="sub-label">2. 相關係數介於 ＋1 與 －1 之間（不完全正相關或負相關，可分散部份風險）</p>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">變異數 ＝ W<sub>1</sub><sup>2</sup>×Var(R<sub>1</sub>) ＋ W<sub>2</sub><sup>2</sup>×Var(R<sub>2</sub>) ＋ 2×W<sub>1</sub>×W<sub>2</sub>×ρ<sub>12</sub>×√Var(R<sub>1</sub>)×√Var(R<sub>2</sub>)</span>
+                </div>
+                <div class="formula-line">
+                  <span class="seg"><span class="arrow">→</span> σ<sub>P</sub> ＜ W<sub>1</sub>×σ<sub>1</sub> ＋ W<sub>2</sub>×σ<sub>2</sub></span>
+                </div>
+              </div>
+              <ul>
+                <li>投資組合標準差<strong>小於</strong>個別資產標準差之加權平均，具有風險分散效果，可透過多角化投資分散風險</li>
+                <li>說明：ρ 小於 1，最後一項被縮小，兩資產漲跌有時會互相抵銷一部分，所以組合風險比單純加權還低；ρ 越小，抵銷越多</li>
+              </ul>
+              <p class="sub-label">3. 相關係數 ＝ －1（完全負相關，具有風險分散效果）</p>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">變異數 ＝ W<sub>1</sub><sup>2</sup>×Var(R<sub>1</sub>) ＋ W<sub>2</sub><sup>2</sup>×Var(R<sub>2</sub>) ＋ 2×W<sub>1</sub>×W<sub>2</sub>×(－1)×√Var(R<sub>1</sub>)×√Var(R<sub>2</sub>) ＝ (W<sub>1</sub>×σ<sub>1</sub> － W<sub>2</sub>×σ<sub>2</sub>)<sup>2</sup></span>
+                </div>
+                <div class="formula-line">
+                  <span class="seg"><span class="arrow">→</span> σ<sub>P</sub> ＝ |W<sub>1</sub>×σ<sub>1</sub> － W<sub>2</sub>×σ<sub>2</sub>|，σ<sub>P</sub> ＞ 0</span>
+                </div>
+              </div>
+              <ul>
+                <li>相關係數 ＝ －1，且 <strong>W<sub>1</sub>×σ<sub>1</sub> ＝ W<sub>2</sub>×σ<sub>2</sub></strong> 時，投資組合報酬率標準差可降為 <strong>0</strong></li>
+                <li>說明：ρ＝－1 時右邊變成 (a－b)<sup>2</sup>，一個漲另一個剛好跌，漲跌互相抵銷；只要兩邊「比重×標準差」一樣大，就能完全抵銷，風險降為 0</li>
+              </ul>
+
+              <p class="sub-label">6-3.2 風險分散的極限</p>
+              <ul>
+                <li>個別資產相關係數不為 1 時，可透過多角化降低風險；但無限增加資產種類<strong>不能</strong>把風險降為零</li>
+                <li>資產數增加到極限，能分散掉的是<strong>非系統風險</strong>，仍會殘留的是<strong>系統風險</strong></li>
+                <li>
+                  <strong>非系統風險</strong>：如公司遇到員工罷工、新產品開發、專利權、董監事成員、股權結構等影響其股票市場價值的事件，通常獨立發生或隨機出現，可用有效的多角化投資分散掉；又稱<strong>個別風險、公司特有風險、可分散風險</strong>
+                </li>
+                <li>
+                  <strong>系統風險</strong>：主要來自基本經濟或政治因素的影響，如經濟成長、政府政策、通貨膨脹、政治因素等；幾乎所有金融性資產均受「全面性」因素影響，多角化也難分散；又稱<strong>市場風險、不可分散風險</strong>，通常以<strong>貝它係數（β）</strong>衡量
+                </li>
+              </ul>
+              <div class="diagram-card">
+                <svg viewBox="0 0 240 122" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:240px"><polyline points="30.0,105.0 225.0,105.0" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><polyline points="218.7,108.0 225.0,105.0 218.7,102.0" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><polyline points="30.0,105.0 30.0,8.0" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><polyline points="33.0,14.3 30.0,8.0 27.0,14.3" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><text x="225" y="119" font-size="11" fill="#8a8a8a" text-anchor="end">投資組合中的資產數目</text><text x="34" y="6" font-size="11" fill="#8a8a8a" text-anchor="start">總風險</text><polyline points="35.0,22.0 48.0,45.0 62.0,62.0 80.0,76.0 105.0,84.0 140.0,88.0 205.0,90.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><polyline points="30.0,92.0 215.0,92.0" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4"/><text x="125" y="45" font-size="10" fill="currentColor" text-anchor="start">非系統風險（可分散）</text><polyline points="122.0,48.0 85.0,70.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/><polyline points="88.9,64.2 85.0,70.0 92.0,69.4" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/><text x="48" y="102" font-size="10" fill="currentColor" text-anchor="start">系統風險（不可分散）</text></svg>
+                <p class="cap">風險分散的極限（示意圖，依書上圖形繪製）</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="unit">
+            <div class="unit-head"><h2>6-4 貝它係數(β)</h2></div>
+            <div class="explain">
+              <p class="sub-label">6-4.1 貝它係數的意義</p>
+              <ul>
+                <li>貝它係數（β）衡量個別資產或投資組合<strong>系統風險</strong>的大小，即其報酬率變動對市場報酬率變動的<strong>敏感度</strong></li>
+              </ul>
+
+              <p class="sub-label">6-4.2 貝它係數之計算</p>
+              <div class="formula">
+                <div class="formula-line">
+                  <span class="seg">β<sub>i</sub> ＝</span>
+                  <span class="frac"><span class="num">Cov(R<sub>i</sub>,R<sub>m</sub>)</span><span class="den">Var(R<sub>m</sub>)</span></span>
+                  <span class="seg">＝ ρ<sub>i,m</sub> ×</span>
+                  <span class="frac"><span class="num">σ<sub>i</sub></span><span class="den">σ<sub>m</sub></span></span>
+                </div>
+              </div>
+              <ul>
+                <li>其值表示市場報酬率變動 1% 時，個別資產或投資組合報酬率會變動的百分比</li>
+                <li>β ＝ 1：報酬率與市場同步變動（市場變動 1%，資產也變動 1%）</li>
+                <li>β ＞ 1：報酬率變動幅度比市場大，系統風險<strong>較高</strong></li>
+                <li>β ＜ 1：系統風險<strong>較小</strong></li>
+                <li>投資組合的貝它係數＝其個別證券貝它係數的<strong>加權平均</strong></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="unit">
+            <div class="unit-head"><h2>6-5 市場投資組合</h2></div>
+            <div class="explain">
+              <p class="sub-label">6-5.1 市場投資組合的意義</p>
+              <ul>
+                <li>市場投資組合包括市場上<strong>所有</strong>資產或證券的投資組合，通常以臺灣證券交易所之全部上市股票來代替</li>
+              </ul>
+
+              <p class="sub-label">6-5.2 市場投資組合的風險</p>
+              <ul>
+                <li>所含資產種類眾多，<strong>非系統風險</strong>會被多角化分散掉，僅剩下<strong>系統風險</strong></li>
+                <li>貝它係數衡量個別資產或投資組合報酬率與市場報酬率的敏感度；β＞1 代表報酬率變動較市場大，反之較小；市場投資組合的報酬率即市場報酬率，因此其貝它係數應等於 <strong>1</strong></li>
+                <li>市場投資組合的貝它係數為 1，但<strong>不表示沒有風險</strong>，因為其標準差不等於 0</li>
+              </ul>
+            </div>
+          </section>
+          <section class="unit">
+            <div class="unit-head">
+              <h2>題庫與解析</h2>
+            </div>
+            <details class="practice" open>
+              <summary class="practice-label">官方題庫（98 題）（書上題號 1–98）</summary>
+              <div class="q-item">
+                <p class="qno">書 p.256 第 1 題</p>
+                <p class="qtext">市場風險是指:</p>
+                <div class="opts">
+                  <div class="opt">A．系統、可分散風險</div>
+                  <div class="opt">B．非系統、可分散風險</div>
+                  <div class="opt right">C．系統、不可分散風險</div>
+                  <div class="opt">D．非系統、不可分散風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>市場風險,又稱為不可分散風險或系統性風險。而此類風險主要是來自一些基本經濟或政治因素的影響,幾乎所有金融資產均會受到此類「全面性」因素的影響,即使透過多角化的投資動作,亦很難將此類的風險分散掉。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.256 第 2 題</p>
+                <p class="qtext">若投資甲證券報酬率為 12%的機率是 40%,報酬率為 8%的機率是 30%,報酬率為 20%的機率是 30%,則甲證券的期望報酬率為?</p>
+                <div class="opts">
+                  <div class="opt right">A．13.2%</div>
+                  <div class="opt">B．15.5%</div>
+                  <div class="opt">C．19.5%</div>
+                  <div class="opt">D．21%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂期望報酬率是一種平均數(期望值)的概念,其權數為不同狀況下發生的機率。預期報酬率=(12%×0.4)+(8%×0.3)+(20%×0.3)=13.2%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.256 第 3 題</p>
+                <p class="qtext">哪個事件屬於不可分散風險?</p>
+                <div class="opts">
+                  <div class="opt right">A．英國脫離歐盟造成國際股市下跌</div>
+                  <div class="opt">B．國內某食品公司使用不合格食材造成該公司股價大跌</div>
+                  <div class="opt">C．某上市公司無預警倒閉</div>
+                  <div class="opt">D．某公司員工罷工</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>不可分散風險是指無法透過投資組合的方式來消除的風險,又稱為市場風險、系統風險。這種風險係由社會、經濟、政治因素所導致的事件所引起的。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.256 第 4 題</p>
+                <p class="qtext">有一投資組合由甲、乙兩股票組成,在何種情況下投資組合報酬之標準差會是甲、乙兩股票個別標準差之加權平均?</p>
+                <div class="opts">
+                  <div class="opt">A．兩股票報酬率相關係數=0</div>
+                  <div class="opt right">B．兩股票報酬率相關係數=1</div>
+                  <div class="opt">C．兩股票報酬率相關係數=-1</div>
+                  <div class="opt">D．任何情況下,投資組合標準差均為個別標準差之加權平均</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>相關係數=1,則投資組合標準差σp=W1σ1+W2σ2
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.257 第 5 題</p>
+                <p class="qtext">若甲證券之平均報酬為18%,標準差為0.20,而乙證券之平均報酬為4%,標準差為0.10,若二證券為完全負相關,其共變異數為何?</p>
+                <div class="opts">
+                  <div class="opt">A．0.05</div>
+                  <div class="opt">B．0.30</div>
+                  <div class="opt right">C．-0.02</div>
+                  <div class="opt">D．-0.04</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>ρ甲乙 = σ甲乙 / (σ甲σ乙),-1 = σ甲乙 / (0.2×0.1),σ甲乙 = -1×0.2×0.1 = -0.02
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.257 第 6 題</p>
+                <p class="qtext">假設兩股票報酬率之相關係數為-1,甲股票預期報酬率為0.10,報酬率標準差為0.20,乙股票之預期報酬率為0.06,報酬率標準差為0.10,若想利用甲、乙兩股票組成一無風險投資組合時,則其比重分配應為何?</p>
+                <div class="opts">
+                  <div class="opt right">A．1:2</div>
+                  <div class="opt">B．1:3</div>
+                  <div class="opt">C．1:4</div>
+                  <div class="opt">D．2:3</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>兩股票報酬率之相關係數為-1,則投資組合標準差 σP = |W1×σ1 - W2×σ2|;則 W甲×0.20 - W乙×0.10 = 0,又 W甲 + W乙 = 1 → W甲 = <span class="frac"><span class="num">1</span><span class="den">3,</span></span>W乙 = <span class="frac"><span class="num">2</span><span class="den">3</span></span>
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.257 第 7 題</p>
+                <p class="qtext">若無風險利率為4%,市場組合之期望報酬率為10%。根據分析,甲股票報酬率11%,β係數為0.8,乙股票報酬率為12%,β係數為1.5。依照CAPM,下列何者為適當的買賣策略?</p>
+                <div class="opts">
+                  <div class="opt right">A．買進甲股、賣出乙股</div>
+                  <div class="opt">B．賣出甲股、買進乙股</div>
+                  <div class="opt">C．甲、乙股皆賣出</div>
+                  <div class="opt">D．甲、乙股皆買進</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>甲股票預期報酬率為=4%+0.8(10%-4%)=8.8%&lt;11%,應該買進。乙股票預期報酬率為=4%+1.5(10%-4%)=13%&gt;12%,應該賣出。所以應該買進甲股、賣出乙股。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.257 第 8 題</p>
+                <p class="qtext">甲分配其資金之80%投資股票,預期報酬率為25%,另外20%投資債券,預期報酬率為6%。請問其投資組合預期報酬率為何?</p>
+                <div class="opts">
+                  <div class="opt">A．12.8%</div>
+                  <div class="opt right">B．21.2%</div>
+                  <div class="opt">C．31%</div>
+                  <div class="opt">D．16.4%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>投資組合報酬率=80%×25%+20%×6%=21.2%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.257 第 9 題</p>
+                <p class="qtext">兩檔股票報酬率之間的相關係數(coefficient of correlation)最不可能是下列何者?</p>
+                <div class="opts">
+                  <div class="opt right">A．1.84</div>
+                  <div class="opt">B．0.27</div>
+                  <div class="opt">C．0</div>
+                  <div class="opt">D．-0.46</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>兩檔股票報酬率之間的相關係數應介於+1與-1之間。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.258 第 10 題</p>
+                <p class="qtext">貝它(Beta)係數為負的證券最能:</p>
+                <div class="opts">
+                  <div class="opt">A．提高投資組合報酬率</div>
+                  <div class="opt right">B．降低投資組合風險</div>
+                  <div class="opt">C．提高夏普(Sharpe)績效指標</div>
+                  <div class="opt">D．提高投資組合風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>貝它係數為負,表示該證券報酬率的波動和市場報酬率波動呈反方向的關係。根據投資組合分散風險的原理,投資組合標的間的波動相關係數愈低,甚至為負愈能達到風險分散的效果。βi = <span class="frac"><span class="num">Cov(Ri,Rm)</span><span class="den">Var(Rm)</span></span> = ρi,m × <span class="frac"><span class="num">σi</span><span class="den">σm</span></span>
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.258 第 11 題</p>
+                <p class="qtext">禹英計劃投資期間為一年,對禹英來說,連續投資90天國庫券會面臨到下列何種風險?</p>
+                <div class="opts">
+                  <div class="opt">A．信用風險</div>
+                  <div class="opt">B．匯率風險</div>
+                  <div class="opt">C．違約風險</div>
+                  <div class="opt right">D．再投資利率風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂再投資風險是指債券持有人收到利息後,可將之再投資到其他資產上孳息,因此再投資的利率高低將會直接影響投資人最後的投資報酬率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.258 第 12 題</p>
+                <p class="qtext">任何一證券的貝它(Beta)係數,其可能的範圍為:</p>
+                <div class="opts">
+                  <div class="opt">A．必須大於0</div>
+                  <div class="opt">B．必須介於-1與+1之間</div>
+                  <div class="opt">C．必須介於0與1之間</div>
+                  <div class="opt right">D．無任何限制</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>βi = <span class="frac"><span class="num">Cov(Ri,Rm)</span><span class="den">Var(Rm)</span></span> = ρi,m × <span class="frac"><span class="num">σi</span><span class="den">σm</span></span>。Cov(Ri,Rm):表個別資產與市場在報酬率上之共變異數;ρi,m:個別資產與市場之相關係數;Var(Rm):市場報酬率之變異數。由上面公式可知,所求得的β值可能大於、等於或小於1(或負值),因此沒有範圍的限制。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.258 第 13 題</p>
+                <p class="qtext">某甲投資者計劃投資期間為1年,則對甲投資者來說,下列哪一種為無風險證券?</p>
+                <div class="opts">
+                  <div class="opt">A．一年到期之公司債</div>
+                  <div class="opt right">B．一年到期之國庫券</div>
+                  <div class="opt">C．銀行6個月定存單</div>
+                  <div class="opt">D．30天到期之商業本票</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>以本題為例,就選項(1)和(2)比較:雖然都是一年到期,但由國家發行的國庫券發生的違約風險最小。另選項(3)及選項(4)之投資天期皆未滿一年,投資期滿後將面臨再投資風險,故選項(2)風險最低。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.258 第 14 題</p>
+                <p class="qtext">若市場投資組合期望報酬與報酬標準差分別為12%與20%,無風險利率為2%。投資組合P為一效率投資組合,其報酬標準差為30%,則投資組合P之期望報酬為:</p>
+                <div class="opts">
+                  <div class="opt right">A．17.0%</div>
+                  <div class="opt">B．18.0%</div>
+                  <div class="opt">C．20.0%</div>
+                  <div class="opt">D．24.5%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>落在資本市場線為效率投資組合,故投資組合P之期望報酬 E(RP) = RF + <span class="frac"><span class="num">E(RM) - RF</span><span class="den">σ</span></span>(RM)×σ(RP) = 2% + <span class="frac"><span class="num">12% - 2%</span><span class="den">20%</span></span> × 30% = 17%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.259 第 15 題</p>
+                <p class="qtext">俊浩將其資金的35%投資於預期報酬率(expected rate of return)為0.18且變異數(variance)為0.10之風險性資產(risky asset),剩下的65%投資於報酬率為0.04之國庫券。試問:該投資組合的預期報酬率(expected rate of return)及標準差(standard deviation)各為多少?</p>
+                <div class="opts">
+                  <div class="opt">A．0.087;0.144</div>
+                  <div class="opt">B．0.087;0.063</div>
+                  <div class="opt">C．0.096;0.126</div>
+                  <div class="opt right">D．0.089;0.111</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>E(Rp) = 0.35(18%) + 0.65(4%) = 8.9%; σp = W1×σ1 + W2×σ2 因65%投資於國庫券,該投資組合之標準差為0,因此 σp = 0.35 × √0.10 + 0.65 × 0 ,σp = 11.07%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.259 第 16 題</p>
+                <p class="qtext">當貝它係數=0.8,表示:</p>
+                <div class="opts">
+                  <div class="opt right">A．系統風險較小</div>
+                  <div class="opt">B．個別資產報酬率變動的幅度會比市場報酬率大</div>
+                  <div class="opt">C．市場報酬率變動1%時,個別資產報酬率變動2%</div>
+                  <div class="opt">D．無系統風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>若貝它係數&lt;1,則表示個別資產報酬率變動的幅度會比市場報酬率小,故其系統風險較小。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.259 第 17 題</p>
+                <p class="qtext">市場投資組合的風險為何?</p>
+                <div class="opts">
+                  <div class="opt">A．僅有非系統風險</div>
+                  <div class="opt right">B．貝它係數為1</div>
+                  <div class="opt">C．其標準差為0</div>
+                  <div class="opt">D．沒有風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>由於市場投資組合之報酬率即所謂的市場報酬率,因此其貝它係數應等於1。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.259 第 18 題</p>
+                <p class="qtext">報酬率變異數高的股票:</p>
+                <div class="opts">
+                  <div class="opt">A．受到市場因素變動的影響也必定高</div>
+                  <div class="opt">B．受到個別因素變動的影響也必定高</div>
+                  <div class="opt right">C．其波動程度必定很大</div>
+                  <div class="opt">D．其期望報酬率也必定高</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>股票報酬率的變異數,即代表該股票報酬率偏離平均數的一種波動程度。而這種波動程度,會受到包括市場因素(會影響所有股票)及個別因素(只影響特定股票)的干擾,未必何者影響高。而依CAPM,期望報酬率和市場(系統)風險呈正相關而非資產總體風險之變異數。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.260 第 19 題</p>
+                <p class="qtext">股票之個別風險為:</p>
+                <div class="opts">
+                  <div class="opt">A．系統的、可分散風險</div>
+                  <div class="opt right">B．非系統的、可分散風險</div>
+                  <div class="opt">C．系統的、不可分散風險</div>
+                  <div class="opt">D．非系統的、不可分散風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>股票的個別風險,又稱為可分散風險或非系統性風險。如公司員工罷工、新產品開發等等皆會影響股票價值,而此類事件通常是獨立發生或隨機出現,因此可利用有效的多角化投資將此類事件所導致的風險分散掉。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.260 第 20 題</p>
+                <p class="qtext">假設稻禾公司目前的股價為200元,預期一年後可漲至222元,無風險利率為2%,該股票β值為1.5,則市場投資組合之預期報酬率應為多少?</p>
+                <div class="opts">
+                  <div class="opt right">A．8%</div>
+                  <div class="opt">B．9%</div>
+                  <div class="opt">C．10%</div>
+                  <div class="opt">D．11%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong><span class="frac"><span class="num">222-200</span><span class="den">200</span></span>=11%, <span class="frac"><span class="num">11%-2%</span><span class="den">1.5</span></span>+2%=8%。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.260 第 21 題</p>
+                <p class="qtext">哪一項投資組合的非系統風險較「小」?</p>
+                <div class="opts">
+                  <div class="opt">A．電子產業之股票型基金</div>
+                  <div class="opt right">B．依臺灣公司治理100指數發行之ETF</div>
+                  <div class="opt">C．某績優公司個別股票</div>
+                  <div class="opt">D．綠能產業趨勢基金</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂非系統風險,是指會影響某特定股票的因素,可透過投資組合之多樣化有效地分散非系統性風險,這項好處是選項(3)單一個股所無法達成的。選項(1)(4)無法分散產業風險,選項(2)係從所有上市公司中篩選出公司治理最佳前一百家公司,包含各產業且公司治理優良,相較單一產業及個別股票,非系統風險較低。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.260 第 22 題</p>
+                <p class="qtext">下列有關市場投資組合(Market Portfolio)理論之描述,何者不正確?</p>
+                <div class="opts">
+                  <div class="opt">A．包含市場上所有證券</div>
+                  <div class="opt right">B．每個證券之投資比重相等</div>
+                  <div class="opt">C．為效率投資組合</div>
+                  <div class="opt">D．具有風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>市場投資是包括了市場上所有的證券,但每個證券之權重並不相同,且會落在效率前緣上,為效率的投資組合。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.260 第 23 題</p>
+                <p class="qtext">投資組合分析中假設股票報酬率呈常態分配,而此種假設對股票之價格風險為何?</p>
+                <div class="opts">
+                  <div class="opt">A．僅考慮下跌之風險</div>
+                  <div class="opt">B．僅考慮上漲之風險</div>
+                  <div class="opt">C．忽略了下跌之風險</div>
+                  <div class="opt right">D．同時考慮了上漲及下跌對稱之風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂常態分配是指報酬率偏離平均值而造成的分布情形,這種偏離的涵意包括大於和小於平均值的情況,而且發生大和小的機率是相當的,因此已同時考慮到價格上漲及下跌對稱之風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.261 第 24 題</p>
+                <p class="qtext">已知最適風險投資組合(optimal risky portfolio)的預期報酬率為7.5%、標準差為20%,無風險利率為3.5%。請問:最佳可行的資本配置線(CAL)的斜率為多少?</p>
+                <div class="opts">
+                  <div class="opt">A．0.64</div>
+                  <div class="opt">B．0.39</div>
+                  <div class="opt">C．0.13</div>
+                  <div class="opt right">D．0.2</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong><span class="frac"><span class="num">7.5%-3.5%</span><span class="den">20%</span></span> = 0.2。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.261 第 25 題</p>
+                <p class="qtext">理論上,市場投資組合中所包含之證券為:</p>
+                <div class="opts">
+                  <div class="opt">A．上市滿1年之證券</div>
+                  <div class="opt">B．績優股</div>
+                  <div class="opt">C．各產業中具代表性之證券</div>
+                  <div class="opt right">D．市場所有證券</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>理論上,市場投資組合應包括市場上所有可買賣有價值的資產。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.261 第 26 題</p>
+                <p class="qtext">所謂「已分散風險之投資組合」(Well-Diversified Portfolio),其特性為:</p>
+                <div class="opts">
+                  <div class="opt">A．貝它(Beta)係數等於1</div>
+                  <div class="opt">B．期望報酬率應等於無風險利率</div>
+                  <div class="opt">C．報酬不受市場因素的影響</div>
+                  <div class="opt right">D．報酬受個別證券因素的影響程度很小</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂「已分散風險之投資組合」,是指藉由多角化的投資方式成功地消除組合中的非系統風險,而只留下不可分散的系統風險。故其受個別證券因素的影響很小。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.261 第 27 題</p>
+                <p class="qtext">下列何者最不可能是兩檔股票報酬率之間的相關係數(coefficient of correlation)?</p>
+                <div class="opts">
+                  <div class="opt">A．-0.77</div>
+                  <div class="opt">B．0.95</div>
+                  <div class="opt">C．0</div>
+                  <div class="opt right">D．1.05</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>兩項資產報酬率之相關係數應介於+1與-1之間。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.261 第 28 題</p>
+                <p class="qtext">下列有關風險分散之敘述,何者正確?</p>
+                <div class="opts">
+                  <div class="opt">A．一個完全分散的投資組合,由於風險均已分散,其報酬率應等於無風險利率</div>
+                  <div class="opt right">B．完全分散風險的投資組合,並未能將所有風險消除</div>
+                  <div class="opt">C．完全分散風險的投資組合,其報酬率應較無風險利率為低</div>
+                  <div class="opt">D．系統風險和非系統風險皆可經由投資組合完全分散</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>完全分散的投資組合中,被分散的只是非系統風險,其預期報酬率仍要視其β的大小(系統風險)而定。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.262 第 29 題</p>
+                <p class="qtext">下列何者可衡量投資風險?</p>
+                <div class="opts">
+                  <div class="opt right">A．標準差</div>
+                  <div class="opt">B．報酬率</div>
+                  <div class="opt">C．本益比</div>
+                  <div class="opt">D．移動平均數</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>在財務管理中,一般有以下幾種指標來衡量投資風險:1.標準差:用於衡量總風險;2.報酬率指投資的收益率;3.本益比為每股市價/每股盈餘(EPS)。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.262 第 30 題</p>
+                <p class="qtext">某投資組合有60%的機率,其報酬率為10%;40%的機率,其報酬率為5%。如目前國庫券的票面利率為6%,則該投資組合的風險溢酬應為:</p>
+                <div class="opts">
+                  <div class="opt">A．11%</div>
+                  <div class="opt">B．1%</div>
+                  <div class="opt right">C．2%</div>
+                  <div class="opt">D．15%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>預期報酬率=無風險利率+風險溢酬=(0.6×10%)+(0.4×5%)=8%;國庫券利率=6%=無風險利率,所以風險溢酬=8%-6%=2%。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.262 第 31 題</p>
+                <p class="qtext">下列敘述何者「不正確」?</p>
+                <div class="opts">
+                  <div class="opt right">A．增加資產種類一定可使風險分散效果更好</div>
+                  <div class="opt">B．不能賣空下,股票之間相關係數愈低,風險分散之效果愈好</div>
+                  <div class="opt">C．股票之風險溢酬愈高,其貝它係數愈大</div>
+                  <div class="opt">D．投資組合之建構多以平均數-變異數分析為基礎</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>若加入投資組合之資產,其系統風險很大,即使更多的資產也不見得會使投資組合總風險降低。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.262 第 32 題</p>
+                <p class="qtext">投資組合的預期報酬為投資組合中之個別資產的:</p>
+                <div class="opts">
+                  <div class="opt">A．預期報酬算術平均</div>
+                  <div class="opt">B．預期報酬相乘</div>
+                  <div class="opt right">C．預期報酬加權平均</div>
+                  <div class="opt">D．實現報酬加權平均</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>將投資組合中之個別資產的預期報酬加權平均,即為投資組合的預期報酬。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.262 第 33 題</p>
+                <p class="qtext">當投資組合內個別資產間的相關係數為0時,代表:</p>
+                <div class="opts">
+                  <div class="opt">A．無風險分散效果</div>
+                  <div class="opt right">B．有風險分散效果</div>
+                  <div class="opt">C．風險分散達到最佳</div>
+                  <div class="opt">D．風險分散優於相關係數為-1之投資組合</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>當個別資產相關係數介於+1與-1之間時,投資組合標準差小於個別資產標準差之加權平均,具有風險分散的效果。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.262 第 34 題</p>
+                <p class="qtext">若甲股票的標準差為0.25,甲和乙股票的共變異數是0.005,甲和乙股票的相關係數為0.5,則乙股票的標準差為</p>
+                <div class="opts">
+                  <div class="opt">A．0.125</div>
+                  <div class="opt right">B．0.04</div>
+                  <div class="opt">C．0.15</div>
+                  <div class="opt">D．0.02</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>Cov(R甲,R乙) = ρ甲乙 × σ甲 × σ乙;σ乙 = <span class="frac"><span class="num">0.005</span><span class="den">0.5 × 0.25</span></span> = 0.04
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.263 第 35 題</p>
+                <p class="qtext">根據資本市場線之最適投資組合之選擇,攻擊型(Aggressive)的投資人將會如何選擇?</p>
+                <div class="opts">
+                  <div class="opt">A．投資於市場投資組合之資金等於全部自有資金</div>
+                  <div class="opt">B．投資於市場投資組合之權重介於0,1之間</div>
+                  <div class="opt">C．完全投資於無風險資產</div>
+                  <div class="opt right">D．所有資金均投入市場投資組合</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>在資本市場線存在下,最適投資組合之選擇條件為:投資人效用無異曲線與資本市場線的相切之處。攻擊型的投資人,會選擇在市場投資組合右上方之投資組合,該組合係由放空無風險資產(借入資金)與買入市場投資組合所形成。<br />※ 書上原文不一致：解析說攻擊型投資人是「借入資金、買進市場投資組合」（投入金額超過自有資金，位於市場投資組合右上方），與印出的答案 (4)「所有資金均投入市場投資組合」字面不完全吻合。這題以書上答案 (4) 為準；觀念上記得：攻擊型投資人在 CML 上位於市場投資組合右上方、權重大於 1。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.263 第 36 題</p>
+                <p class="qtext">在投資組合總風險中與市場投資組合有關風險稱為:</p>
+                <div class="opts">
+                  <div class="opt">A．非系統風險</div>
+                  <div class="opt right">B．系統風險</div>
+                  <div class="opt">C．特有風險</div>
+                  <div class="opt">D．企業風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>投資組合總風險=系統風險+非系統風險,其中非系統風險可透過多角化投資來分散,因此與市場投資組合有關的風險只剩下系統風險,又稱為不可分散風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.263 第 37 題</p>
+                <p class="qtext">關於臺灣公司治理100指數之敘述,何者「不正確」?</p>
+                <div class="opts">
+                  <div class="opt">A．原則從最近1年公司治理評鑑結果前20%的股票中篩選</div>
+                  <div class="opt right">B．定期審核以外之期間,成分股因故剔除,將即按順位遞補後續排名公司</div>
+                  <div class="opt">C．每一營業日收盤後發布一次「報酬指數」</div>
+                  <div class="opt">D．於股市交易時間內,每5秒計算1次「市值指數」</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>臺灣公司治理100指數,每年7月進行成分股審核,依下列原則篩選:(一)流動性檢驗、(二)公司治理評鑑篩選原則、(三)財務指標:1.每股淨值 2.稅後淨利及營收成長率、(四)非量化指標等原則篩選。期間成分股可能因公司分割而增加,亦可能因故剔除而使成分股不足100家。於股市交易時間內發布即時計算之「市值指數」,並於每一營業日收盤後,發布一次「報酬指數」。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.263 第 38 題</p>
+                <p class="qtext">某一證券之報酬率標準差愈大,則其總風險:</p>
+                <div class="opts">
+                  <div class="opt right">A．愈大</div>
+                  <div class="opt">B．愈小</div>
+                  <div class="opt">C．不變</div>
+                  <div class="opt">D．不一定</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>標準差是指報酬率偏離平均值的平均程度,也就是衡量報酬率變異的絕對指標,所以標準差愈大,表示其遭遇下跌的機率較大,因此風險自然較大。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.264 第 39 題</p>
+                <p class="qtext">一個投資組合中包含甲股票2,000股,每股40元,和乙股票4,000股,每股30元,則甲股票在投資組合中所占的權重應為:</p>
+                <div class="opts">
+                  <div class="opt">A．1/2</div>
+                  <div class="opt">B．1/3</div>
+                  <div class="opt">C．1/4</div>
+                  <div class="opt right">D．2/5</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>權重=<span class="frac"><span class="num">該股票的價值</span><span class="den">投資組合價值</span></span>,而本題投資組合中包含甲、乙二股票→甲所占的權重=2,000×<span class="frac"><span class="num">40</span><span class="den">(2,000×40)+(4,000×30)</span></span>=<span class="frac"><span class="num">2</span><span class="den">5</span></span>
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.264 第 40 題</p>
+                <p class="qtext">一個無風險性資產的報酬率標準差為:</p>
+                <div class="opts">
+                  <div class="opt">A．1</div>
+                  <div class="opt right">B．0</div>
+                  <div class="opt">C．-1</div>
+                  <div class="opt">D．5</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>標準差在統計上的意義是,一群資料和其平均值的離散分配。因此當某一資產一年內其情況無論好壞,其所能收到的報酬率皆固定時,則該資產的標準差必為0,而我們稱此類資產為無風險性資產。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.264 第 41 題</p>
+                <p class="qtext">如果預期通貨膨脹率為零,則名目利率:</p>
+                <div class="opts">
+                  <div class="opt">A．大於實質利率</div>
+                  <div class="opt right">B．等於實質利率</div>
+                  <div class="opt">C．小於實質利率</div>
+                  <div class="opt">D．資料不足,無法判斷</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>由Fisher Equation:Ri = ri + π。其中,Ri:名目利率;ri:實質利率;π:預期通膨率→當π=0,Ri = ri。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.264 第 42 題</p>
+                <p class="qtext">同一國家中下列何者「不屬於」無風險資產?</p>
+                <div class="opts">
+                  <div class="opt">A．公債</div>
+                  <div class="opt">B．國庫券</div>
+                  <div class="opt right">C．公司債</div>
+                  <div class="opt">D．央行儲蓄券</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>在本題中,所討論風險的大小是立基在同一國家中而言。公債、國庫券、央行儲蓄券皆同樣是中央政府發行的,其發生風險的可能性一定比個別公司發行的來得低,因為通常假設國家是不會倒,但再好的公司卻都可能倒。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.264 第 43 題</p>
+                <p class="qtext">甲為風險趨避的投資者;乙為風險趨避程度較甲低的投資者。若兩人同時進入某一投資市場,其所選擇投資標的的「不同」在於:</p>
+                <div class="opts">
+                  <div class="opt">A．在相同的風險下,乙會要求較高的報酬</div>
+                  <div class="opt">B．在相同的報酬下,甲能夠忍受較高的風險</div>
+                  <div class="opt">C．在相同的風險下,甲會要求較低的報酬</div>
+                  <div class="opt right">D．在相同的報酬下,乙能夠忍受較高的風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂風險趨避者,報酬對其是正常財,而風險對其是劣等財。因此在相同的風險下,乙會要求較低報酬;在相同的報酬下,乙能忍受較高的風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.265 第 44 題</p>
+                <p class="qtext">當在衡量投資標的時,對於一個投資人而言,追求利潤下最重要的限制條件應是:</p>
+                <div class="opts">
+                  <div class="opt">A．交易便利性</div>
+                  <div class="opt">B．交易成本</div>
+                  <div class="opt">C．各種稅</div>
+                  <div class="opt right">D．風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>通常假設投資人為風險趨避者,對報酬是愈高愈好,對風險是愈低愈好。且在相同的報酬率下,要求風險愈小;或是在相同的風險下,要求報酬率愈高愈好。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.265 第 45 題</p>
+                <p class="qtext">下列何種事件的發生,是屬於「非系統風險」?</p>
+                <div class="opts">
+                  <div class="opt">A．政府宣布調整存款準備率,上一季經濟成長率為6.1%</div>
+                  <div class="opt">B．中國台海演習</div>
+                  <div class="opt">C．通貨膨脹率維持穩定</div>
+                  <div class="opt right">D．公司員工罷工</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>非系統風險簡單來說,是指只會影響個別公司的事件,如公司罷工、產品開發成功與否等,所以又稱為個別公司風險。而其他之項目,很明顯地皆是會影響所有公司的事件,屬系統風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.265 第 46 題</p>
+                <p class="qtext">甲、乙兩股票的預期報酬率為10%、20%,報酬率標準差分別為15%、45%,且兩股票的相關係數為-1,若投資人欲將投資組合的報酬率標準差降為零,兩股票的投資比重應為:</p>
+                <div class="opts">
+                  <div class="opt right">A．甲:75%,乙:25%</div>
+                  <div class="opt">B．甲:25%,乙:75%</div>
+                  <div class="opt">C．甲:66.67%,乙:33.33%</div>
+                  <div class="opt">D．甲:50%,乙:50%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>令 wj 和 wk 分別為甲股票和乙股票之投資比重;則 wj + wk = 1,wk = 1 - wj;σ(Rp) = [wj²σ²(Rj) + wk²σ²(Rk) + 2wjwkρσ(Rj)σ(Rk)]^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>);ρ=-1 → σ(Rp) = |wjσ(Rj) - (1-wj)σ(Rk)| = 0;wj = <span class="frac"><span class="num">σ(Rk)</span><span class="den">σ(Rj)+σ(Rk)</span></span> = <span class="frac"><span class="num">45%</span><span class="den">15%+45%</span></span> = 75%; wk = 25%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.265 第 47 題</p>
+                <p class="qtext">某一債券以1,000元購得,年中取得債息100元,且在一年後將該債券以950元賣出,其報酬率則為:</p>
+                <div class="opts">
+                  <div class="opt">A．-8%</div>
+                  <div class="opt">B．2%</div>
+                  <div class="opt right">C．5%</div>
+                  <div class="opt">D．2.5%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>報酬率=<span class="frac"><span class="num">收益(或損失)</span><span class="den">付出之本金</span></span>。收益為100+(950-1,000)=50,本金為1,000→<span class="frac"><span class="num">50</span><span class="den">1,000</span></span>=5%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.265 第 48 題</p>
+                <p class="qtext">下列敘述何者為「正確」?</p>
+                <div class="opts">
+                  <div class="opt right">A．當投資人增加投資組合中之資產種類時,能降低非系統風險</div>
+                  <div class="opt">B．當投資人將所有資金投資於許多資產時,則該投資組合總風險之大部分來自於個別資產之總風險</div>
+                  <div class="opt">C．當投資人增加投資組合中資產種類時,投資組合之期望報酬率會因風險分散而增加</div>
+                  <div class="opt">D．當兩資產報酬率呈完全正相關時,投資人有可能組成一無風險投資組合</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>選項(2)錯誤,當投資人將所有資金投資於許多資產時,則該投資組合總風險之大部分來自於系統風險。選項(3)錯誤,投資組合之期望報酬率會隨風險分散而降低。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.266 第 49 題</p>
+                <p class="qtext">以下風險來源中,哪一項與通貨膨脹最直接相關?</p>
+                <div class="opts">
+                  <div class="opt">A．利率風險</div>
+                  <div class="opt">B．流動性風險</div>
+                  <div class="opt right">C．購買力風險</div>
+                  <div class="opt">D．違約風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>流動性風險(Liquidity Risk):是指債券的買入或賣出的難易程度,和市場的活絡程度有關。購買力風險(Inflation Risk):又稱為通貨膨脹風險,是因債券的利息和本金固定,一旦在持有期間內發生通貨膨脹將使購買力下降。違約風險(Default Risk):又稱信用風險,是指債券發行者無力償付利息和本金時發生的風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.266 第 50 題</p>
+                <p class="qtext">若投資甲證券報酬率為15%的機率是20%,報酬率為20%的機率是40%,報酬率為25%的機率是40%,則甲證券的期望報酬率為?</p>
+                <div class="opts">
+                  <div class="opt">A．12.5%</div>
+                  <div class="opt">B．15.5%</div>
+                  <div class="opt">C．19.5%</div>
+                  <div class="opt right">D．21%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂期望報酬率是一種平均數(期望值)的概念,其權數為不同狀況下發生的機率。預期報酬率=(15%×0.2)+(20%×0.4)+(25%×0.4)=21%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.266 第 51 題</p>
+                <p class="qtext">一般而言,何者為衡量個別證券報酬率相對於市場投資組合報酬率的變動程度?</p>
+                <div class="opts">
+                  <div class="opt">A．變異數</div>
+                  <div class="opt">B．標準差</div>
+                  <div class="opt">C．變異係數</div>
+                  <div class="opt right">D．貝它(Beta)係數</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>一般而言,我們用貝它值來衡量系統風險,也就是個別證券報酬率相對於市場投資組合報酬率的變動程度。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.266 第 52 題</p>
+                <p class="qtext">衡量風險時,需考慮到多方面的風險來源,例如:發生恐怖攻擊即屬於</p>
+                <div class="opts">
+                  <div class="opt">A．企業風險</div>
+                  <div class="opt">B．財務風險</div>
+                  <div class="opt right">C．市場風險</div>
+                  <div class="opt">D．流動性風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>系統性風險(市場風險)是會影響市場上所有資產價格的總體性事件,例如石油危機、恐怖攻擊等。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.267 第 53 題</p>
+                <p class="qtext">請依據下表判斷甲、乙、丙、丁四個投資組合之中,哪一投資組合為無效率的投資組合?</p>
+                <div class="qtbl">
+                  <table>
+                    <tr><th>投資組合</th><th>甲</th><th>乙</th><th>丙</th><th>丁</th></tr>
+                    <tr><td>預期報酬率(%)</td><td>10</td><td>12.5</td><td>15</td><td>17</td></tr>
+                    <tr><td>標準差</td><td>0.18</td><td>0.2</td><td>0.25</td><td>0.23</td></tr>
+                  </table>
+                </div>
+                <div class="opts">
+                  <div class="opt">A．甲</div>
+                  <div class="opt">B．乙</div>
+                  <div class="opt right">C．丙</div>
+                  <div class="opt">D．丁</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>依以下的準則來判斷:高風險相對地要有高的預期報酬。就甲和乙和丙三者之間來看,標準差較大的相對地預期報酬率也較大,所以無法判斷哪個無效率。比較丙和丁組合,丁組合的預期報酬率大於丙組合,但其標準差卻小於丙,因此可以判斷丙組合是無效率的投資組合。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.267 第 54 題</p>
+                <p class="qtext">小明將其所有財富的40%投資於風險性資產,該風險性資產的預期報酬率為15%,變異數為0.04;再將剩餘之60%投資於國庫券(無風險),且報酬率為6%。則試問其以上之投資組合的預期報酬率及標準差(風險)分別為:</p>
+                <div class="opts">
+                  <div class="opt">A．0.114;0.12</div>
+                  <div class="opt">B．0.096;0.10</div>
+                  <div class="opt">C．0.08;0.12</div>
+                  <div class="opt right">D．0.096;0.08</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>預期報酬率=(0.4×15%)+(0.6×6%)=9.6%,因為國庫券是無風險的,所以其標準差為0,故投資組合標準差=0.4×√0.04=0.08。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.267 第 55 題</p>
+                <p class="qtext">假設一投資組合由甲、乙兩股票組成,甲占投資組合比重40%,乙占60%,甲的預期報酬率標準差為6%,乙的預期報酬率標準差為18%,甲與乙的報酬率相關係數為0.4。請問此一投資組合報酬率變異數為何?</p>
+                <div class="opts">
+                  <div class="opt">A．2.04%</div>
+                  <div class="opt right">B．1.43%</div>
+                  <div class="opt">C．3.05%</div>
+                  <div class="opt">D．2.53%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>投資組合變異數=W1^2×Var(R1)+W2^2×Var(R2)+2×W1×W2×ρ12×√Var(R1)×√Var(R2)=(0.4)^2(0.06)^2+(0.6)^2(0.18)^2+2(0.4)(0.6)(0.4)(0.06)(0.18)=1.43%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.268 第 56 題</p>
+                <p class="qtext">投資總風險中,只影響特定資產價值部分之風險為:</p>
+                <div class="opts">
+                  <div class="opt">A．系統風險</div>
+                  <div class="opt right">B．非系統風險</div>
+                  <div class="opt">C．技術風險</div>
+                  <div class="opt">D．非技術風險</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>就投資所面臨的總風險,包括系統風險→受整個市場影響所致、非系統風險→只影響特定資產的價值。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.268 第 57 題</p>
+                <p class="qtext">設甲公司目前股價為500元,預期一年後可漲至600元,無風險利率為2%,該股票β值為1.5,則市場投資組合之預期報酬率為多少?</p>
+                <div class="opts">
+                  <div class="opt">A．11%</div>
+                  <div class="opt">B．12%</div>
+                  <div class="opt">C．13%</div>
+                  <div class="opt right">D．14%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong><span class="frac"><span class="num">600-500</span><span class="den">500</span></span>=20%,<span class="frac"><span class="num">20%-2%</span><span class="den">1.5</span></span>+2%=14%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.268 第 58 題</p>
+                <p class="qtext">某股票的貝它係數剛好等於1,下列敘述何者「正確」?</p>
+                <div class="opts">
+                  <div class="opt">A．該股票總風險和市場投資組合總風險相同</div>
+                  <div class="opt">B．該股票必為市場上總市值最大的公司</div>
+                  <div class="opt">C．該股票可作為規避市場風險的工具</div>
+                  <div class="opt right">D．該股票的報酬率與市場投資組合報酬率,受市場因素影響程度均相同</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>貝它(Beta)係數,是衡量股票報酬率與市場投資組合報酬率之關係。當一股票的貝它係數為1時,表示該股票報酬率的變動幅度與市場投資組合報酬率的變動幅度一致。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.268 第 59 題</p>
+                <p class="qtext">X證券之報酬率標準差較Y證券為小,對於X與Y組成之最小變異投資組合,下列敘述何者「正確」?</p>
+                <div class="opts">
+                  <div class="opt right">A．X證券在組合中占之比例較大</div>
+                  <div class="opt">B．Y證券在組合中占之比例較大</div>
+                  <div class="opt">C．X證券與Y證券之比例相同</div>
+                  <div class="opt">D．該組合之報酬率變異數必等於0</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>在組成最小變異投資組合時,較大標準差的證券必然要占較小的權數,才能達到。所以,證券X占的比例較大。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.268 第 60 題</p>
+                <p class="qtext">甲證券的報酬率標準差等於35%,乙證券的報酬率標準差等於25%,則下列敘述何者正確?</p>
+                <div class="opts">
+                  <div class="opt">A．甲的貝它係數必較乙為大</div>
+                  <div class="opt">B．甲的期望報酬率必較乙為高</div>
+                  <div class="opt right">C．甲的總風險必較乙為大</div>
+                  <div class="opt">D．甲的非系統風險必較乙為大</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>總風險=系統風險+非系統風險。總風險的衡量指標為標準差,其中貝它係數是衡量系統風險。因此甲證券較乙證券的標準差為大,只能說甲的總風險較大,而其中的非系統風險則無從比較。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.269 第 61 題</p>
+                <p class="qtext">下列何敘述最能說明證券市場「無套利機會」之觀念?</p>
+                <div class="opts">
+                  <div class="opt">A．不要把所有雞蛋放在同一籃子裡</div>
+                  <div class="opt right">B．天下沒有白吃的午餐</div>
+                  <div class="opt">C．兩鳥在林不如一鳥在手</div>
+                  <div class="opt">D．選項(1)(2)(3)皆是</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>「不要把所有雞蛋放在同一籃子裡」,是分散風險的觀念。「兩鳥在林不如一鳥在手」是指投資人喜歡定期且立即可收現的現金股利。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.269 第 62 題</p>
+                <p class="qtext">某股票之報酬率與市場報酬率之相關係數為1,其標準差為15%,若市場報酬率標準差為10%,請問該股票之貝它係數為何?</p>
+                <div class="opts">
+                  <div class="opt">A．2.00</div>
+                  <div class="opt">B．2.50</div>
+                  <div class="opt right">C．1.5</div>
+                  <div class="opt">D．1.33</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>β_i=<span class="frac"><span class="num">Cov(R_i,R_m)</span><span class="den">Var(R_m)</span></span>=ρ_i,m×<span class="frac"><span class="num">σ_i</span><span class="den">σ_m</span></span>=1×<span class="frac"><span class="num">15%</span><span class="den">10%</span></span>=1.5
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.269 第 63 題</p>
+                <p class="qtext">下列何者為「效率投資組合」之特性?</p>
+                <div class="opts">
+                  <div class="opt">A．必為風險最小之投資組合</div>
+                  <div class="opt">B．必為報酬率最高之投資組合</div>
+                  <div class="opt right">C．必為已充分分散風險之投資組合</div>
+                  <div class="opt">D．必為貝它(Beta)值等於1之投資組合</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂「效率投資組合」是指透過多角化的投資方式,可以完全將組合中的非系統風險分散掉。但其貝它值不一定等於1,其範圍沒有限制。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.269 第 64 題</p>
+                <p class="qtext">下列何種股價指數最能模擬市場投資組合?</p>
+                <div class="opts">
+                  <div class="opt">A．股價簡單平均</div>
+                  <div class="opt">B．交易量加權股價指數</div>
+                  <div class="opt right">C．市場價值加權股價指數</div>
+                  <div class="opt">D．股價幾何平均</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂「市場投資組合」是指一組合中包含所有的資產種類,而其資金配置的權重,則是利用該資產的市值占市場總價值的比例。所以市場價值加權指數最能代表市場投資組合。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.269 第 65 題</p>
+                <p class="qtext">下列何種事件的發生是屬於「非系統風險」?</p>
+                <div class="opts">
+                  <div class="opt">A．中央銀行調降重貼現率</div>
+                  <div class="opt">B．政府宣佈調降經濟成長率預測值</div>
+                  <div class="opt right">C．美國政府對臺灣某項產品課徵反傾銷稅</div>
+                  <div class="opt">D．通貨膨脹率驟升</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>非系統風險,簡單來說就是只會影響個別公司的事件。選項(3)針對某項產品課稅,只會影響該項產品,屬非系統風險。至於其他三項則是屬於會影響所有證券價值的系統風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.269 第 66 題</p>
+                <p class="qtext">某一投資人以每股50元買入甲股票1,000股,一年以後以每股42元賣出,在持股期間收到每股2元的現金股利,求該投資人持有該股票的報酬率?</p>
+                <div class="opts">
+                  <div class="opt">A．-20%</div>
+                  <div class="opt">B．6.67%</div>
+                  <div class="opt right">C．-12%</div>
+                  <div class="opt">D．16%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>期初投入的本金=50,期間的報酬=(42-50)+2=-6,報酬率=-<span class="frac"><span class="num">6</span><span class="den">50</span></span>=-12%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.270 第 67 題</p>
+                <p class="qtext">兩個證券報酬率具有高度的正相關,則其相關係數何者最能代表?</p>
+                <div class="opts">
+                  <div class="opt">A．-0.8</div>
+                  <div class="opt">B．1.2</div>
+                  <div class="opt">C．-1.2</div>
+                  <div class="opt right">D．0.85</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>兩證券報酬率介於±1之間,且正相關時的相關係數&gt;0,因此應為0.85,不可能為-0.8、1.2、-0。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.270 第 68 題</p>
+                <p class="qtext">一證券之平均報酬率,無法以市場風險解釋之部分稱為:</p>
+                <div class="opts">
+                  <div class="opt">A．西格瑪(Sigma)係數</div>
+                  <div class="opt">B．貝它(Beta)係數</div>
+                  <div class="opt">C．伽瑪(Gamma)係數</div>
+                  <div class="opt right">D．阿爾法(Alpha)係數</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>依市場模式,Alpha係數為截距項,Beta係數為斜率項,即Alpha為證券報酬率不受市場報酬率影響的部分,Beta為受市場報酬率影響的部分。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.270 第 69 題</p>
+                <p class="qtext">貝它(Beta)係數高之證券,其價格在空頭市場中較其他低貝它係數的證券:</p>
+                <div class="opts">
+                  <div class="opt">A．上漲較慢</div>
+                  <div class="opt right">B．下跌較快</div>
+                  <div class="opt">C．下跌較慢</div>
+                  <div class="opt">D．不管上漲或下跌均較慢</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>貝它係數愈高,表示受市場大盤的影響愈大,當市場上漲時,該證券上漲的幅度較大盤多;相對地在空頭市場中,其下跌的幅度也會較大且快。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.270 第 70 題</p>
+                <p class="qtext">X股票的貝它(Beta)係數為1.6,Y股票的貝它係數為0.8,下列敘述何者正確?</p>
+                <div class="opts">
+                  <div class="opt">A．X股票的總風險必為Y股票的2倍</div>
+                  <div class="opt">B．X股票與Y股票的相關係數可能為負</div>
+                  <div class="opt">C．X股票的個別風險必比Y股票高</div>
+                  <div class="opt right">D．X股票的期望報酬率必比Y股票高</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>貝它係數的大小只能用來衡量系統風險的大小,而無法藉由此判斷總風險的大小,因為總風險尚包括了非系統風險。所以當β_x=1.6大於β_y=0.8,只能由CAPM中得知X股票應該有較高的預期報酬率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.271 第 71 題</p>
+                <p class="qtext">對於具有風險規避特性的投資者而言,下列敘述何者正確?</p>
+                <div class="opts">
+                  <div class="opt">A．僅考量報酬率來選擇投資標的</div>
+                  <div class="opt right">B．僅接受期望報酬率高於無風險利率的風險性投資標的</div>
+                  <div class="opt">C．願意接受較低報酬及高風險的投資標的</div>
+                  <div class="opt">D．以上(1)、(2)選項皆是</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂「風險規避」者,是指報酬愈高愈好,風險愈低愈好,且選擇的標的必須具有效率,也就是風險愈高、預期報酬率也應愈高。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.271 第 72 題</p>
+                <p class="qtext">隨著投資組合中包含的證券種類數目增加,投資組合之非系統風險將會:</p>
+                <div class="opts">
+                  <div class="opt">A．先遞減,但證券種類數目超過某一數量後,即將遞增</div>
+                  <div class="opt">B．遞減至某一水準後即不再減少</div>
+                  <div class="opt right">C．趨近於0</div>
+                  <div class="opt">D．等於個別證券非系統風險之加權平均</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>從投資組合理論可知,只要投資組合中包含愈多的資產,則所面臨的非系統性風險會逐漸下降,一直到接近0,而投資組合將只剩下系統風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.271 第 73 題</p>
+                <p class="qtext">關於風險分散的敘述中,下列何者不正確?</p>
+                <div class="opts">
+                  <div class="opt">A．投資組合內,個別資產相關係數為0時,有風險分散的效果</div>
+                  <div class="opt">B．透過投資組合的方式可以避免風險過度集中於單一投資標的</div>
+                  <div class="opt right">C．不可賣空下,相關係數愈大,分散的效果愈佳</div>
+                  <div class="opt">D．分散的效果視組合內個別資產間的相關係數而定</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>相關係數愈大,分散的效果愈差。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.271 第 74 題</p>
+                <p class="qtext">在均衡狀態下,若投資者為風險趨避者,則風險愈大之股票:</p>
+                <div class="opts">
+                  <div class="opt">A．所實現之報酬率必愈高</div>
+                  <div class="opt">B．所實現之報酬率必愈低</div>
+                  <div class="opt right">C．要求報酬率必愈高</div>
+                  <div class="opt">D．要求報酬率必愈低</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>在投資理論上,一般皆假設投資人為理性的風險趨避者,因此風險愈大,必表示所要求的報酬率也會愈大,但不是指事後的實現報酬率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.271 第 75 題</p>
+                <p class="qtext">若小明將其資金35%投資於國庫券、65%投資於市場投資組合,請問其投資組合之貝它係數應為何?</p>
+                <div class="opts">
+                  <div class="opt">A．1</div>
+                  <div class="opt">B．0.35</div>
+                  <div class="opt">C．0.5</div>
+                  <div class="opt right">D．0.65</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>國庫券之貝它係數為0,市場投資組合之貝它係數為1,因此投資組合之貝它係數=0.35×0+0.65×1=0.65
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.272 第 76 題</p>
+                <p class="qtext">從事投資活動時,必須同時作風險及報酬上的考量,其中風險乃指不確定情況下,可能發生和預期不符的損失或利得,請問財務學中衡量風險的方法包括:</p>
+                <div class="opts">
+                  <div class="opt">A．變異數</div>
+                  <div class="opt">B．半變異數</div>
+                  <div class="opt">C．貝它係數</div>
+                  <div class="opt right">D．選項(1)(2)(3)皆是</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>選項(1)變異數:利用各資料和其平均值的差異之平方再求其平均數而得,是用來衡量總風險。選項(2)半變異數:相對於變異數,它只計算價格向下的風險,比之變異數更符合風險的真正含意。選項(3)貝它係數:用來衡量系統風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.272 第 77 題</p>
+                <p class="qtext">市場投資組合的貝它係數是:</p>
+                <div class="opts">
+                  <div class="opt">A．-1</div>
+                  <div class="opt">B．0</div>
+                  <div class="opt right">C．1</div>
+                  <div class="opt">D．0.5</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>從貝它係數可知:β_i=<span class="frac"><span class="num">Cov(R_i,R_m)</span><span class="den">Var(R_m)</span></span>=ρ_i,m×<span class="frac"><span class="num">σ_i</span><span class="den">σ_m</span></span>,其為衡量某一證券或投資組合和整個市場組合的關係。因此市場投資組合的貝它係數=1。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.272 第 78 題</p>
+                <p class="qtext">一證券與其本身之報酬率相關係數等於:</p>
+                <div class="opts">
+                  <div class="opt">A．-1</div>
+                  <div class="opt">B．0</div>
+                  <div class="opt right">C．1</div>
+                  <div class="opt">D．可能為-1與1之間之任何數</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>由計算相關係數的公式可知 ρ_xy=E{[x_i-E(x_i)][y_i-E(y_i)]}/(Var(x_i)·Var(y_i)),很明顯地一證券與本身的ρ_xy=1
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.272 第 79 題</p>
+                <p class="qtext">必要報酬率的意義乃是指:</p>
+                <div class="opts">
+                  <div class="opt">A．為保證所能獲得之報酬率</div>
+                  <div class="opt">B．可接受之最低報酬率</div>
+                  <div class="opt right">C．可接受之最低預期報酬率</div>
+                  <div class="opt">D．最希望達到的最高報酬率</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>所謂必要報酬率是指在某特定風險下,投資人所要求最低的預期報酬率。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.272 第 80 題</p>
+                <p class="qtext">一種交易策略,其原始淨投資金額與風險均為0,但其期望報酬率則為正,此種交易稱為:</p>
+                <div class="opts">
+                  <div class="opt">A．投機交易</div>
+                  <div class="opt">B．避險交易</div>
+                  <div class="opt right">C．套利交易</div>
+                  <div class="opt">D．選項(1)(2)(3)皆有可能</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>Arbitrage(套利)所須具備的要件為,不須投入原始資金、無風險、報酬為正等三項。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.272 第 81 題</p>
+                <p class="qtext">當實際報酬率與預期報酬率離散程度小時,即表示:</p>
+                <div class="opts">
+                  <div class="opt">A．該項投資的報酬很大</div>
+                  <div class="opt">B．該項投資的報酬很小</div>
+                  <div class="opt">C．該項投資的風險很大</div>
+                  <div class="opt right">D．該項投資的風險很小</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>以國庫券為例,其實際報酬率和預期報酬率間幾乎沒有差距。所以當兩者間的離散程度愈小,即表示該項投資的風險愈小。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.273 第 82 題</p>
+                <p class="qtext">在不能賣空前提下,最有效的分散風險是兩股票報酬率的相關係數為:</p>
+                <div class="opts">
+                  <div class="opt">A．1</div>
+                  <div class="opt">B．0</div>
+                  <div class="opt right">C．-1</div>
+                  <div class="opt">D．-0.5</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>兩股票報酬率的相關係數介於[+1,-1]之間,而隨著相關係數的愈來愈小,其風險分散的效果愈好,所以當相關係數為-1,且不能賣空時,分散風險的效果最好。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.273 第 83 題</p>
+                <p class="qtext">當X證券之貝它(Beta)係數愈大,則其系統風險:</p>
+                <div class="opts">
+                  <div class="opt right">A．愈大</div>
+                  <div class="opt">B．愈小</div>
+                  <div class="opt">C．不變</div>
+                  <div class="opt">D．不一定</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>在CAPM中可知,貝它係數是用來衡量系統風險的高低,所以貝它係數愈小,代表其系統風險愈小;反之,貝它係數愈大,代表其系統風險愈大。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.273 第 84 題</p>
+                <p class="qtext">若由5種股票構成投資組合,每種股票在此投資組合中的權重皆相等,若每種股票的預期報酬率者皆為18%,則此投資組合的預期報酬率為:</p>
+                <div class="opts">
+                  <div class="opt">A．4%</div>
+                  <div class="opt">B．16%</div>
+                  <div class="opt right">C．18%</div>
+                  <div class="opt">D．12%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>投資組合的預期報酬等於每種股票的預期報酬率乘上其權重之總和。即R̄=0.2×18%×5=18%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.273 第 85 題</p>
+                <p class="qtext">投資公司債必須承擔的非系統性風險為何?</p>
+                <div class="opts">
+                  <div class="opt right">A．倒帳風險</div>
+                  <div class="opt">B．通貨膨脹風險</div>
+                  <div class="opt">C．利率風險</div>
+                  <div class="opt">D．選項(1)與(3)都是</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>投資債券皆會遇到下列三種類型的風險:(1)通貨膨脹風險-系統風險;(2)利率風險-系統風險;(3)倒帳風險(違約風險)-非系統風險。因此投資公司債會遭遇違約風險,而這種風險會視公司的性質不同而有高有低。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.273 第 86 題</p>
+                <p class="qtext">投資組合之風險來自於: 甲.個股報酬率之相關係數;乙.市場之風險</p>
+                <div class="opts">
+                  <div class="opt">A．僅甲</div>
+                  <div class="opt">B．僅乙</div>
+                  <div class="opt right">C．甲、乙均是</div>
+                  <div class="opt">D．甲、乙均不是</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>投資組合的總風險和其他單一證券一樣,亦包括非系統風險和系統風險。而個別證券彼此的相關性將會影響投資組合的非系統風險。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.274 第 87 題</p>
+                <p class="qtext">市場價值加權股價指數受哪一類的股票價格變動之影響最大?</p>
+                <div class="opts">
+                  <div class="opt">A．股價高的股票</div>
+                  <div class="opt">B．交易量大的股票</div>
+                  <div class="opt right">C．總市值高的股票</div>
+                  <div class="opt">D．股本大的股票</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>市場價值加權方法中,各股票權值是由其股價與發行在外的股數的乘積來決定,所以總市值愈高的股票,其漲跌對指數的影響愈大。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.274 第 88 題</p>
+                <p class="qtext">簡單股價平均指數受哪一類股票價格變動之影響最大?</p>
+                <div class="opts">
+                  <div class="opt">A．股本大的股票</div>
+                  <div class="opt right">B．股價高的股票</div>
+                  <div class="opt">C．交易量大的股票</div>
+                  <div class="opt">D．總市值高的股票</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>簡單股價平均指數,即簡單算術平均數的概念,如美國道瓊工業指數。所以股價愈高,對指數的影響愈大。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.274 第 89 題</p>
+                <p class="qtext">在不可賣空前提下,各證券報酬率之間關係為何,最無法達到分散風險之效果?</p>
+                <div class="opts">
+                  <div class="opt">A．零相關</div>
+                  <div class="opt">B．負相關</div>
+                  <div class="opt">C．低相關</div>
+                  <div class="opt right">D．高度正相關</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>假設R_P=X_A R_A+X_B R_B,其中X_A+X_B=1;σ_P^2=X_A^2σ_A^2+X_B^2σ_B^2+2X_A X_B σ_AB^2=X_A^2σ_A^2+2X_A X_B ρ_AB·σ_A·σ_B+X_B^2σ_B^2;當ρ_AB=1(高度正相關)時,σ_P^2=X_A^2σ_A^2+X_B^2σ_B^2+2X_A X_B σ_A σ_B=(X_Aσ_A+X_Bσ_B)^2,σ_P=X_Aσ_A+X_Bσ_B,即為兩證券風險的加權平均,所以無風險分散的效果。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.274 第 90 題</p>
+                <p class="qtext">若甲股票的報酬率標準差為0.3,乙股票的報酬率標準差為0.2,甲和乙股票的報酬率相關係數為0.5,則甲和乙股票的報酬率共變數為:</p>
+                <div class="opts">
+                  <div class="opt">A．0.04</div>
+                  <div class="opt right">B．0.03</div>
+                  <div class="opt">C．0.02</div>
+                  <div class="opt">D．0.01</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>ρ_甲乙=Cov_甲乙/σ_甲·σ_乙,將σ_甲=0.3,σ_乙=0.2,ρ_甲乙=0.5代入上式→0.5=Cov_甲乙/(0.3×0.2)→Cov_甲乙=0.03
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.275 第 91 題</p>
+                <p class="qtext">某股票的貝它(Beta)係數等於0.9,表示:</p>
+                <div class="opts">
+                  <div class="opt">A．該股票的期望報酬率應為市場的0.9倍</div>
+                  <div class="opt">B．該股票價格的波動率為市場的0.9倍</div>
+                  <div class="opt">C．該股票報酬率與市場報酬率相關係數為0.9</div>
+                  <div class="opt right">D．該股票報酬率受總體經濟因素之影響程度為市場的0.9倍</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>貝它係數是指報酬率受到市場影響的程度。所以當一股票之貝它係數為0.9,表示其預期報酬率受總體因素的影響程度為市場的0.9倍。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.275 第 92 題</p>
+                <p class="qtext">由兩種股票組成的投資組合圖形中,當其報酬率相關係數等於多少時,其各組合點為一直線?</p>
+                              <div class="diagram-card">
+                                <svg viewBox="0 0 250 140" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:250px"><polyline points="30.0,125.0 235.0,125.0" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><polyline points="228.7,128.0 235.0,125.0 228.7,122.0" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><polyline points="30.0,125.0 30.0,8.0" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><polyline points="33.0,14.3 30.0,8.0 27.0,14.3" fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-linejoin="round"/><text x="235" y="139" font-size="11" fill="#8a8a8a" text-anchor="end">風險</text><text x="34" y="6" font-size="11" fill="#8a8a8a" text-anchor="start">報酬</text><polyline points="45.0,112.0 205.0,30.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><polyline points="45.0,112.0 50.3,105.9 55.7,100.1 61.0,94.4 66.3,89.0 71.7,83.9 77.0,79.0 82.3,74.3 87.7,69.8 93.0,65.6 98.3,61.6 103.7,57.8 109.0,54.2 114.3,50.9 119.7,47.8 125.0,45.0 130.3,42.4 135.7,40.0 141.0,37.8 146.3,35.9 151.7,34.2 157.0,32.8 162.3,31.5 167.7,30.5 173.0,29.8 178.3,29.2 183.7,28.9 189.0,28.8 194.3,29.0 199.7,29.4 205.0,30.0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><polyline points="45.0,112.0 50.3,103.3 55.7,95.1 61.0,87.2 66.3,79.8 71.7,72.8 77.0,66.2 82.3,60.0 87.7,54.2 93.0,48.8 98.3,43.8 103.7,39.2 109.0,35.0 114.3,31.3 119.7,27.9 125.0,25.0 130.3,22.5 135.7,20.4 141.0,18.6 146.3,17.3 151.7,16.4 157.0,16.0 162.3,15.9 167.7,16.2 173.0,17.0 178.3,18.1 183.7,19.7 189.0,21.6 194.3,24.0 199.7,26.8 205.0,30.0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="45" cy="112" r="4.5" fill="currentColor"/><circle cx="205" cy="30" r="4.5" fill="currentColor"/><text x="27" y="126" font-size="11" fill="currentColor" text-anchor="start">A</text><text x="209" y="26" font-size="11" fill="currentColor" text-anchor="start">B</text><text x="150" y="92" font-size="10" fill="currentColor" text-anchor="start">ρ ＝ 1</text><text x="60" y="45" font-size="10" fill="currentColor" text-anchor="start">－1 ＜ ρ ＜ 1</text></svg>
+                                <p class="cap">題目附圖（示意，依書上圖形繪製）</p>
+                              </div>
+                <div class="opts">
+                  <div class="opt">A．0</div>
+                  <div class="opt">B．0.5</div>
+                  <div class="opt right">C．1</div>
+                  <div class="opt">D．-1</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>由上圖可知,唯有ρ=1時,兩者構成的投資組合才會是一條線,-1&lt;ρ&lt;1間的組合都是曲線。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.275 第 93 題</p>
+                <p class="qtext">若投資者預期證券市場未來將上漲,則其應買進貝它(Beta)係數為何之股票?</p>
+                <div class="opts">
+                  <div class="opt">A．小於1</div>
+                  <div class="opt right">B．大於1</div>
+                  <div class="opt">C．0</div>
+                  <div class="opt">D．-1</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>貝它係數是代表一證券與市場投資組合報酬率的相關性,當β&gt;1時,即代表該證券的報酬率變動將大於市場投資組合的變動,因此在預期未來市場會上漲時,要選擇β&gt;1的證券。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.275 第 94 題</p>
+                <p class="qtext">在相同的預期報酬率下,股票的報酬率變異係數愈小,則其風險:</p>
+                <div class="opts">
+                  <div class="opt">A．愈大</div>
+                  <div class="opt right">B．愈小</div>
+                  <div class="opt">C．不變</div>
+                  <div class="opt">D．無從得知</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>變異係數(CV)=<span class="frac"><span class="num">σ</span><span class="den">μ</span></span>,當CV愈小,表示風險愈小。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.275 第 95 題</p>
+                <p class="qtext">在市場投資組合中,每個證券之投資權數為:</p>
+                <div class="opts">
+                  <div class="opt">A．以每個證券的市場所有證券股價總和比例為權數</div>
+                  <div class="opt">B．以每個證券的股數占市場所有證券總股數比例為權數</div>
+                  <div class="opt right">C．以每個證券的市值占市場所有證券總市值比例為權數</div>
+                  <div class="opt">D．每個證券權數相同</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>市場投資組合中,各證券的權數為每個證券的市值(股數乘以股價)占市場所有證券總市值之比重。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.276 第 96 題</p>
+                <p class="qtext">甲公司股票貝它係數為1.2,若現有500萬元,想投資在國庫券及甲公司股票,且希望投資組合之貝它係數為0.84,應投資多少元在甲公司股票上?</p>
+                <div class="opts">
+                  <div class="opt">A．500萬元</div>
+                  <div class="opt">B．420萬元</div>
+                  <div class="opt right">C．350萬元</div>
+                  <div class="opt">D．300萬元</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>因為投資組合的貝它係數,可藉由組成資產的個別貝它係數加權而得;又國庫券為無風險性資產、其報酬不受大盤的影響,因此其貝它係數為0。假設投資X權數於甲股票上→0.84=X×1.2+(1-X)×0,X=0.7,所以應投資500萬×0.7=350萬在甲股票上。
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.276 第 97 題</p>
+                <p class="qtext">某一投資組合由甲、乙兩種股票組成,甲股票預期報酬率為7.5%,報酬率標準差為10%,占投資組合比重為0.6;乙股票預期報酬率為9.2%,報酬率標準差率為20%,占投資組合比重為0.4;若兩者之相關係數為-1,請問該投資組合報酬率標準差為何?</p>
+                <div class="opts">
+                  <div class="opt">A．3%</div>
+                  <div class="opt">B．4%</div>
+                  <div class="opt">C．8%</div>
+                  <div class="opt right">D．2%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>當個別資產相關係數=-1,投資組合標準差σP=|W1×σ1-W2×σ2|,因此該投資組合之標準差為=σP=0.4×20%-0.6×10%=2%
+                </p>
+              </div>
+              <div class="q-item">
+                <p class="qno">書 p.276 第 98 題</p>
+                <p class="qtext">某一證券與市場投資組合相關係數為0.75,且標準差為0.20,若市場投資組合之平均報酬為15%,而標準差為25%,無風險利率為10%,此資產之期望報酬為何?</p>
+                <div class="opts">
+                  <div class="opt right">A．13.00%</div>
+                  <div class="opt">B．13.75%</div>
+                  <div class="opt">C．16.00%</div>
+                  <div class="opt">D．15.00%</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>β=<span class="frac"><span class="num">ρimσi</span><span class="den">σm</span></span>=0.75<span class="frac"><span class="num">0.20</span><span class="den">0.25</span></span>=0.6,依CAPM公式:Ri=Rf+(Rm-Rf)×βi,此證券之期望報酬率為10%+(15%-10%)×0.6=13%
+                </p>
+              </div>
+            </details>
+          </section>
+          <section class="unit">
+            <div class="unit-head">
+              <h2>教材試題範例</h2>
+            </div>
+            <details class="practice" open>
+              <summary class="practice-label">教材中的試題範例（1 題）</summary>
+              <div class="q-item">
+                <p class="qno">書 p.255 試題範例</p>
+                <p class="qtext">市場投資組合的貝它係數是:</p>
+                <div class="opts">
+                  <div class="opt right">A．1</div>
+                  <div class="opt">B．0</div>
+                  <div class="opt">C．-1</div>
+                  <div class="opt">D．0.5</div>
+                </div>
+                <p class="why">
+                  <strong>解析：</strong>市場投資組合的報酬率就是市場報酬率，對市場的敏感度恰好為 1，所以貝它係數＝1（但標準差不為 0，並非沒有風險）。
+                </p>
+              </div>
+            </details>
+          </section>
+          <section class="unit">
+            <div class="unit-head">
+              <h2>教材計算範例</h2>
+            </div>
+            <details class="practice" open>
+              <summary class="practice-label">教材中的計算範例（4 題，無選項，不進刷題）</summary>
+              <div class="ex-item">
+                <p class="qno">書 p.249 計算範例</p>
+                <p class="qtext">大明預期投資甲股 20%,報酬率為 40%,投資乙股 80%,報酬率 15%,則投資組合的預期報酬率為何?</p>
+                <p class="why">
+                  <strong>解答：</strong>投資組合預期報酬率=W1×R1+W2×R2+…+Wn×Rn=ΣWi×Ri<br />大明預期投資組合之預期報酬率=20%×40%+80%×15%=20%
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.250 計算範例</p>
+                <p class="qtext">假設老王利用歷史資料,算出下表之結果,請問由甲、乙股票所組成之投資組合(比重各半)之報酬率變異數為何?</p>
+                <div class="qtbl">
+                  <table>
+                    <tr><th></th><th>報酬率平均數</th><th>(共)變異數 甲股票</th><th>(共)變異數 乙股票</th></tr>
+                    <tr><td>甲股票</td><td>0.16</td><td>0.06</td><td>0.04</td></tr>
+                    <tr><td>乙股票</td><td>0.28</td><td>0.04</td><td>0.08</td></tr>
+                  </table>
+                </div>
+                <p class="why">
+                  <strong>解答：</strong>投資組合變異數=W1^2×Var(R1)+W2^2×Var(R2)+2×W1×W2×Cov(R1,R2)<br />=0.5^2×0.06+0.5^2×0.08+2×0.5×0.5×0.04=5.5%
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.253 計算範例</p>
+                <p class="qtext">假設一投資組合由甲、乙兩股票組成,其資料如下所示,若兩者之相關係數為-1,請問此投資組合報酬之標準差為多少? 預期報酬率|6.5%|8.2% 報酬率標準差|15%|35% 占投資組合比重|0.6|0.4</p>
+                <div class="qtbl">
+                  <table>
+                    <tr><th></th><th>甲股票</th><th>乙股票</th></tr>
+                  </table>
+                </div>
+                <p class="why">
+                  <strong>解答：</strong>當個別資產相關係數=-1,投資組合標準差σp=|W1×σ1-W2×σ2|<br />因此該投資組合之標準差為=0.4×35%-0.6×15%=5%
+                </p>
+              </div>
+              <div class="ex-item">
+                <p class="qno">書 p.254 計算範例</p>
+                <p class="qtext">甲股票之報酬率與市場報酬率之相關係數為 0.8,其標準差為 30%,若市場報酬率標準差為 12%,請問該股票之貝它係數(β)為多少?</p>
+                <p class="why">
+                  <strong>解答：</strong>βi=<span class="frac"><span class="num">Cov(Ri,Rm)</span><span class="den">Var(Rm)</span></span>=ρi,m×<span class="frac"><span class="num">σi</span><span class="den">σm</span></span>=0.8×<span class="frac"><span class="num">30%</span><span class="den">12%</span></span>=2
+                </p>
+              </div>
+            </details>
+          </section>
+        </main>
+
+        <nav class="chapter-nav">
+          <a class="prev" href="/bank-investment/ch05-fundamental-analysis.html"
+            ><span class="dir">← 上一章</span>證券投資基本分析</a
+          >
+          <a class="next" href="/bank-investment/ch07-capital-market-theory.html"
+            ><span class="dir">下一章 →</span>資本市場理論</a
+          >
+        </nav>
+      </div>
+    </div>
+    <script src="/assets/nav.js"></script>
+  </body>
+</html>

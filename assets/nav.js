@@ -19,6 +19,21 @@
       ],
     },
     {
+      group: "官方題庫｜投資學",
+      base: "/bank-investment/",
+      chapters: [
+        ["ch01-market-concepts.html", "1｜投資與金融市場概念"],
+        ["ch02-fixed-income.html", "2｜固定收益證券分析"],
+        ["ch03-common-stock.html", "3｜普通股分析"],
+        ["ch04-technical-analysis.html", "4｜證券投資技術分析"],
+        ["ch05-fundamental-analysis.html", "5｜證券投資基本分析"],
+        ["ch06-portfolio-analysis.html", "6｜投資組合分析"],
+        ["ch07-capital-market-theory.html", "7｜資本市場理論"],
+        ["ch08-portfolio-management.html", "8｜投資組合管理"],
+        ["ch09-derivatives.html", "9｜衍生性金融商品"],
+      ],
+    },
+    {
       group: "財務分析",
       base: "/finance/",
       chapters: [

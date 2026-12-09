@@ -202,7 +202,7 @@ main{max-width:920px; margin:0 auto; padding:8px 24px 70px;}
   background:var(--paper-raised); border:1px solid var(--line); border-radius:8px;
   display:flex; flex-wrap:wrap; justify-content:center;
 }
-.diagram-card svg{width:100%; max-width:480px; height:auto; display:block; overflow:visible;}
+.diagram-card svg{width:100%; max-width:480px; height:auto; display:block; overflow:visible; color:var(--ink);}
 .diagram-card .cap{width:100%; max-width:480px; margin-top:8px; font-size:12.5px; color:var(--ink-40); text-align:center;}
 
 .formula{
@@ -223,10 +223,10 @@ main{max-width:920px; margin:0 auto; padding:8px 24px 70px;}
 .explain ul:last-child{margin-bottom:0;}
 .explain li{font-size:15px; color:var(--ink-70);}
 .explain .sub-label{margin:14px 0 6px; font-size:13px; font-weight:700; color:var(--ink);}
-.explain table{border-collapse:collapse; width:100%; margin:10px 0; font-size:14px;}
-.explain th,.explain td{border:1px solid var(--line); padding:6px 10px; text-align:left; vertical-align:top;}
-.explain th{background:var(--paper); font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.03em; color:var(--ink-40); font-weight:600;}
-.explain .tbl-wrap{overflow-x:auto;}
+.explain table,.tbl-wrap table{border-collapse:collapse; width:100%; margin:10px 0; font-size:14px;}
+.explain th,.explain td,.tbl-wrap th,.tbl-wrap td{border:1px solid var(--line); padding:6px 10px; text-align:left; vertical-align:top;}
+.explain th,.tbl-wrap th{background:var(--paper); font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.03em; color:var(--ink-40); font-weight:600;}
+.explain .tbl-wrap,.tbl-wrap{overflow-x:auto;}
 
 .callout-line{
   margin:12px 0; padding:9px 13px; background:var(--seal-soft); border-left:3px solid var(--seal);
@@ -320,6 +320,15 @@ details.practice[open] > summary.practice-label{margin-bottom:12px;}
   padding:7px 11px; border-radius:0 3px 3px 0;
 }
 .q-item .why strong{color:var(--jade);}
+.ex-item{margin-bottom:16px;}
+.ex-item:last-child{margin-bottom:0;}
+.ex-item .qno{font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--gold); letter-spacing:.05em;}
+.ex-item .qtext{margin:2px 0 7px; font-size:14.5px; font-weight:700;}
+.ex-item .why{
+  font-size:13px; color:var(--ink-70); background:var(--paper); border-left:3px solid var(--jade);
+  padding:7px 11px; border-radius:0 3px 3px 0;
+}
+.ex-item .why strong{color:var(--jade);}
 
 /* ---------- 練習模式・刷題・數字抽考・錯題本 ---------- */
 :is(body.practice-on, .quiz, .drill) .q-item:not(.answered) .opt.right{color:var(--ink-70); font-weight:400;}
@@ -331,6 +340,41 @@ details.practice[open] > summary.practice-label{margin-bottom:12px;}
 .q-item.answered .opt.picked:not(.right)::before{content:"✗ ";}
 .quiz-exam .q-item:not(.answered) .opt.picked{background:var(--gold-soft); color:var(--ink); font-weight:700;}
 .quiz .q-item{margin:0; padding:18px 0; border-bottom:1px solid var(--line);}
+
+/* 一頁一題（手機友善） */
+.quiz-single .q-item{display:none;}
+.quiz-single .q-item.current{display:block; border-bottom:0;}
+.quiz-single .q-item .qno{display:flex; flex-direction:column; gap:3px; margin-bottom:10px; letter-spacing:0;}
+.quiz-single .q-item .qno .qn-idx{font-size:16px; font-weight:700; color:var(--ink);}
+.quiz-single .q-item .qno .qn-src{font-family:"Noto Sans TC",sans-serif; font-size:12px; font-weight:400; color:var(--ink-40); line-height:1.5;}
+.quiz-single .q-item:not(.answered) .qno .qn-src{display:none;}
+.quiz-single .q-item .qtext{font-size:17px; line-height:1.7;}
+.quiz-single .q-item .opts{display:flex; flex-direction:column; gap:10px; margin-top:14px;}
+.quiz-single .q-item .opt{
+  margin:0 !important; padding:13px 14px !important; border:1px solid var(--line); border-radius:8px;
+  background:var(--paper-raised); font-size:16px; line-height:1.55;
+}
+.quiz-single .q-item:not(.answered) .opt:active{background:var(--jade-soft);}
+.quiz-single .q-item.answered .opt.right{border-color:var(--jade); background:var(--jade-soft);}
+.quiz-single .q-item.answered .opt.picked:not(.right){border-color:var(--seal); background:var(--seal-soft);}
+.quiz-single.quiz-exam .q-item:not(.answered) .opt.picked{border-color:var(--gold); background:var(--gold-soft);}
+.quiz-nav{
+  display:flex; align-items:center; justify-content:space-between; gap:10px; margin:18px 0 8px;
+}
+.quiz-nav .tool-btn{flex:1; justify-self:auto; padding:11px 14px; font-size:15px; text-align:center;}
+.quiz-nav .quiz-pos{flex:0 0 auto; font-size:13px; color:var(--ink-70); white-space:nowrap;}
+.quiz-nav[hidden]{display:none;}
+.quiz-map{margin:6px 0 14px;}
+.quiz-map summary{cursor:pointer; font-size:13px; color:var(--ink-70); padding:6px 0;}
+.quiz-map .chips{display:flex; flex-wrap:wrap; gap:6px; padding-top:6px;}
+.quiz-map .chip{
+  min-width:34px; padding:5px 0; text-align:center; font-size:13px; border:1px solid var(--line);
+  border-radius:6px; background:var(--paper-raised); color:var(--ink-70); cursor:pointer;
+}
+.quiz-map .chip.done{background:var(--gold-soft); color:var(--ink);}
+.quiz-map .chip.ok{background:var(--jade-soft); border-color:var(--jade); color:var(--jade);}
+.quiz-map .chip.bad{background:var(--seal-soft); border-color:var(--seal); color:var(--seal);}
+.quiz-map .chip.cur{outline:2px solid var(--ink); outline-offset:1px;}
 
 .tool-panel{
   display:flex; flex-wrap:wrap; gap:12px 16px; align-items:flex-end;
@@ -359,6 +403,10 @@ details.practice[open] > summary.practice-label{margin-bottom:12px;}
 .tool-panel.tool-grid{display:grid; grid-template-columns:minmax(0,2fr) minmax(0,2fr) minmax(0,1fr); align-items:end;}
 .tool-grid .tool-field select{width:100%;}
 .tool-grid .tool-btn{justify-self:start;}
+.tool-panel[hidden]{display:none;}
+.quiz-running .masthead, .quiz-running .crumb{display:none;}
+.quiz-running .tool-status{margin-top:0;}
+.quiz-running main{padding-top:10px;}
 .tool-grid .tool-hint{grid-column:1 / -1;}
 @media (max-width:560px){ .tool-panel.tool-grid{grid-template-columns:minmax(0,1fr);} }
 .tool-status{
@@ -444,3 +492,16 @@ footer.page-footer{max-width:920px; margin:0 auto 50px; padding:20px 24px 0; bor
 .page-toc a{font-size:13px; padding:5px 11px; border:1px solid var(--line); border-radius:999px; color:var(--ink-70); text-decoration:none; background:var(--paper-raised);}
 .page-toc a:hover{border-color:var(--jade); color:var(--jade);}
 .group-title{scroll-margin-top:calc(var(--header-h) + 12px);}
+
+/* 題目 / 解析中的表格 */
+.qtbl{overflow-x:auto; margin:6px 0 8px;}
+.qtbl table{border-collapse:collapse; font-size:13.5px; font-weight:400; color:var(--ink-70);}
+.qtbl th,.qtbl td{border:1px solid var(--line); padding:4px 9px; text-align:left; white-space:nowrap;}
+.qtbl th{background:var(--paper); font-weight:600;}
+
+/* 公式列：文字、上下標連成一段，不被 flex 拆開 */
+.formula .seg{display:inline;}
+.formula sub,.formula sup{font-size:.72em; line-height:0; letter-spacing:0;}
+
+/* 表格第一欄（列標題）不要被擠成一字一行 */
+.explain td:first-child,.explain th:first-child,.tbl-wrap td:first-child,.tbl-wrap th:first-child{min-width:5.5em;}

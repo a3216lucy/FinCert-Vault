@@ -324,6 +324,39 @@
 
         var state = null;
         var cur = 0;
+
+        // 測驗進行中的狀態存在 localStorage，離開頁面再回來可以接續
+        var RUN_KEY = "gy-quiz-run";
+        function saveRun() {
+          if (!state || state.finished) return;
+          try {
+            localStorage.setItem(
+              RUN_KEY,
+              JSON.stringify({
+                v: 1,
+                exam: state.exam,
+                total: state.total,
+                left: state.left,
+                cur: cur,
+                html: $("quiz").innerHTML,
+                at: Date.now(),
+              }),
+            );
+          } catch (e) {}
+        }
+        function clearRun() {
+          try {
+            localStorage.removeItem(RUN_KEY);
+          } catch (e) {}
+        }
+        function loadRun() {
+          try {
+            var r = JSON.parse(localStorage.getItem(RUN_KEY) || "null");
+            return r && r.v === 1 && r.html ? r : null;
+          } catch (e) {
+            return null;
+          }
+        }
         function allQs() {
           return $("quiz").querySelectorAll(".q-item");
         }
@@ -338,6 +371,7 @@
           $("prev").disabled = cur === 0;
           $("next").disabled = cur === qs.length - 1;
           updateChips();
+          saveRun();
           var top = $("status").getBoundingClientRect().top + window.scrollY - 60;
           window.scrollTo({ top: Math.max(top, 0), behavior: "smooth" });
         }
@@ -387,6 +421,7 @@
         function updateStatus() {
           var qs = $("quiz").querySelectorAll(".q-item");
           updateChips();
+          saveRun();
           var done, right;
           if (state.exam) {
             done = $("quiz").querySelectorAll(".opt.picked").length;
@@ -441,6 +476,13 @@
             total: items.length,
             left: items.length * SEC_PER_Q,
           };
+          enterRun(0);
+        }
+
+        // 顯示測驗畫面（新開始或接續上次都走這裡）
+        function enterRun(startAt) {
+          var exam = state.exam;
+          var n = state.total;
           clearInterval(timerId);
           $("status").hidden = false;
           $("status").classList.remove("urgent");
@@ -451,21 +493,21 @@
               state.left -= 1;
               $("timer").textContent = fmtTime(Math.max(state.left, 0));
               $("status").classList.toggle("urgent", state.left <= 300);
+              if (state.left % 5 === 0) saveRun();
               if (state.left <= 0) submitExam();
             }, 1000);
           }
-          $("chips").innerHTML = items
-            .map(function (_, k) {
-              return '<button type="button" class="chip" data-i="' + k + '">' + (k + 1) + "</button>";
-            })
-            .join("");
+          var chipHtml = "";
+          for (var k = 0; k < n; k++)
+            chipHtml += '<button type="button" class="chip" data-i="' + k + '">' + (k + 1) + "</button>";
+          $("chips").innerHTML = chipHtml;
           $("panel").hidden = true;
           document.body.classList.add("quiz-running");
           $("qnav").hidden = false;
           $("qmap").hidden = false;
           $("qmap").open = false;
           cur = 0;
-          show(0);
+          show(startAt || 0);
           updateStatus();
         }
 
@@ -484,6 +526,8 @@
 
         function showResult() {
           clearInterval(timerId);
+          state.finished = true;
+          clearRun();
           var qs = $("quiz").querySelectorAll(".q-item");
           var right = $("quiz").querySelectorAll(".opt.picked.right").length;
           var blank = 0;
@@ -510,9 +554,11 @@
         }
 
         $("quiz").addEventListener("gy-graded", function () {
-          if (!state.exam) updateStatus();
+          if (state && !state.exam) updateStatus();
         });
-        $("quiz").addEventListener("gy-picked", updateStatus);
+        $("quiz").addEventListener("gy-picked", function () {
+          if (state) updateStatus();
+        });
         $("submit").addEventListener("click", function () {
           var left =
             $("quiz").querySelectorAll(".q-item").length -
@@ -523,7 +569,15 @@
         });
         $("start").addEventListener("click", start);
         $("reset").addEventListener("click", function () {
+          if (
+            state &&
+            !state.finished &&
+            !window.confirm("要放棄這次測驗、回到選題嗎？進度不會保留。")
+          )
+            return;
           clearInterval(timerId);
+          clearRun();
+          state = null;
           $("panel").hidden = false;
           document.body.classList.remove("quiz-running");
           $("panel").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -562,6 +616,24 @@
         if (/[?&]src=wrong/.test(window.location.search))
           $("f-subj").value = "wrong";
         loadSubject();
+
+        // 切到別的 App 或關掉分頁前先存一次
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) saveRun();
+        });
+        window.addEventListener("pagehide", saveRun);
+
+        // 有上次沒做完的測驗就直接接續（模擬考的倒數在離開期間會暫停）
+        var run = loadRun();
+        if (run && !/[?&]src=wrong/.test(window.location.search)) {
+          var quiz = $("quiz");
+          quiz.innerHTML = run.html;
+          quiz.classList.add("quiz-single");
+          quiz.classList.toggle("quiz-exam", !!run.exam);
+          $("result").innerHTML = "";
+          state = { exam: !!run.exam, total: run.total, left: run.left };
+          enterRun(run.cur);
+        }
       })();
     </script>
   </body>

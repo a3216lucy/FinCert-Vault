@@ -505,3 +505,20 @@ footer.page-footer{max-width:920px; margin:0 auto 50px; padding:20px 24px 0; bor
 
 /* 表格第一欄（列標題）不要被擠成一字一行 */
 .explain td:first-child,.explain th:first-child,.tbl-wrap td:first-child,.tbl-wrap th:first-child{min-width:5.5em;}
+
+/* 收藏星號 */
+.q-item{position:relative;}
+.q-item .qno{padding-right:36px;}
+.q-star{
+  position:absolute; top:-4px; right:-4px; width:36px; height:36px; border:0; background:none;
+  font-size:22px; line-height:1; color:var(--ink-40); cursor:pointer; border-radius:50%;
+}
+.q-star:hover{background:var(--jade-soft);}
+.q-star.on{color:var(--gold);}
+/* 備份區、清單分頁 */
+.wb-tabs{display:flex; gap:6px; flex-wrap:wrap; margin:6px 0 12px;}
+.wb-tabs .tool-btn{padding:5px 14px; font-size:13px;}
+.wb-tabs .tool-btn.active{background:var(--jade); color:#fff; border-color:var(--jade);}
+.bk-box textarea{width:100%; min-height:90px; font-family:"IBM Plex Mono",monospace; font-size:12px;}
+.bk-row{display:flex; gap:8px; flex-wrap:wrap; margin:8px 0;}
+.bk-warn{color:var(--seal); font-weight:700;}

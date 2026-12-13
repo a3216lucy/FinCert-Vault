@@ -1,0 +1,2373 @@
+{
+ "id": "bank-reg/a02-issuance-mgmt",
+ "oldKey": "bank-reg/a02-issuance-mgmt",
+ "items": [
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.95 第 1 題",
+   "label": "書 p.95 第 1 題",
+   "stem": "有關募集設立，下列敘述何者錯誤？",
+   "opts": [
+    "發起人不認足第一次發行之股份時，應募足之",
+    "公開招募股份時須申請證券管理機關審核",
+    "若證券管理機關撤銷核准，已招募之股份應募人不得請求返還",
+    "招股章程屬於申請審核文件之一部分"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>募集設立中，應募人與撤銷核准的效果。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發起人不認足股份時要補足；公開招募須經主管機關審核，招股章程是申請文件之一，三項都對。撤銷核准後已招募者，應募人可依原發行金額加法定利息請求退還，所以說「不得請求返還」是錯的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.95 第 2 題",
+   "label": "書 p.95 第 2 題",
+   "stem": "下列有關公司公開招募股份的敘述，何者正確？",
+   "opts": [
+    "招募股份總數募足的期限記載於招股章程",
+    "公司逾期未募足，認股人亦不得撤回其所認股",
+    "認股人延欠股款，發起人可立即撤銷其認股",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>招募股份的招股章程必載事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>募足期限，以及逾期未募足時認股人可撤回認股，都要載明在招股章程，故（1）對。（2）說不得撤回，與規定相反；（3）延欠股款須先定期催告，不能立即撤銷。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.95 第 3 題",
+   "label": "書 p.95 第 3 題",
+   "stem": "依「公司法」規定，公開發行公司需於發行新股變更登記後多久時間內發行股票？",
+   "opts": [
+    "3 個月",
+    "6 個月",
+    "1 年",
+    "無期間限制"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開發行公司發行股票的期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公開發行股票公司，應於設立登記或發行新股變更登記後三個月內發行股票。其他期限都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.95 第 4 題",
+   "label": "書 p.95 第 4 題",
+   "stem": "股份有限公司發行股票，如股價超過票面金額，則所得之溢額得如何處理？",
+   "opts": [
+    "按股東原有股份之比例發給新股",
+    "按股東原有股份之比例發給現金",
+    "溢額歸屬公司",
+    "選項（1）（2）正確"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>超過票面金額發行股票的溢額，屬資本公積。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司無虧損時，可將這筆溢額按股東原有持股比例，發給新股或現金，所以（1）（2）都對。不是只能歸公司，故（3）錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.96 第 5 題",
+   "label": "書 p.96 第 5 題",
+   "stem": "依「公司法」規定，公司募集公司債應經何項程序？",
+   "opts": [
+    "股東會普通決議",
+    "股東會特別決議",
+    "董事會普過半數通過後報告股東會",
+    "董事會特別決議後報告股東會"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司募集公司債的內部程序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司債由董事會決議，需三分之二以上董事出席、出席董事過半數同意（董事會特別決議），再把原因及事項報告股東會。不用股東會決議，也不是普通決議。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.96 第 6 題",
+   "label": "書 p.96 第 6 題",
+   "stem": "依現行「公司法」規定，發行擔保公司債之總額，不得超過公司現有全部資產減去全部負債之餘額的多少？",
+   "opts": [
+    "一倍",
+    "二分之一",
+    "三分之一",
+    "三分之二"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司債總額上限（公司法）。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司債總額不得超過公司現有資產減負債的餘額，也就是一倍。無擔保公司債才是打對折，別弄混。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>擔保＝一倍；無擔保＝二分之一。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.96 第 7 題",
+   "label": "書 p.96 第 7 題",
+   "stem": "依現行「公司法」規定，發行無擔保公司債之總額，不得超過公司現有全部資產減去全部負債之餘額的多少？",
+   "opts": [
+    "一倍",
+    "二分之一",
+    "三分之一",
+    "三分之二"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>無擔保公司債總額上限（公司法）。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>無擔保公司債總額不得超過前述餘額（淨值）的二分之一。擔保公司債才是一倍。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>公司法：擔保一倍、無擔保二分之一；證交法公開發行公司：擔保／可轉債 200%、無擔保二分之一。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.96 第 8 題",
+   "label": "書 p.96 第 8 題",
+   "stem": "發行人對於前已發行之公司債或其他債務，曾有違約或遲延支付本息之事實已了結者，自了結之日起三年內不得發行下列何種有價證券？",
+   "opts": [
+    "特別股",
+    "新股認購權利證書",
+    "無擔保公司債",
+    "公司債"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>不得發行無擔保公司債的情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>曾對公司債或其他債務違約、遲延支付本息，即使已了結，自了結之日起三年內仍不得發行無擔保公司債。限制的是「無擔保公司債」，不是特別股或有擔保公司債。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.96 第 9 題",
+   "label": "書 p.96 第 9 題",
+   "stem": "股份有限公司公司債之總額，依「公司法」有何限制？",
+   "opts": [
+    "得逾公司現有全部資產減去全部負債之餘額",
+    "不得逾公司現有全部負債之餘額",
+    "不得逾公司現有全部資產",
+    "不得逾公司現有全部資產減去全部負債之餘額"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司債總額的限制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司債總額不得超過公司現有全部資產減全部負債後的餘額（即淨值）。（1）說得逾是錯的；（2）（3）把基準寫成負債或總資產，也錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.97 第 10 題",
+   "label": "書 p.97 第 10 題",
+   "stem": "得擔任公司債債權人之受託人，以下列哪一個所列事業為限？",
+   "opts": [
+    "證券商",
+    "證券集中保管事業",
+    "證券投資信託事業",
+    "金融或信託事業"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司債債權人的受託人資格。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>受託人以金融或信託事業為限，由公司在申請發行時約定，報酬由公司負擔。證券商、集保、投信都不在此限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.97 第 11 題",
+   "label": "書 p.97 第 11 題",
+   "stem": "股份有限公司公司債經應募人認定後，應由下列何機關向未交款之各應募人請求繳足所認金額？",
+   "opts": [
+    "股東會",
+    "董事會",
+    "監察人",
+    "金融監督管理委員會"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司債應募後請求繳款的機關。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應募人認定公司債後，由董事會向未交款的應募人請求繳足所認金額。這是執行層面的事，不是股東會、監察人或主管機關。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.97 第 12 題",
+   "label": "書 p.97 第 12 題",
+   "stem": "股份有限公司債券發行有無記名式者，債權人可否請求更改其類型？",
+   "opts": [
+    "公司停止過戶日五日前請求",
+    "債權人不得請求更改為記名式",
+    "可隨時請求公司返還出資",
+    "債權人得隨時改為記名式"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>無記名公司債的改記名。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>債券為無記名式者，債權人可隨時請求改為記名式，沒有停止過戶前五日的限制。（2）說不得更改是錯的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.97 第 13 題",
+   "label": "書 p.97 第 13 題",
+   "stem": "下列哪一個組合，得為公司債債權人之共同利害關係事項，召集同次公司債債權人會議？甲、發行公司債之公司；乙、公司債債權人之受託人；丙、有同次公司債總數百分之五以上之公司債債權人",
+   "opts": [
+    "僅甲、乙",
+    "僅甲、丙",
+    "僅乙、丙",
+    "甲、乙、丙"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>召集同次公司債債權人會議的人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行公司、公司債債權人的受託人，以及持有同次公司債總數百分之五以上的債權人，三者都能召集，所以甲乙丙都對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.97 第 14 題",
+   "label": "書 p.97 第 14 題",
+   "stem": "股份有限公司發行新股時，應由董事多少比例以上出席，及出席董事過半數之同意為之？",
+   "opts": [
+    "過半數",
+    "三分之一",
+    "三分之二",
+    "四分之三"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>發行新股的董事會決議門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行新股由董事會決議，需三分之二以上董事出席，及出席董事過半數同意。數字是「出席三分之二」，不是過半數。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.98 第 15 題",
+   "label": "書 p.98 第 15 題",
+   "stem": "公司發行新股時，原則上應保留發行新股總額百分之十至十五之股份，由公司員工承購。但是在下列何種情況下，則不需保留由員工承購？",
+   "opts": [
+    "以資產增值之資本公積轉增資核發新股",
+    "以法定盈餘公積轉增資核發新股",
+    "以特別盈餘公積轉增資核發新股",
+    "以公積抵充核發新股予原有股東"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>新股員工承購的排除情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>原則上要保留新股總額百分之十至十五由員工承購。但以公積抵充、核發新股給原有股東（如盈餘或資本公積轉增資）時，不適用員工承購規定。其他三項說法無此例外。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.98 第 16 題",
+   "label": "書 p.98 第 16 題",
+   "stem": "下列關於公司現金增資發行新股時之原有股東優先認購權之敘述，何者正確？",
+   "opts": [
+    "非經章程特別訂定，否則原有股東不得放棄其優先認購權",
+    "原有股東持有股份按比例不足分認一股之部分，該股東即無認購權，應由公司洽特定人認購",
+    "原有股東之新股認購權利，不得與原有股份分離而獨立轉讓",
+    "公司得聲明逾期不認購之股東，喪失其權利"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>現金增資時原股東的優先認購權。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司可聲明逾期不認購的股東喪失其權利，（4）對。（1）原股東可放棄；（2）不足一股者可合併共同認購或歸併一人認購；（3）認購權利可與原股份分離而獨立轉讓（員工承購的除外）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.98 第 17 題",
+   "label": "書 p.98 第 17 題",
+   "stem": "公司發行新股時，除經目的事業中央主管機關專案核定者外，原則上應保留原發行新股總額百分之多少由公司員工承購？",
+   "opts": [
+    "5~10%",
+    "10~15%",
+    "15~20%",
+    "20~25%"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>新股員工承購比例。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>除經目的事業中央主管機關專案核定外，應保留新股總額百分之十至十五由員工承購。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.98 第 18 題",
+   "label": "書 p.98 第 18 題",
+   "stem": "公司對員工新股優先認購權所認股份，得限制在一定期間不得轉讓，期間最長不得超過多久？",
+   "opts": [
+    "1 年",
+    "2 年",
+    "3 年",
+    "5 年"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>員工承購股份的轉讓限制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司可限制員工承購的股份在一定期間內不得轉讓，期間最長不得超過二年。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.99 第 19 題",
+   "label": "書 p.99 第 19 題",
+   "stem": "關於有價證券之募集與發行，下列敘述何者為錯誤？",
+   "opts": [
+    "發行之行為主體係發行人",
+    "募集，係發行有價證券之前的行為",
+    "公司於成立前亦得募集發行有價證券",
+    "募集對象係針對特定人"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>募集的定義。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>募集是對「非特定人」公開招募有價證券，（4）說對特定人，是錯的（對特定人招募是私募）。發行人是發行的主體，募集在發行前，公司成立前也可募集，這三項都對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>公募＝非特定人；私募＝特定人。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.99 第 20 題",
+   "label": "書 p.99 第 20 題",
+   "stem": "試問以下對於「私募」與「公募」之敘述，何者為是？",
+   "opts": [
+    "私募係對非特定人招募有價證券之行為",
+    "公募係對特定人招募有價證券之行為",
+    "公開招募有價證券之審核限採申請核准制",
+    "私募排除申報生效的適用"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公募與私募的差異。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>私募不適用一般的申報生效制，而是另走私募程序，所以（4）對。（1）（2）把對象說反了（公募為非特定人、私募為特定人）；（3）公開招募採申報生效，不是申請核准。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.99 第 21 題",
+   "label": "書 p.99 第 21 題",
+   "stem": "依「證券交易法」規定，下列何種企業應設置獨立董事？",
+   "opts": [
+    "已公開發行之金融控股公司",
+    "上市（櫃）電子公司",
+    "已上市（櫃）之期貨商",
+    "選項（1）（2）（3）均應設置"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>應設置獨立董事的公司。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>主管機關擴大強制設置範圍：公開發行的金控、銀行、票券、保險、投信、綜合證券商、上市櫃期貨商，及所有上市櫃公司都要設獨立董事。三項皆屬之。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.99 第 22 題",
+   "label": "書 p.99 第 22 題",
+   "stem": "何者為依「證券交易法」第十三條所稱發行人為有價證券之募集或出賣，向公眾提出之說明書？",
+   "opts": [
+    "公開說明書",
+    "承銷商評估報告",
+    "律師法律意見書",
+    "財務報告"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書的意義。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行人為募集或出賣有價證券，向公眾提出的說明文書就是公開說明書。承銷商評估報告、律師意見書、財務報告都只是附件或另類文件。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.100 第 23 題",
+   "label": "書 p.100 第 23 題",
+   "stem": "公開發行公司之財務報告應經特定人士簽名或蓋章並出具財務報告內容無虛偽或隱匿之聲明，「特定人士」不包括以下何人？",
+   "opts": [
+    "會計主管",
+    "經理人",
+    "監察人",
+    "董事長"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>財報簽名蓋章的人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>財報要由董事長、經理人、會計主管簽名或蓋章，並聲明內容無虛偽隱匿。監察人不在其列。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.100 第 24 題",
+   "label": "書 p.100 第 24 題",
+   "stem": "關於審計委員會之獨立董事成員職權，下列敘述何者正確？",
+   "opts": [
+    "得以單獨召集董事會",
+    "得以單獨召集股東會",
+    "得以在董事為自己或他人與公司為買賣、借貸或其他法律行為時，由其為公司之代表",
+    "得以隨時調查公司業務及財務狀況，查核、抄錄或複製簿冊文件"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會獨立董事成員的職權。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>審計委員會的獨立董事成員，準用監察人的職權：可隨時調查公司業務及財務狀況，查核、抄錄或複製簿冊文件。單獨召集董事會或股東會、代表公司與董事交易，都不是其職權。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.100 第 25 題",
+   "label": "書 p.100 第 25 題",
+   "stem": "獨立董事若於任期中轉讓超過選任當時所持有之公司股份數額二分之一時，對其職務有何法律效果？",
+   "opts": [
+    "當然解任",
+    "待公司辦理變更登記，始生解任之效果",
+    "視其股份已否辦理過戶而定",
+    "並無任何影響"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>獨立董事轉讓股份的效果。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>獨立董事不適用「轉讓持股超過選任時二分之一即當然解任」的規定，所以任期中轉讓股份，對職務沒有影響。這是與一般董事不同之處。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>一般董事轉讓過半會當然解任；獨立董事不受此限。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.100 第 26 題",
+   "label": "書 p.100 第 26 題",
+   "stem": "Z 上市公司設置三名獨立董事，其中 2 人因故辭任，Z 公司應如何處理？",
+   "opts": [
+    "於最近一次股東會補選之",
+    "應自事實發生之日起三十日內，召開股東臨時會補選",
+    "應自事實發生之日起六十日內，召開股東臨時會補選",
+    "應自事實發生之日起九十日內，召開股東臨時會補選"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>獨立董事缺額的補選。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>三人中辭任二人，還剩一人，不是全部解任，因此只要在最近一次股東會補選即可。只有獨立董事全部解任時，才要在事實發生之日起六十日內召開臨時會補選。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>部分缺額：最近一次股東會補選；全部解任：六十日內開臨時會。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.101 第 27 題",
+   "label": "書 p.101 第 27 題",
+   "stem": "依據現行證券相關法令之規定，被主管機關要求設置獨立董事之公開發行公司，其獨立董事人數不得少於幾人？",
+   "opts": [
+    "二人",
+    "三人",
+    "四人",
+    "五人"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>強制設置獨立董事的人數。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>獨立董事人數不得少於二人，且不得少於董事席次五分之一。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.101 第 28 題",
+   "label": "書 p.101 第 28 題",
+   "stem": "股票已在證券交易所上市或於證券櫃檯買賣中心上櫃買賣之公司，編製年度財務報告時，應依主管機關規定揭露下列何者資訊？甲、公司薪資報酬政策；乙、全體員工平均薪資；丙、董事及監察人之酬金",
+   "opts": [
+    "僅甲",
+    "僅甲、丙",
+    "僅甲、乙",
+    "甲、乙、丙"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市櫃公司年報應揭露的薪酬資訊。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>年度財報要揭露公司薪資報酬政策、全體員工平均薪資及調整情形、董事及監察人酬金，甲乙丙都要。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.101 第 29 題",
+   "label": "書 p.101 第 29 題",
+   "stem": "已依我國證券交易法規定選任獨立董事公開發行股份有限公司，有重大之資產或衍生性商品交易事項於提董事會討論時，如獨立董事有反對意見或保留意見，請問應如何處理？",
+   "opts": [
+    "董事會議不得為決議",
+    "董事會議所為決議無效",
+    "應於董事會議事錄記載",
+    "董事會議所為決議得撤銷"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>獨立董事對董事會決議的反對意見。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>重大資產或衍生性商品交易等事項要提董事會，獨立董事若有反對或保留意見，必須在董事會議事錄載明。不影響決議效力，也不是不得決議。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.102 第 30 題",
+   "label": "書 p.102 第 30 題",
+   "stem": "公開發行股票之公司依「證券交易法」第十四條之四之規定，選擇設置審計委員會者，委員會由全體獨立董事組成，其人數不得少於多少人，且至少應有多少人須具備會計或財務專長者擔任？",
+   "opts": [
+    "獨立董事二人；具備會計或財務專長者一人",
+    "獨立董事三人；具備會計或財務專長者二人",
+    "獨立董事三人；具備會計或財務專長者一人",
+    "獨立董事四人；具備會計或財務專長者三人"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會的組成。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>審計委員會由全體獨立董事組成，人數不得少於三人，其中至少一人要具備會計或財務專長。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.102 第 31 題",
+   "label": "書 p.102 第 31 題",
+   "stem": "公司依「證券交易法」第十四條之二第一項規定，設置獨立董事其人數不得少於多少？",
+   "opts": [
+    "一人，且不得少於董事席次五分之一",
+    "二人，且不得少於董事席次四分之一",
+    "四人，且不得少於董事席次四分之一",
+    "二人，且不得少於董事席次五分之一"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>獨立董事設置人數。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>設置獨立董事，人數不得少於二人，且不得少於董事席次五分之一。數字與主體都要配對對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.102 第 32 題",
+   "label": "書 p.102 第 32 題",
+   "stem": "依「證券交易法」規定，主管機關得視公司規模、業務性質等必要情況，命其設置何種機構替代監察人？",
+   "opts": [
+    "獨立董事",
+    "外部董事",
+    "會計委員會",
+    "審計委員會"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會替代監察人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>符合主管機關依規模、業務性質等所定條件的公司，要設置審計委員會取代監察人。獨立董事是董事，不是替代監察人的機構。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.102 第 33 題",
+   "label": "書 p.102 第 33 題",
+   "stem": "依「證券交易法」之規定，公開發行公司設置審計委員會者，應如何作成決議？",
+   "opts": [
+    "應由審計委員會成員三分之二以上同意",
+    "應由審計委員會成員三分之一以上同意",
+    "應由審計委員會成員二分之一以上同意",
+    "應由審計委員會成員全體同意"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會的決議門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>審計委員會的決議，要有全體成員二分之一以上同意。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.103 第 34 題",
+   "label": "書 p.103 第 34 題",
+   "stem": "公開發行公司除經主管機關核准者外，應於每會計年度終了後幾個月內，向主管機關申報內部控制聲明書？",
+   "opts": [
+    "2 個月",
+    "3 個月",
+    "4 個月",
+    "6 個月"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>內部控制聲明書申報期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公開發行公司要在每會計年度終了後三個月內，向主管機關申報內部控制聲明書。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.103 第 35 題",
+   "label": "書 p.103 第 35 題",
+   "stem": "下列何者無須經審計委員會同意？",
+   "opts": [
+    "重大之資金貸與",
+    "私募可轉換公司債",
+    "財務、會計或內部稽核主管之任免",
+    "總經理之任免"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>免經審計委員會同意的事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>重大資金貸與、私募可轉債（具股權性質有價證券）、財務會計或內部稽核主管任免，都要審計委員會同意。總經理任免不在清單內，所以無須同意。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.103 第 36 題",
+   "label": "書 p.103 第 36 題",
+   "stem": "公開發行公司設置審計委員會者，下列未經審計委員會通過之事項，何者不得由全體董事以三分之二以上同意取而代之？",
+   "opts": [
+    "內部控制制度有效性之考核",
+    "涉及董事自身利害關係之事項",
+    "重大資產或衍生性商品交易",
+    "由董事長、經理人及會計主管簽名或蓋章之年度財務報告及須經會計師查核簽證之第二季財務報告"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>設有審計委員會的公司，事項未經審計委員會通過時，全體董事三分之二以上同意可以取代，但有一項例外。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>不能取代的是「董事長、經理人及會計主管簽名或蓋章的年度財務報告，以及須會計師查核簽證的第二季財務報告」。內部控制制度有效性考核、涉及董事自身利害關係的事項、重大資產或衍生性商品交易，都可以由全體董事三分之二以上同意取代。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>審計委員會同意要全體成員二分之一以上；取代時改由全體董事三分之二以上，但財務報告不能取代。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.104 第 37 題",
+   "label": "書 p.104 第 37 題",
+   "stem": "依「證券交易法」之規定，未經審計委員會全體成員二分之一以上同意之事項，得由全體董事多少比例以上同意行之？",
+   "opts": [
+    "二分之一",
+    "三分之二",
+    "四分之三",
+    "五分之四"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會未同意時，董事會的取代門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>未經審計委員會全體成員二分之一以上同意的事項，可由全體董事三分之二以上同意行之。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.104 第 38 題",
+   "label": "書 p.104 第 38 題",
+   "stem": "依「證券交易法」規定，如有正當理由致審計委員會無法召開時，涉及董事自身利害關係之事項應以全體董事___以上同意行之。",
+   "opts": [
+    "三分之一",
+    "二分之一",
+    "三分之二",
+    "四分之三"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會無法召開時的決議。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>有正當理由致審計委員會無法召開時，涉及董事自身利害關係的事項，應以全體董事三分之二以上同意行之。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.104 第 39 題",
+   "label": "書 p.104 第 39 題",
+   "stem": "下列有關會計師對財務報告不實所負民事賠償責任之敘述何者錯誤？",
+   "opts": [
+    "會計師所負之責任為故意過失責任",
+    "投資人必須能舉證會計師簽證有故意或過失行為，會計師方需負責",
+    "如屬過失，則僅就過失比例負責",
+    "會計師應負絕對責任"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會計師財報不實的民事責任。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>會計師負的是故意或過失責任，不是絕對責任；投資人要舉證其有故意過失，若為過失則按比例負責。（4）說絕對責任，所以錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.104 第 40 題",
+   "label": "書 p.104 第 40 題",
+   "stem": "有價證券之募集、發行或買賣，若有虛偽、詐欺及足致他人誤信之行為者，依法負有：",
+   "opts": [
+    "民事上賠償責任",
+    "刑事上責任",
+    "選項（1）（2）皆是",
+    "選項（1）（2）皆非"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>有價證券虛偽詐欺的法律責任。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>虛偽、詐欺或足致他人誤信的行為，民事上要賠償善意取得人或出賣人，刑事上也有責任。兩者都要負。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.105 第 41 題",
+   "label": "書 p.105 第 41 題",
+   "stem": "公司財務報告之主要內容有虛偽或隱匿之情事時，下列何者不須負賠償責任？",
+   "opts": [
+    "公司董事長",
+    "簽證會計師",
+    "未曾在財務報告上簽名的公司職員",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>財報不實的賠償責任人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行人及其負責人（董事長）、簽證會計師要負責；職員必須曾在財報上簽名或蓋章才負責。所以未簽名的職員不須負責。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.105 第 42 題",
+   "label": "書 p.105 第 42 題",
+   "stem": "發行人公告申報之財務報告主要內容有虛偽之情事者，對所發行證券之善意取得人、出賣人因而所受之損害負賠償責任，但下列何者得舉證免責？",
+   "opts": [
+    "發行人之董事長",
+    "發行人之總經理",
+    "簽證會計師",
+    "發行人之會計主管"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>財報不實時，誰可以舉證免責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>題庫答案：簽證會計師（會計師簽證若有不正當行為或廢弛業務上應盡義務，要負賠償責任）。</span><span class=\"why-sec\"><span class=\"why-h\">答案</span>（3）簽證會計師</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.105 第 43 題",
+   "label": "書 p.105 第 43 題",
+   "stem": "「證券交易法」規定之發行人財務報告記載不實之詐欺損害賠償請求權，經多少期間不行使而消滅？",
+   "opts": [
+    "自得行使時起一年",
+    "自有請求權人知有得受賠償之原因時起三年",
+    "自募集、發行或買賣之日起逾五年",
+    "自損失發生時起十年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>損害賠償請求權時效。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>請求權自知有得受賠償原因時起二年不行使而消滅；自募集、發行或買賣之日起逾五年也消滅。本題選的是五年這一個。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>知悉後二年、行為後五年，兩個期限都要記。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.105 第 44 題",
+   "label": "書 p.105 第 44 題",
+   "stem": "因虛偽不實公開說明書所生之損害賠償請求權，自受害投資人知悉原因時起算，多久期限消滅？",
+   "opts": [
+    "1年",
+    "2年",
+    "5年",
+    "7年"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>損害賠償請求權時效（知悉後）。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>請求權自知悉得受賠償之原因時起二年間不行使而消滅。五年是自募集、發行或買賣之日起算，不是知悉日。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>知悉起二年；行為起五年。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.105 第 45 題",
+   "label": "書 p.105 第 45 題",
+   "stem": "依我國現行證券交易法規定，對於有價證券之公開募集及發行，除政府債券或經主管機關核定之其他有價證券外，應經何種程序始得為之？",
+   "opts": [
+    "向主管機關事後報備制",
+    "兼採向主管機關申報生效制及申請核准制",
+    "向主管機關申報生效制",
+    "向主管機關申報核准制"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開募集發行的程序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>有價證券的募集及發行，除政府債券等外，必須向主管機關申報生效後才能為之，採申報生效制，不是核准制也不是事後報備。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.106 第 46 題",
+   "label": "書 p.106 第 46 題",
+   "stem": "新股認購權利證書之轉讓，依「證券交易法」規定應於何時為之？",
+   "opts": [
+    "原股東認購新股完成",
+    "原股東認購新股限期前",
+    "公司決議發行新股時",
+    "無期限規定"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>新股認購權利證書的轉讓期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>新股認購權利證書要在原股東認購新股的限期前轉讓，過了期限就不能轉讓。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.106 第 47 題",
+   "label": "書 p.106 第 47 題",
+   "stem": "下列哪一項議案，不得在股東會中以臨時動議提出？",
+   "opts": [
+    "表揚公司事蹟",
+    "對監察人公司財報意見之詢問",
+    "資本公積轉增資",
+    "選項（1）（2）（3）皆非"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>不得以臨時動議提出的議案。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>資本公積轉增資這類事項，必須在股東會召集通知中列明，不能以臨時動議提出。表揚事蹟或質詢財報意見不屬此類。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.106 第 48 題",
+   "label": "書 p.106 第 48 題",
+   "stem": "公開發行股票公司之董事因故解任，致不足最低法定人數者，公司應於最近一次股東會補選之。但董事缺額達章程所定席次之多少比例者，公司應自事實發生之日起幾天內，召開股東臨時會補選之？",
+   "opts": [
+    "三分之一；三十日",
+    "三分之一；六十日",
+    "二分之一；三十日",
+    "二分之一；九十日"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>董事缺額補選。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>董事因故解任致不足法定人數，原則上於最近一次股東會補選；但缺額達章程所定席次三分之一時，要在事實發生之日起六十日內召開臨時會補選。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>董事缺額：三分之一、六十日；獨董全部解任：六十日。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.106 第 49 題",
+   "label": "書 p.106 第 49 題",
+   "stem": "依「證券交易法」規定，募集有價證券應先向認股人或應募人交付何種文件？",
+   "opts": [
+    "募股章程",
+    "證券商評估報告",
+    "經會計師核閱之財務報表",
+    "公開說明書"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>募集有價證券前應交付的文件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>募集有價證券時，應先向認股人或應募人交付公開說明書。募股章程、評估報告、財報都不是法定應交付文件。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.107 第 50 題",
+   "label": "書 p.107 第 50 題",
+   "stem": "發行人公開說明書因隱匿內容致善意相對人生損害者，其民事責任為：",
+   "opts": [
+    "單獨賠償責任",
+    "區別賠償責任",
+    "連帶賠償責任",
+    "懲罰性賠償責任"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書不實的民事責任。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公開說明書主要內容有虛偽或隱匿時，發行人等要與公司負連帶賠償責任，不是單獨責任，也不是懲罰性賠償。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.107 第 51 題",
+   "label": "書 p.107 第 51 題",
+   "stem": "下列有關有價證券私募之敘述，何者為非？",
+   "opts": [
+    "公開發行股票之公司不得於股東會以臨時動議提出新股私募之議案",
+    "新股私募之議案應經有代表以發行股份總數過半數股東之出席，出席股東表決權三分之二以上同意，始得通過",
+    "有價證券私募之應募人及購買人，自該私募有價證券交付日滿二年時，不得再行賣出",
+    "僅普通股得作為私募之標的，特別股不得為私募之標的"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募的規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>正確的是：私募議案不得以臨時動議提出；須有代表已發行股份過半數股東出席、出席表決權三分之二以上同意。特別股也可作為私募標的，所以（4）錯。另（3）寫「滿二年」，教材的限制期間是三年，此選項亦有瑕疵。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.107 第 52 題",
+   "label": "書 p.107 第 52 題",
+   "stem": "發行人財務報告內容有虛偽或隱匿情事時，民事賠償責任之對象為下列何者？",
+   "opts": [
+    "所有因而受有損害之投資人",
+    "限於受有損害之善意取得人或出賣人，及因而未進行交易之人",
+    "限於對發行人所發行有價證券之善意取得人、出賣人或持有人",
+    "僅限因而受有損害之善意出賣人"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>財報不實的民事賠償對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>財報不實的賠償對象，限於發行人所發行有價證券的善意取得人、出賣人或持有人。不是所有受損投資人，也不是未交易者。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.108 第 53 題",
+   "label": "書 p.108 第 53 題",
+   "stem": "原則上有價證券私募或再行賣出倘有虛偽、詐欺、隱匿等不實行為，依「證券交易法」有何刑事處罰？",
+   "opts": [
+    "處五年以下有期徒刑、拘役或科或併科新臺幣二百四十萬元以下罰金",
+    "處三年以上十年以下有期徒刑，得併科新臺幣一千萬元以上二億元以下罰金",
+    "處三年以下有期徒刑、拘役或科或併科新臺幣一百八十萬元以下罰金",
+    "處一年以上七年以下有期徒刑，得併科新臺幣二千萬元以下罰金"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募或再賣出的詐欺刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>有價證券募集、發行、買賣的詐欺行為，除民事賠償外，依刑責為三年以上十年以下有期徒刑，得併科一千萬元以上二億元以下罰金。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.108 第 54 題",
+   "label": "書 p.108 第 54 題",
+   "stem": "甲公司未向主管機關申報現金增資，即對外公開募集、發行新股，應負何法律責任？",
+   "opts": [
+    "公司負責人將被處二萬元以上十萬元以下罰緩",
+    "公司應於七日內向主管機關補辦申報",
+    "主管機關通知公司解除負責人職務",
+    "公司負責人將被處以五年以下有期徒刑"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>未申報即公開募集新股的責任。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>未向主管機關申報或申請，即公開募集、發行新股，公司負責人會被處五年以下有期徒刑。不是罰緩，也不是補辦或解職。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.108 第 55 題",
+   "label": "書 p.108 第 55 題",
+   "stem": "公司依「證券交易法」發行新股者，其以前未依「證券交易法」發行之股份，應如何處理？",
+   "opts": [
+    "補辦公開發行",
+    "視為已依證券交易法發行",
+    "與依證券交易法發行之股份，區分列帳",
+    "選項（1）（2）（3）皆非"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>以前未依證交法發行的股份。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司依證交法發行新股時，以前未依該法發行的股份，視為已依該法發行，不用補辦或區分列帳。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.108 第 56 題",
+   "label": "書 p.108 第 56 題",
+   "stem": "未上市或未上櫃公司，於何種情形之下，於現金發行新股時，原則上應提撥發行新股總額的百分之十，對外公開發行？",
+   "opts": [
+    "首次辦理公開發行時",
+    "自設立登記後未逾五個完整會計年度",
+    "股權未達主管機關規定之分散標準",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>對外公開發行的提撥規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>股權分散未達標準的公開發行公司（未上市櫃）現金增資，要提撥一定比率（百分之十）對外公開發行。題目所列的三種情形，只有（3）股權未達分散標準屬之。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.109 第 57 題",
+   "label": "書 p.109 第 57 題",
+   "stem": "依「證券交易法」之規定，上市公司現金發行新股時，至少應提撥多少股份以時價對外公開發行？",
+   "opts": [
+    "公司已發行股份總數的百分之十",
+    "公司登記資本額的百分之十",
+    "公司該次發行新股總額之百分之十",
+    "公司經核准發行股份總額的百分之三十"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市公司現金增資的提撥比率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>上市（櫃）公司現金增資，至少提撥「該次發行新股總額」的百分之十，以時價對外公開發行。基準是該次發行新股總額，不是已發行股份或資本額。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.109 第 58 題",
+   "label": "書 p.109 第 58 題",
+   "stem": "某上市公司申報現金增資案，擬提撥現金增資金額百分之十五以時價公開發行，應經何單位決議通過後，才能向主管機關申報？",
+   "opts": [
+    "董事會",
+    "監察人聯席會",
+    "常董會",
+    "股東會"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>提撥比率高於百分之十的決議機關。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>法定提撥是百分之十；若要提撥百分之十五這種較高比率，要由股東會決議，不是董事會。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.109 第 59 題",
+   "label": "書 p.109 第 59 題",
+   "stem": "依「證券交易法」第二十八條之一提撥一定比率現金發行新股向外公開發行時，同次發行由公司員工承購或原有股東認購之價格，應與向外公開發行之價格：",
+   "opts": [
+    "不同",
+    "相同",
+    "高於百分之五",
+    "低於百分之五"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>提撥現金增資後的認購價格。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>員工承購或原股東認購的價格，要與對外公開發行的價格相同，不能有折價或溢價。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.110 第 60 題",
+   "label": "書 p.110 第 60 題",
+   "stem": "試問依現行證券交易法規定，上市上櫃公司辦理現金增資時，主管機關得強制其提撥發行新股總額之多少比率向外公開發行？",
+   "opts": [
+    "百分之五",
+    "百分之十",
+    "百分之十五",
+    "百分之二十"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>主管機關要求提撥的比率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>上市櫃公司現金增資，提撥比率定為發行新股總額的百分之十（股東會可決議更高）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.110 第 61 題",
+   "label": "書 p.110 第 61 題",
+   "stem": "公開發行公司募集與發行公司債，除經主管機關徵詢目的事業中央主管機關同意者外，有擔保公司債、轉換公司債或附認股權公司債，其發行總額，不得逾全部資產減去全部負債餘額之多少比例？前項以外之無擔保公司債，其發行總額，不得逾全部資產減去全部負債餘額之多少比例？",
+   "opts": [
+    "100%,50%",
+    "200%,50%",
+    "200%,100%",
+    "300%,200%"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開發行公司債的總額上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>有擔保公司債、轉換公司債、附認股權公司債，總額不得逾淨值（資產減負債）的百分之二百；其他無擔保公司債不得逾淨值的二分之一。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>公司法：擔保一倍；證交法：擔保、可轉債、附認股權 200%。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.110 第 62 題",
+   "label": "書 p.110 第 62 題",
+   "stem": "公司債經何者為保證人，得視為有擔保發行？",
+   "opts": [
+    "資產鑑價機構",
+    "保證公司",
+    "金融機構",
+    "經核准信用評等公司"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司債視為有擔保的條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司債由金融機構擔任保證人，就視為有擔保發行。資產鑑價機構、保證公司、信評公司都不行。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.110 第 63 題",
+   "label": "書 p.110 第 63 題",
+   "stem": "有關上市公司永續報告書規範，以下何者錯誤？",
+   "opts": [
+    "每年依全球永續性報告協會（GRI）發布之通用準則、行業準則及重大主題準則編製前一年度之永續報告書",
+    "應揭露非擔任主管職務之全時員工薪資平均數、中位數，及前二者與前一年度之變動情形",
+    "應建立永續報告書編製及確信之作業程序，並納入內部控制制度",
+    "應於每年六月三十日前申報至證交所指定之網際網路資訊申報系統"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>永續報告書的申報期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>永續報告書要編製、確信並納入內控，也要揭露非主管職全時員工薪資平均數與中位數。申報期限是每年八月三十一日前，不是六月三十日，所以（4）錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.111 第 64 題",
+   "label": "書 p.111 第 64 題",
+   "stem": "有關公開說明書責任，下列敘述何者有誤？",
+   "opts": [
+    "募集時，未先交付公開說明書負有民事責任",
+    "主要由內容虛偽隱匿公司負責人負連帶賠償責任",
+    "公開說明書虛偽不實發行人僅有民事責任",
+    "發行人負絕對責任"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書的責任。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公開說明書不實，發行人不只負民事責任，也有刑事責任，所以（3）說「僅有民事責任」是錯的。募集時未交付公開說明書有民事責任；負責人要連帶賠償；發行人是無過失責任。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.111 第 65 題",
+   "label": "書 p.111 第 65 題",
+   "stem": "公開說明書主要內容有虛偽不實記載，對於善意投資人之損失，下列何者原則上不與公司負連帶賠償責任？",
+   "opts": [
+    "發行人及其負責人",
+    "承銷該證券之證券承銷商",
+    "買賣該證券之證券經紀商",
+    "會計師、律師等專業者簽名於其上以證實所載內容"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書不實的連帶賠償人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>連帶賠償的有：發行人及負責人、簽章的職員、承銷商、簽章的專業人員。證券經紀商只是買賣仲介，不在其列。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.111 第 66 題",
+   "label": "書 p.111 第 66 題",
+   "stem": "公開說明書應記載之主要內容有虛偽或隱匿之情事者，對於善意之相對人因而所受之損害，下列哪些人員，應就其所應負責部分與公司負連帶賠償責任？",
+   "opts": [
+    "該有價證券之證券承銷商",
+    "發行人及其負責人",
+    "會計師、律師等在公開說明書上簽章，以證實其所載內容之全部或一部，或陳述意見者",
+    "以上（1）（2）（3）三者皆須負連帶賠償責任"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書不實的連帶賠償對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行人及負責人、承銷商、簽章的會計師與律師等專業人員，三類都要與公司負連帶賠償責任。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.112 第 67 題",
+   "label": "書 p.112 第 67 題",
+   "stem": "Z上市公司（下稱Z公司）公開發行新股，順利完成增資後，股價立即暴跌，受損害之投資人欲援引證券交易法（下稱本法）公開說明書不實之規定請求賠償，下列何者非屬本法第32條明定可求償之對象？",
+   "opts": [
+    "Z公司",
+    "Z公司負責人",
+    "未在公開說明書上簽章之公司職員",
+    "未在公開說明書上簽章之Z公司該發行案證券承銷商"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書不實的求償對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>求償對象含發行人、負責人、承銷商，以及在說明書上簽章的職員和專業人員。職員要曾簽章才負責，未簽章的職員不在其列。承銷商只要是該案承銷商就要負責，不必簽章。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.112 第 68 題",
+   "label": "書 p.112 第 68 題",
+   "stem": "已依「證券交易法」發行有價證券之公司發行新股時，如依「公司法」第二百七十三條公告之股款繳納期限在幾個月以上者，認股人逾期不繳股款，即喪失其權利？",
+   "opts": [
+    "3個月",
+    "1個月",
+    "2個月",
+    "無規定"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>新股股款的繳納期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公告的股款繳納期限在一個月以上者，認股人逾期不繳股款，即喪失其權利，不必再催告。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.112 第 69 題",
+   "label": "書 p.112 第 69 題",
+   "stem": "公開發行公司之財務報告中，下列何者未要求須經會計師查核簽證或核閱？",
+   "opts": [
+    "年度財務報告",
+    "季財務報告",
+    "每月營業報告",
+    "選項（1）（2）（3）皆須經會計師查核簽證或核閱"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>需會計師查核或核閱的報告。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>年度財報要會計師查核簽證，季財報要核閱。每月營運情形只要公告申報，不需會計師查核或核閱。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.113 第 70 題",
+   "label": "書 p.113 第 70 題",
+   "stem": "公開發行公司第二季財務報告，除情形特殊，經主管機關另予規定者外，應公告並向主管機關申報之時間，下列敘述何者正確？",
+   "opts": [
+    "第二季終了後3個月內",
+    "第二季終了後2個月內",
+    "第二季終了後45天內",
+    "第二季終了後30天內"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>第二季財報的申報期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>第一、二、三季財報，都是在季終了後四十五日內公告申報，並經會計師核閱。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>年報三個月；季報四十五日；月報十日前。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.113 第 71 題",
+   "label": "書 p.113 第 71 題",
+   "stem": "依「證券交易法」規定，上市公司第二季財務報告最遲應於何時公告、申報？",
+   "opts": [
+    "六月三十日",
+    "八月三十一日",
+    "八月十四日",
+    "十月三十日"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>第二季財報的最後申報日。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>第二季於六月三十日結束，加四十五日為八月十四日。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>年報三個月；季報四十五日；月報十日前。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.113 第 72 題",
+   "label": "書 p.113 第 72 題",
+   "stem": "上市公司與上櫃公司每月應公告並申報上月份營運情形，請問應於每月幾日以前公告並申報？",
+   "opts": [
+    "5日",
+    "10日",
+    "15日",
+    "20日"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>月營運情形的公告申報日。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>上市櫃公司要在每月十日以前，公告並申報上月份營運情形。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>年報三個月；季報四十五日；月報十日前。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.113 第 73 題",
+   "label": "書 p.113 第 73 題",
+   "stem": "上櫃公司應於第二季終了後多久公告並申報經會計師核閱之季財務報告？",
+   "opts": [
+    "20日內",
+    "1個月內",
+    "45日內",
+    "3個月內"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上櫃公司第二季財報的期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>季財報要在季終了後四十五日內公告申報，並經會計師核閱。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.113 第 74 題",
+   "label": "書 p.113 第 74 題",
+   "stem": "公開發行公司股東常會承認之年度財務報告與公告並向主管機關申報之年度財務報告不一致，應於事實發生之日起幾日內公告並向主管機關申報？",
+   "opts": [
+    "二日內",
+    "三日內",
+    "五日內",
+    "七日內"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>年報不一致的通報期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>股東常會承認的年報若與已申報的不一致，要在事實發生之日起二日內公告並申報。重大影響事項也是二日。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.114 第 75 題",
+   "label": "書 p.114 第 75 題",
+   "stem": "公開說明書所記載之主要內容倘有虛偽之情事時，下列何者須負無過失責任？",
+   "opts": [
+    "總經理",
+    "董事長",
+    "負責簽證之會計師",
+    "發行人"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書不實的無過失責任。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行人對公開說明書不實，不得以盡注意主張免責，是無過失責任。董事長、承銷商等可舉證免責，簽證會計師則有合理調查的免責機會。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.114 第 76 題",
+   "label": "書 p.114 第 76 題",
+   "stem": "根據證券交易法之規定，會計師辦理公開發行公司年度財務報告之簽證，如有發生錯誤或遺漏者，主管機關得視情節之輕重進行處分，下列何種處分，非主管機關之處罰權限範圍？",
+   "opts": [
+    "警告",
+    "停止其二年以內辦理本法所定之簽證",
+    "撤銷簽證之核准",
+    "處以100萬以上600萬以下罰鍰"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>主管機關對會計師的處分。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>簽證發生錯誤或疏漏，主管機關的處分只有三種：警告、停止二年以內辦理簽證、撤銷簽證核准。罰鍰不在其列，所以（4）不是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.114 第 77 題",
+   "label": "書 p.114 第 77 題",
+   "stem": "依現行證券交易法規定，會計師辦理證交法第36條財務報告之查核簽證，發生錯誤或疏漏時，主管機關得為之處分，試問下列何者為錯誤？",
+   "opts": [
+    "警告",
+    "停止其二年以內辦理證交法所定之簽證",
+    "撤銷簽證之核准",
+    "申誡"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會計師簽證錯誤的處分種類。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>處分有警告、停止二年以內辦理簽證、撤銷簽證核准。申誡不屬於這三種。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.115 第 78 題",
+   "label": "書 p.115 第 78 題",
+   "stem": "請問會計師辦理公開發行公司財務報告查核簽證核准準則是依據哪一項法律訂定？",
+   "opts": [
+    "會計師法",
+    "證券交易法",
+    "公司法",
+    "商業會計法"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會計師查核簽證準則的依據法律。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>會計師辦理財報查核簽證要經主管機關核准，準則也由主管機關訂定，依據是證交法，而非會計師法或公司法。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.115 第 79 題",
+   "label": "書 p.115 第 79 題",
+   "stem": "會計師辦理公開發行公司財務報告之查核簽證，應經何一機關之核准？",
+   "opts": [
+    "金融監督管理委員會",
+    "會計師公會",
+    "財政部",
+    "審計部"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會計師辦理簽證的核准機關。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>會計師辦理公開發行公司財報簽證，須經主管機關（金管會）核准，不是公會、財政部或審計部。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.115 第 80 題",
+   "label": "書 p.115 第 80 題",
+   "stem": "公司對於未依「證券交易法」發行之股票，擬在證券交易所上市者，應先向哪個單位申請補辦公開發行程序？",
+   "opts": [
+    "經濟部",
+    "金融監督管理委員會",
+    "臺灣證券交易所",
+    "證券櫃檯買賣中心"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>未依證交法發行股票要上市時的補辦。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>未依證交法發行的股票若要上市或上櫃，要先向主管機關（金管會）申請補辦發行審核程序，不是向證交所或櫃買中心。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.115 第 81 題",
+   "label": "書 p.115 第 81 題",
+   "stem": "甲公司依證券交易法之規定擬進行私募，下列何者不能成為其私募之對象？",
+   "opts": [
+    "乙銀行",
+    "甲公司董事之秘書",
+    "丙保險公司",
+    "甲公司董事"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募的對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>私募對象為專業金融機構、符合條件的自然人法人或基金，以及公司或關係企業的董事、監察人及經理人。董事的秘書不在其中，所以不能。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.116 第 82 題",
+   "label": "書 p.116 第 82 題",
+   "stem": "關於公開發行公司私募股票之股東會決議中，「出席數」與「同意數」之敘述，何者為是？",
+   "opts": [
+    "代表已發行股份總數三分之二以上股東出席，出席股東表決權過半數之同意",
+    "代表已發行股份總數過半數股東出席，出席股東表決權過半數之同意",
+    "代表已發行股份總數過半數股東出席，出席股東表決權三分之二以上之同意",
+    "代表已發行股份總數三分之一以上股東出席，出席股東表決權過半數之同意"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募股東會決議的出席與同意門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>私募要有代表已發行股份總數過半數股東出席，出席股東表決權三分之二以上同意。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>出席是過半數，同意是出席的三分之二。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.116 第 83 題",
+   "label": "書 p.116 第 83 題",
+   "stem": "Z上櫃公司為調度資金，有代表已發行股份總數過半數股東之出席，出席股東表決權三分之二以上之同意，對特定人進行股票之私募。Z公司應於股款或公司債等有價證券之價款繳納完成日起多少日內，檢附相關書件，報請主管機關備查？",
+   "opts": [
+    "2日",
+    "5日",
+    "10日",
+    "15日"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募價款繳納後的備查期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司要在股款或價款繳納完成日起十五日內，檢附相關書件，報請主管機關備查。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.116 第 84 題",
+   "label": "書 p.116 第 84 題",
+   "stem": "甲申報並公告公開收購Z上市公司之股票，下列敘述何者錯誤？",
+   "opts": [
+    "甲不得調降公開收購之價格",
+    "若應賣之股數超過預定收購之股數，甲應依同一比例分配至股為止向所有應賣人購買，如尚有餘量，應按隨機排列方式依次購買",
+    "若於收購期間屆滿前，已達預定收購之數量，甲可以提前結束公開收購",
+    "甲之配偶不得於公開收購期間於集中交易市場買Z公司之股票"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開收購的規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公開收購期間屆滿前，公開收購人不得縮短收購期間，所以不可提前結束，（3）錯。價格不得調降、超額時按比例分配再隨機排列、公開收購人及其關係人（配偶）不得在期間內另行買進，都是對的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.117 第 85 題",
+   "label": "書 p.117 第 85 題",
+   "stem": "公開發行股票之公司，得以股東會特別決議，排除原股東及員工優先認購權利，對下列何者進行有價證券之私募？",
+   "opts": [
+    "銀行業、票券業、信託業、保險業、證券業或其他經主管機關核准之法人或機構",
+    "符合主管機關所定條件之自然人、法人或基金",
+    "該公司或其關係企業之董事、監察人及經理人",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募的對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>私募對象包括：專業金融法人或機構、符合主管機關條件的自然人法人或基金、公司或關係企業的董事監察人及經理人。三類都可以。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.117 第 86 題",
+   "label": "書 p.117 第 86 題",
+   "stem": "公開發行股票之公司，得對符合主管機關所定條件之自然人、法人或基金及該公司或其關係企業之董事、監察人及經理人之人進行有價證券之私募，前揭應募人總數，不得超過幾人？",
+   "opts": [
+    "三十五人",
+    "五十人",
+    "九十九人",
+    "七十人"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開發行公司私募，對象人數有上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>自然人、法人或基金，加上公司或關係企業的董事、監察人、經理人，這兩類應募人合計不得超過35人。其他選項的數字都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.117 第 87 題",
+   "label": "書 p.117 第 87 題",
+   "stem": "私募普通公司債，其發行總額，除經主管機關徵詢目的事業中央主管機關同意者外，不得逾全部資產減去全部負債餘額之多少？",
+   "opts": [
+    "百分之百",
+    "百分之二百",
+    "百分之三百",
+    "百分之四百"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募普通公司債的發行總額上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>不得逾全部資產減全部負債（即淨值）的400%，且不受公司法對公司債總額的限制。其他倍數都不是私募規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.118 第 88 題",
+   "label": "書 p.118 第 88 題",
+   "stem": "下列有關「證券交易法」規定，有價證券之私募及再行賣出之敘述何者錯誤？",
+   "opts": [
+    "私募有價證券轉讓之限制應於公司股票以明顯文字註記",
+    "有價證券私募之應募人三年內原則上不得再行賣出",
+    "私募證券基於法律規定所生效力之移轉不受禁止轉售之限制",
+    "得為一般性廣告或公開勸誘行為"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募不能做一般性廣告或公開勸誘。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>（1）轉讓限制要在股票上明顯註記，對；（2）應募人3年內原則上不得再賣，對；（3）因繼承等法律規定的移轉不受限，對。（4）說可以公開廣告或勸誘是錯的，私募只能洽特定人。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.118 第 89 題",
+   "label": "書 p.118 第 89 題",
+   "stem": "關於公開發行公司私募有價證券對象之規定，下列敘述，何者錯誤？",
+   "opts": [
+    "得對銀行業、票券業、信託業、保險業、證券業或其他經主管機關核准之法人或機構私募，無家數限制",
+    "得對符合主管機關所定條件之自然人、法人或基金私募，不得超過35人",
+    "得對該公司或其關係企業之董事、監察人及經理人私募，無人數限制",
+    "私募股份時，無須保留給原有股東認購"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募對象分兩類，人數限制不同。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>銀行、票券、保險等金融機構無家數限制；但自然人、法人、基金，加上公司董監經理人，合計不得超過35人。（3）說董監經理人無人數限制是錯的，他們要併入35人計算。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>私募對象：金融機構不限家數；其餘兩類合計35人。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.118 第 90 題",
+   "label": "書 p.118 第 90 題",
+   "stem": "證券商應私募而持有之有價證券：",
+   "opts": [
+    "應於一年內於集中市場賣出不得長期持有",
+    "一年內若要賣出，而該私募有價證券無同種類之有價證券於證券集中交易市場或證券商營業處所買賣，僅能賣給其他證券商、金融業或經主管機關核准之法人",
+    "僅能自該私募有價證券交付日起滿三年始能賣出",
+    "選項（1）（2）（3）皆正確"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募有價證券的再行賣出限制與例外。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>私募證券一年內若要賣出，在該證券沒有同種類證券於集中市場或櫃買買賣時，只能賣給其他證券商、金融業或經核准的法人，這是例外而非唯一規定。（2）正確；（1）、（3）把單一規定當成唯一做法，不正確，所以（4）也不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.119 第 91 題",
+   "label": "書 p.119 第 91 題",
+   "stem": "依「證券交易法」之規定，私人間直接讓受不超過一交易單位之私募有價證券，前後二次讓受之行為，不得少於幾個月？",
+   "opts": [
+    "1個月",
+    "3個月",
+    "4個月",
+    "6個月"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募證券再賣出的例外：私人間小額讓受。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>私人間直接讓受，數量不超過一個交易單位，且前後兩次讓受相隔不少於3個月，可不受轉售限制。1個月、4個月、6個月都不是規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.119 第 92 題",
+   "label": "書 p.119 第 92 題",
+   "stem": "依「證券交易法」之規定，私募之應募人，原則上自該有價證券交付之日起多久後，可將私募之有價證券賣出？",
+   "opts": [
+    "1年",
+    "2年",
+    "3年",
+    "5年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募證券的禁止轉售期間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應募人原則上自交付日起滿3年才能再賣出。1年、2年、5年皆不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.119 第 93 題",
+   "label": "書 p.119 第 93 題",
+   "stem": "下列何者有代理發行人交付公開說明書之義務並應負責任？",
+   "opts": [
+    "該公司之簽證會計師",
+    "證券經紀商",
+    "證券承銷商",
+    "證券自營商"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>承銷期間誰代發行人交付公開說明書。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證券承銷商出售其承銷的證券，要代理發行人交付公開說明書。會計師、經紀商、自營商都沒有這項義務。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.119 第 94 題",
+   "label": "書 p.119 第 94 題",
+   "stem": "發行人於募集發行有價證券交付公開說明書之義務，於承銷期間得由何人代理交付之？",
+   "opts": [
+    "證券承銷商",
+    "證券自營商",
+    "證券經紀商",
+    "證券商業同業公會"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>承銷期間代理交付公開說明書的人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>由證券承銷商代理發行人交付。自營商、經紀商、公會都不負此責。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.120 第 95 題",
+   "label": "書 p.120 第 95 題",
+   "stem": "在證券交易所上市之有價證券之市場價格，發生連續暴漲或暴跌情事，並使他種有價證券隨同為非正常之漲跌，而有影響市場秩序或損害公益之虞者，主管機關得依法之權限，下列何者為非？",
+   "opts": [
+    "得命令停止其一部或全部之買賣",
+    "得命令終止其一部或全部之買賣",
+    "對證券自營商之買賣數量加以限制",
+    "對證券經紀商之買賣數量加以限制"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>主管機關對上市證券異常漲跌可採的措施。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>法定措施是命令停止一部或全部買賣，或限制自營商、經紀商的買賣數量。法律沒有「終止買賣」這個權限，（2）為本題答案。其他三項都是法定措施。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>停止買賣是暫時的；終止買賣不在主管機關此項權限內。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.120 第 96 題",
+   "label": "書 p.120 第 96 題",
+   "stem": "證券交易所之董事、監察人或受僱人，對於違背職務之行為，行求期約或交付不正利益者，依「證券交易法」有何刑事處罰？",
+   "opts": [
+    "處一年以下有期徒刑、拘役或科或併科新臺幣一百八十萬元以下罰金",
+    "處二年以下有期徒刑、拘役或科或併科新臺幣一百八十萬元以下罰金",
+    "處三年以下有期徒刑、拘役或科或併科新臺幣一百八十萬元以下罰金",
+    "處四年以下有期徒刑、拘役或科或併科新臺幣一百八十萬元以下罰金"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>賄賂證交所董監或受僱人的刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>對違背職務行為行求、期約或交付不正利益者，處3年以下有期徒刑、拘役，得科或併科180萬元以下罰金。1年、2年、4年皆非規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.120 第 97 題",
+   "label": "書 p.120 第 97 題",
+   "stem": "對有價證券之行情為虛偽記載而散布於眾者，最重可處幾年以下有期徒刑？",
+   "opts": [
+    "3年",
+    "5年",
+    "7年",
+    "10年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>對行情為虛偽記載並散布於眾的刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>處1年以上7年以下有期徒刑，得併科2,000萬元以下罰金。本題問最重刑期，是7年。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.121 第 98 題",
+   "label": "書 p.121 第 98 題",
+   "stem": "對有價證券之行情等重要事項有虛偽之記載並且散布於眾者，得併科新臺幣多少萬元以下罰金？",
+   "opts": [
+    "一百萬",
+    "五百萬",
+    "一千萬",
+    "二千萬"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>對行情等重要事項虛偽記載並散布的罰金。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>處1年以上7年以下有期徒刑，得併科新臺幣2,000萬元以下罰金。100萬、500萬、1,000萬皆不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.121 第 99 題",
+   "label": "書 p.121 第 99 題",
+   "stem": "會計師未依有關法規規定與一般公認審計準則查核公司財務報告，而於內容有重大虛偽不實或錯誤情事未予敘明者，可處幾年以下有期徒刑？",
+   "opts": [
+    "1年",
+    "3年",
+    "5年",
+    "10年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會計師查核失職的刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>會計師未盡查核責任，或未依法規與審計準則查核而未敘明重大不實，處5年以下有期徒刑，得科或併科1,500萬元以下罰金。1年、3年、10年都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.121 第 100 題",
+   "label": "書 p.121 第 100 題",
+   "stem": "甲公司董事長乙未經主管機關核准，亦未向主管機關申報，即自行募集並發行有價證券，請問，乙此種行為之法律責任為何？",
+   "opts": [
+    "可處五年以下有期徒刑",
+    "可處三年以下有期徒刑",
+    "可處一年以下有期徒刑",
+    "沒有刑責，只對應募人有民事責任"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>未經核准或申報而擅自募集發行有價證券的刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>違反募集發行須申報生效的規定，處5年以下有期徒刑、拘役，得科或併科1,500萬元以下罰金，所以有刑責。（2）3年、（3）1年刑期不符；（4）說沒有刑責也錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.121 第 101 題",
+   "label": "書 p.121 第 101 題",
+   "stem": "上市公司每年年度稽核計畫，應包括下列哪項管理？",
+   "opts": [
+    "薪資報酬委員會運作之管理",
+    "審計委員會議事運作之管理",
+    "永續資訊之管理",
+    "以上皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司年度稽核計畫要納入的管理項目。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>設審計委員會者納入審計委員會議事運作；上市櫃公司另納入薪資報酬委員會運作與永續資訊之管理。三項對上市公司都適用，故皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.122 第 102 題",
+   "label": "書 p.122 第 102 題",
+   "stem": "意圖危害國家安全或社會安定，以竊取、毀壞或其他非法方法危害證券交易所之核心資通系統設備功能正常運作者，依據「證券交易法」有何刑事處罰？",
+   "opts": [
+    "處一年以上七年以下有期徒刑，得併科新臺幣一千萬元以下罰金",
+    "處一年以上七年以下有期徒刑，得併科新臺幣五千萬元以下罰金",
+    "處三年以上十年以下有期徒刑，得併科新臺幣一千萬元以下罰金",
+    "處三年以上十年以下有期徒刑，得併科新臺幣五千萬元以下罰金"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>危害證券交易所核心資通系統的刑責，動機不同刑責不同。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>一般情形處1年以上7年以下，併科1,000萬元以下罰金；若意圖危害國家安全或社會安定，加重為3年以上10年以下，得併科5,000萬元以下罰金。本題有此意圖，選加重版。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>看有無「危害國家安全或社會安定」意圖：有則3至10年、5,000萬；無則1至7年、1,000萬。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.122 第 103 題",
+   "label": "書 p.122 第 103 題",
+   "stem": "法人違反「證券交易法」之規定者，依該法規定之罰則，應如何處罰？",
+   "opts": [
+    "處罰該法人",
+    "處罰其行為之負責人",
+    "一律處罰其董事",
+    "處罰其股東"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>法人違反證交法，處罰誰。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>處罰的是為行為的負責人，不是法人本身，也不是一律罰董事或股東。（特定條文另有規定除外。）</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.122 第 104 題",
+   "label": "書 p.122 第 104 題",
+   "stem": "法人及外國公司如違反證券交易法相關規定者，除另有規定外，依該法規定之罰則，應如何處罰？",
+   "opts": [
+    "處罰該法人",
+    "處罰其董事",
+    "處罰其為行為之負責人",
+    "處罰其股東"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>法人及外國公司違反證交法的處罰對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>原則上處罰為行為之負責人，而非法人、董事或股東。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.122 第 105 題",
+   "label": "書 p.122 第 105 題",
+   "stem": "「證券交易法」中所謂「利用他人名義持有股票」係指：",
+   "opts": [
+    "直接或間接提供股票與他人或提供資金與他人購買股票",
+    "對該他人所持有之股票，具有管理、使用或處分之權益",
+    "該他人所持有股票之利益或損失之全部或一部歸屬於本人",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>利用他人名義持有股票的三個要件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>要件是：（1）直接或間接提供股票或資金給他人；（2）對該股票有管理、使用或處分的權益；（3）該股票的利益或損失全部或一部歸屬本人。三項都是，故選皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.123 第 106 題",
+   "label": "書 p.123 第 106 題",
+   "stem": "公開發行公司年度財務報告之查核意見，下列何者會計師無須載明其理由？",
+   "opts": [
+    "無保留意見",
+    "修正式無保留意見",
+    "保留意見",
+    "無法表示意見"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會計師查核意見是否須載明理由。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>只有出具無保留意見時不須載明理由。修正式無保留、保留、否定、無法表示意見，都要載明理由。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>無保留意見才免寫理由；其餘意見類型都要說明。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.123 第 107 題",
+   "label": "書 p.123 第 107 題",
+   "stem": "有關公開發行公司之每月營運情形公告並申報事項，以下何者為非？",
+   "opts": [
+    "合併營業收入額",
+    "為他人背書及保證之金額",
+    "經理人之異動情形",
+    "其他主管機關所定之事項"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開發行公司每月公告申報的營運情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>包括合併營業收入額、為他人背書保證金額，以及主管機關所定其他事項。經理人異動屬於重大訊息，不在每月營運情形內，（3）為本題答案。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.123 第 108 題",
+   "label": "書 p.123 第 108 題",
+   "stem": "依「證券交易法施行細則」第六條第一項第三款之規定，公司有更正綜合損益之情形，但未達應重編財務報告之程度者，得不重編財務報告，但須為下列何行為？",
+   "opts": [
+    "重為財務預測",
+    "列為保留盈餘、其他綜合損益之更正數",
+    "受限於二年內不得盈餘轉增資",
+    "受限於二年內不得現金增資"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>更正未達標準而得不重編財務報告時的作法。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>更正綜合損益等金額未達標準者，可不重編，但要列為保留盈餘、其他綜合損益的更正數，並於指定網站更正。重為財務預測、限制盈餘轉增資或現金增資，都不是規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.124 第 109 題",
+   "label": "書 p.124 第 109 題",
+   "stem": "依證券交易法施行細則之規定，證券交易法第 36 條第 3 項第 2 款所定「發生對股東權益或證券價格有重大影響之事項」，下列何項非正確之規範？",
+   "opts": [
+    "存款不足之退票、拒絕往來或其他喪失債信情事者",
+    "因訴訟、非訟、行政處分、行政爭訟、保全程序或強制執行事件，對公司財務或業務有重大影響者",
+    "嚴重減產或全部或部分停工、公司廠房或主要設備出租、全部或主要部份資產質押，對公司營業有影響者",
+    "董事長感染新冠肺炎住院治療中"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>對股東權益或證券價格有重大影響的事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>退票拒往、重大訴訟或強制執行、嚴重減產停工或主要資產質押，都屬重大影響事項。董事長感染新冠肺炎住院，不是法定列舉的事項，（4）為本題答案。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.124 第 110 題",
+   "label": "書 p.124 第 110 題",
+   "stem": "依據「發行人募集與發行有價證券處理準則」規定，發行附認股權特別股時，應於發行及認股辦法中訂定下列有關事項何者錯誤？",
+   "opts": [
+    "每股附認股權特別股給予之認股權單位數",
+    "認股條件（含認股價格、認股期間、認購股份之種類及每單位認股權可認購之股數等）之決定方式",
+    "認股價格之調整",
+    "認股時之權利義務"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>附認股權特別股的發行及認股辦法應訂事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>辦法要訂的是「認股後之權利義務」。（4）寫成「認股時之權利義務」與法定事項不符，其他三項（認股權單位數、認股條件決定方式、認股價格調整）皆在列舉內。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.125 第 111 題",
+   "label": "書 p.125 第 111 題",
+   "stem": "下列有關「證券交易法」規定之私募廣告與公開勸誘行為之規範，何者正確？",
+   "opts": [
+    "私募係洽特定人認購之行為，故不得為一般性廣告",
+    "私募不得以公告、電傳視訊、發表會等方式要約或出售證券",
+    "私募以公開勸誘方式為之者，視為對非特定人公開招募之行為",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>私募不得為廣告或公開勸誘。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>私募是洽特定人，不得做一般性廣告；也不得以公告、電傳視訊、發表會等方式要約或出售；若以公開勸誘方式為之，視為對非特定人公開招募。三項敘述都正確。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.125 第 112 題",
+   "label": "書 p.125 第 112 題",
+   "stem": "發行人申報募集與發行有價證券時，若簽證會計師出具無法表示意見之查核報告時，主管機關可作何種處分？",
+   "opts": [
+    "要求補件",
+    "請會計師重新表示意見",
+    "撤銷發行人已申報生效之案件",
+    "退回其案件"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>申報募集發行時，會計師出具無法表示意見的後果。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>簽證會計師出具無法表示意見或否定意見，主管機關得退回其案件。不是補件，也不是撤銷已生效案件。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>出具「無法表示」或「否定」意見：退回案件。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.125 第 113 題",
+   "label": "書 p.125 第 113 題",
+   "stem": "發行公司辦理增資案之申報，其所檢送之財務報告是否允當表達該發行公司之財務狀況及經營結果，是指哪一類專家意見？",
+   "opts": [
+    "會計師",
+    "律師",
+    "承銷商",
+    "證券分析師"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>哪一類專家負責財務報告允當表達的意見。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>財務報告是否允當表達公司財務狀況與經營結果，由簽證會計師查核並出具意見。律師管法律意見，承銷商管評估，分析師不是法定專家。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.125 第 114 題",
+   "label": "書 p.125 第 114 題",
+   "stem": "發行人申報募集與發行有價證券時，下列何種情形主管機關可退回其案件？甲、簽證會計師出具無法表示意見或否定意見之查核報告者；乙、簽證會計師出具保留意見之查核報告，其保留意見影響財務報告之允當表達者；丙、律師出具之法律意見書，表示有違反法令，致影響有價證券之募集與發行者",
+   "opts": [
+    "僅甲",
+    "僅甲、乙",
+    "僅丙",
+    "甲、乙、丙皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>主管機關可退回申報案件的情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>會計師出具無法表示或否定意見（甲）、保留意見且影響財務報告允當表達（乙）、律師法律意見書表示違法並影響募集發行（丙），三種都可退回，故皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.126 第 115 題",
+   "label": "書 p.126 第 115 題",
+   "stem": "甲公司資本額為五億元，持有一千股以上記名股東人數一百人，首次辦理公開發行，同時辦理現金增資一千萬股，是否需依法提撥一定比率對外公開發行？",
+   "opts": [
+    "無須提撥",
+    "需提撥百分之十",
+    "需提撥百分之五",
+    "需提撥百分之三"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>現金增資須提撥對外公開發行的例外。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>未上市櫃且股東人數未達標準者，現金增資原則上要提撥10%對外公開發行；但首次辦理公開發行者例外。本題為首次公開發行，所以無須提撥。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.126 第 116 題",
+   "label": "書 p.126 第 116 題",
+   "stem": "公司採用「總括申報制」發行公司債，應於預定期間發行完成，其預定期間得為多長？",
+   "opts": [
+    "申報生效日起不得超過 1 年",
+    "申報生效日起不得超過 2 年",
+    "自申報日起 3 年",
+    "自申報日起 5 年"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>總括申報制發行公司債的預定期間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>預定發行期間自申報生效日起不得超過2年。1年、3年、5年皆不對，且是從生效日起算，不是申報日。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.126 第 117 題",
+   "label": "書 p.126 第 117 題",
+   "stem": "所謂交換公司債，係指公開發行公司得發行以其持有期限至少在幾年以上之其他上市或上櫃公司股票為償還標的之公司債？",
+   "opts": [
+    "5 年",
+    "3 年",
+    "2 年",
+    "1 年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>交換公司債的標的股票持有期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須持有其他上市或上櫃公司股票2年以上，才可發行以其為償還標的的交換公司債。5年、3年、1年皆不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.127 第 118 題",
+   "label": "書 p.127 第 118 題",
+   "stem": "關於發行轉換公司債相關規定，下列何者為非？",
+   "opts": [
+    "未上市之公司不得發行轉換公司債",
+    "發行轉換公司債應依法訂定發行及轉換辦法",
+    "發行轉換公司債應檢具發行轉換公司債申報書向主管機關申報",
+    "發行以外幣計價之轉換公司債，應申請登錄為櫃檯買賣"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>發行轉換公司債的規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>未上市未上櫃公司也可發行轉換公司債，申報後滿7個營業日生效。（1）說未上市公司不得發行是錯的。其他三項敘述皆合規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.127 第 119 題",
+   "label": "書 p.127 第 119 題",
+   "stem": "金融監督管理委員會審核有價證券之募集與發行、補辦公開發行、無償配發新股時係採：",
+   "opts": [
+    "申報生效制",
+    "申請核准制",
+    "備查制",
+    "許可制"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券募集發行的審核制度。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>募集與發行、補辦公開發行、無償配發新股等，採申報生效制，不是核准制、許可制或備查制。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.127 第 120 題",
+   "label": "書 p.127 第 120 題",
+   "stem": "原則上發行人發行員工認股權憑證依規定向金融監督管理委員會提出申報書，並由其收到申報書即日起屆滿幾個營業日申報生效？",
+   "opts": [
+    "7 個營業日",
+    "12 個營業日",
+    "20 個營業日",
+    "30 個營業日"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>員工認股權憑證的申報生效期間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>收到申報書即日起屆滿7個營業日生效。12、20、30個營業日皆不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>員工認股權憑證、轉換公司債（一般情形）：7個營業日；海外有價證券：12個營業日。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.127 第 121 題",
+   "label": "書 p.127 第 121 題",
+   "stem": "轉換公司債之面額及償還期限規定為：",
+   "opts": [
+    "面額是一萬元或其倍數，償還期不得超過三年",
+    "面額是五萬元或其倍數，償還期不得超過五年",
+    "面額是十萬元或其倍數，償還期不得超過十年",
+    "面額是二十萬元或其倍數，償還期不得超過二十年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>轉換公司債的面額與期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>面額限10萬元或其倍數，償還期限不得超過10年，且同次發行期限須一致。其他選項的面額與年限都不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.127 第 122 題",
+   "label": "書 p.127 第 122 題",
+   "stem": "依「發行人募集與發行有價證券處理準則」規定，轉換公司債自發行日後屆滿一定期間至到期日前幾日止，除依法暫停過戶期間外，其持有人得依發行公司所定之轉換辦法隨時請求轉換？",
+   "opts": [
+    "5 日",
+    "10 日",
+    "15 日",
+    "30 日"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>轉換公司債的轉換請求期間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>自發行後屆滿一定期間起，至到期日前10日止，除依法停止過戶期間外，持有人可隨時請求轉換。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.128 第 123 題",
+   "label": "書 p.128 第 123 題",
+   "stem": "上市公司發行新股擬採總括申報，應同時符合多項條件，其中申報時市值門檻為何？",
+   "opts": [
+    "應達新臺幣十億元以上",
+    "應達新臺幣二十億元以上",
+    "應達新臺幣三十億元以上",
+    "應達新臺幣五十億元以上"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市公司發行新股總括申報的市值門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>申報時市值須達新臺幣20億元以上。10億、30億、50億皆不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.128 第 124 題",
+   "label": "書 p.128 第 124 題",
+   "stem": "上市公司發行轉換公司債，其持有人得依發行人所定之轉換辦法隨時請求轉換，以下敘述何者正確？",
+   "opts": [
+    "股東常會及股東臨時會之停止過戶期間得請求轉換，但不得辦理股東名簿記載之變更",
+    "股東常會及股東臨時會之停止過戶期間不得請求轉換，不得辦理股東名簿記載之變更",
+    "股東常會及股東臨時會之停止過戶期間得請求轉換，得辦理股東名簿記載之變更",
+    "股東常會及股東臨時會之停止過戶期間不得請求轉換，得辦理股東名簿記載之變更"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>轉換公司債於股東會停止過戶期間可否轉換。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>法定停止過戶期間不得轉換的限制，不包括股東會停止過戶期間，所以可以請求轉換；但此期間不得辦理股東名簿記載變更。故選（1）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.128 第 125 題",
+   "label": "書 p.128 第 125 題",
+   "stem": "發行轉換公司債時之轉換價格，係指轉換公司債轉換為每股股票所需之何種計算單位之金額？",
+   "opts": [
+    "交易之市價",
+    "當日與公司議定之價格",
+    "公司債之票面金額",
+    "股票之市價"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>轉換價格的定義。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>轉換價格是轉換為每股股票所需轉換公司債的票面金額，不是市價或議定價格。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.129 第 126 題",
+   "label": "書 p.129 第 126 題",
+   "stem": "公開發行公司擬依規定發行低於市價之員工認股權憑證，下列有關規定之敘述何者為非？",
+   "opts": [
+    "須於章程訂定得發行低於市價之員工認股權憑證",
+    "員工認股權憑證不得轉讓，但因繼承者不在此限",
+    "經股東會特別決議後，始得發行",
+    "應於股東會決議之日起一年內一次申報辦理完畢"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>發行低於市價員工認股權憑證的規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須章程訂定、經股東會特別決議、憑證不得轉讓（繼承除外）。申報可於決議日起1年內「分次」辦理，（4）說「一次辦理完畢」是錯的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.129 第 127 題",
+   "label": "書 p.129 第 127 題",
+   "stem": "有價證券持有人依證券交易法第 22 條第 3 項規定對非特定人公開招募者，應檢具有價證券公開招募申報書，下列何者非公開招募說明書應載明之內容？",
+   "opts": [
+    "公開招募之動機與目的",
+    "公開招募價格之訂定方式與說明",
+    "證券承銷商提出之評估報告",
+    "會計師對發行公司最近期財務報告之核閱報告"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開招募說明書應載明事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應載明公開招募的動機與目的、價格訂定方式與說明、承銷商評估報告。會計師對最近期財報的核閱報告不在其中，（4）為本題答案。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.129 第 128 題",
+   "label": "書 p.129 第 128 題",
+   "stem": "下列何者非公開說明書編製之基本原則？",
+   "opts": [
+    "確實性",
+    "時效性",
+    "利用容易",
+    "印刷精美"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書編製的基本原則。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>基本原則是確實性、時效性、利用容易（簡明易懂）。印刷精美不是原則。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.130 第 129 題",
+   "label": "書 p.130 第 129 題",
+   "stem": "若公司設立未滿一年，公開說明書中公司組織記載應揭露發起人何種資訊？",
+   "opts": [
+    "出資比例占前五名者",
+    "持股比例占前十名者",
+    "出資比例占前三名者",
+    "發起人性別比例"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>設立未滿一年公司的發起人揭露。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應揭露持股比例占前十名的發起人資料。不是出資前五名或前三名，也不是性別比例。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.130 第 130 題",
+   "label": "書 p.130 第 130 題",
+   "stem": "公開說明書有關最近二年毛利率變動達多少比率，須分析價量變化對毛利率之影響？",
+   "opts": [
+    "百分之四十",
+    "百分之三十",
+    "百分之二十",
+    "百分之十"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>毛利率變動需分析價量的門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>最近二年度毛利率較前一年度變動達20%者，須分析價量變化的關鍵因素與影響。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.130 第 131 題",
+   "label": "書 p.130 第 131 題",
+   "stem": "公開說明書之特別記載事項內容，下列何者並不包括？",
+   "opts": [
+    "證券承銷商評估報告",
+    "律師法律意見書",
+    "會計師複核之案件檢查表彙總意見",
+    "中央目的事業主管機關之明確意見書"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書特別記載事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>特別記載事項涵蓋承銷商評估報告、律師法律意見書、會計師複核的案件檢查表彙總意見。中央目的事業主管機關的明確意見書不在其內。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.130 第 132 題",
+   "label": "書 p.130 第 132 題",
+   "stem": "發行人募集與發行海外有價證券，依規定檢齊相關書件提出申報，於金融監督管理委員會及其指定之機構收到申報書即日起屆滿幾個營業日申報生效？",
+   "opts": [
+    "5 個營業日",
+    "12 個營業日",
+    "15 個營業日",
+    "30 個營業日"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>募集發行海外有價證券的申報生效期間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>收到申報書即日起屆滿12個營業日生效。5、15、30個營業日皆不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>海外有價證券12個營業日；國內員工認股權憑證、轉換公司債等為7個營業日。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.131 第 133 題",
+   "label": "書 p.131 第 133 題",
+   "stem": "位於中華民國境內，經有關主管機關許可得辦理臺灣存託憑證業務之金融機構為：",
+   "opts": [
+    "保管機構",
+    "存託機構",
+    "投資銀行",
+    "證券承銷商"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>臺灣存託憑證業務的辦理機構。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>經主管機關許可辦理臺灣存託憑證業務的境內金融機構是存託機構。保管機構是保管標的股票，不是發行方。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.131 第 134 題",
+   "label": "書 p.131 第 134 題",
+   "stem": "股票首次經臺灣證券交易所股份有限公司同意上市之外國發行人稱之為：",
+   "opts": [
+    "第一上市公司",
+    "第二上市公司",
+    "第一上櫃公司",
+    "第二上櫃公司"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國發行人第一上市的定義。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>股票首次經證交所同意上市，且當時未在海外市場掛牌者，稱第一上市公司。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.131 第 135 題",
+   "label": "書 p.131 第 135 題",
+   "stem": "股票已在經核定之國外證券市場掛牌交易，且其有價證券經財團法人中華民國證券櫃檯買賣中心同意上櫃買賣者稱之為：",
+   "opts": [
+    "第一上市公司",
+    "第二上市公司",
+    "第一上櫃公司",
+    "第二上櫃公司"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國發行人第二上櫃的定義。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>股票已在經核定的海外市場掛牌，再經櫃買中心同意上櫃買賣者，稱第二上櫃公司。第一上櫃則是先在臺灣掛牌、未在海外掛牌。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>第一：先在臺灣、未在海外掛牌；第二：已在海外掛牌，再來臺掛牌。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.131 第 136 題",
+   "label": "書 p.131 第 136 題",
+   "stem": "第一上市（櫃）公司辦理現金增資發行新股，至少應提撥發行新股總額之多少比率對外公開發行？",
+   "opts": [
+    "百分之一",
+    "百分之五",
+    "百分之十",
+    "百分之十五"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>第一上市（櫃）公司現金增資的公開發行比率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>至少提撥發行新股總額的10%對外公開發行；股東會另有較高比率決議的，從其決議。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.132 第 137 題",
+   "label": "書 p.132 第 137 題",
+   "stem": "下列何種公司得參與存託機構發行臺灣存託憑證？",
+   "opts": [
+    "已在臺灣證券交易所掛牌之上市公司",
+    "已在財團法人中華民國證券櫃檯買賣中心掛牌之上櫃公司",
+    "未上市或未上櫃公司",
+    "已在經核定之外國證券交易所掛牌之公司"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>可參與發行臺灣存託憑證的外國公司。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>外國發行人為第二上市（櫃）公司，即已在經核定的國外證券交易所掛牌者，得參與存託機構發行TDR。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.132 第 138 題",
+   "label": "書 p.132 第 138 題",
+   "stem": "存託機構受外國發行人委託發放臺灣存託憑證所表彰之有價證券之股息、紅利、利息或其他收益，以何種幣別給付？",
+   "opts": [
+    "美元",
+    "日圓",
+    "新臺幣",
+    "外國發行人所屬國家之幣別"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>臺灣存託憑證股息等的給付幣別。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>存託機構給付股息、紅利、利息或其他收益，一律以新臺幣給付。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.132 第 139 題",
+   "label": "書 p.132 第 139 題",
+   "stem": "根據證券發行人財務報告編製準則所定義之流動資產項目，可包括為交易目的而持有，或預期於多久期間內實現之資產？",
+   "opts": [
+    "於資產負債表日後十二月內",
+    "於資產負債表日後九個月內",
+    "營業期間六個月內",
+    "於資產負債表日後六個月內"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>流動資產的期限判斷。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>預期於資產負債表日後12個月內實現的資產屬流動資產。9個月、6個月都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.132 第 140 題",
+   "label": "書 p.132 第 140 題",
+   "stem": "下列有關信用評等機構設立標準之敘述，何者正確？",
+   "opts": [
+    "實收資本額不得低於一千萬元",
+    "發起人於第一次發行股份時至少認股百分之二十",
+    "實收資本額不得少於新台幣五千萬元",
+    "組織型態並無限制，故財團法人亦可"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>信用評等事業的設立標準。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須為股份有限公司，實收資本額不得少於新臺幣5,000萬元。1,000萬、認股20%、財團法人皆不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.133 第 141 題",
+   "label": "書 p.133 第 141 題",
+   "stem": "下列何者為外國人投資國內證券之範圍？",
+   "opts": [
+    "上市、上櫃股票",
+    "政府債券、金融債券",
+    "認購（售）權證",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國人投資國內證券的範圍。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>範圍包括上市櫃股票、政府債券與金融債券、認購（售）權證等。三項都在內，故皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.133 第 142 題",
+   "label": "書 p.133 第 142 題",
+   "stem": "外國公司股票於中華民國境內交易流通，屬於「證券交易法」第六條之何種定義之有價證券？",
+   "opts": [
+    "第二項表彰權利之證書",
+    "非有價證券",
+    "經主管機關核定之其他有價證券",
+    "推定為有價證券"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國公司股票在境內交易流通的有價證券性質。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>外國公司股票準用有價證券定義，屬主管機關核定的其他有價證券，不是表彰權利之證書。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.133 第 143 題",
+   "label": "書 p.133 第 143 題",
+   "stem": "關於金融業公開說明書之股權分散情形，主要股東名單應列名持股比率達多少之股東、如不足十名，應揭露至持股比例占前十名之股東名稱、持股數額及比例。之主要股東為持股達何比例以上者？",
+   "opts": [
+    "百分之一",
+    "百分之三",
+    "百分之五",
+    "百分之十"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>金融業公開說明書的主要股東名單。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>列明持股比例達1%以上的股東；不足十名時，揭露持股比例前十名的股東。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.133 第 144 題",
+   "label": "書 p.133 第 144 題",
+   "stem": "公開發行公司之財務報告，應由聯合或法人會計師事務所之執業會計師，多少人數以上共同查核簽證？",
+   "opts": [
+    "1 人",
+    "2 人",
+    "3 人",
+    "5 人"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開發行公司財報查核簽證人數。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須由聯合或法人會計師事務所的執業會計師2人以上共同查核簽證。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.134 第 145 題",
+   "label": "書 p.134 第 145 題",
+   "stem": "公開發行公司之獨立董事兼任其他公開發行公司獨立董事不得逾幾家？",
+   "opts": [
+    "2 家",
+    "3 家",
+    "4 家",
+    "5 家"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>獨立董事兼任限制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>獨立董事兼任其他公開發行公司獨立董事，不得逾3家。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.134 第 146 題",
+   "label": "書 p.134 第 146 題",
+   "stem": "依現行法令規定，公開發行公司獨立董事之提名方式為何？",
+   "opts": [
+    "依章程任意規定",
+    "依章程載明之候選人提名制度",
+    "依董事會推薦名單",
+    "並無規定"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>獨立董事的提名方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>採候選人提名制度，並載明於章程，股東從候選人名單中選任。不是董事會任意推薦。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.134 第 147 題",
+   "label": "書 p.134 第 147 題",
+   "stem": "設置獨立董事之公司，董事會設有常務董事者，常務董事中獨立董事人數：",
+   "opts": [
+    "無任何限制",
+    "不得少於常務董事席次二分之一",
+    "不得少於一人，且不得少於常務董事席次五分之一",
+    "常務董事由獨立董事充任"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>常務董事中獨立董事的比例。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>獨立董事不得少於1人，且不得少於常務董事席次五分之一。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.134 第 148 題",
+   "label": "書 p.134 第 148 題",
+   "stem": "依現行法令規定，公開發行公司董事會應至少多久召開一次？",
+   "opts": [
+    "每一季",
+    "每四個月",
+    "每半年",
+    "每年"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>董事會召開頻率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>董事會至少每季召開一次。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.134 第 149 題",
+   "label": "書 p.134 第 149 題",
+   "stem": "依現行法令規定，公開發行公司召開董事會時，全體董事有半數未出席，主席得如何處置？",
+   "opts": [
+    "重行召集",
+    "逕行宣布散會",
+    "先為假決議",
+    "宣布延後開會"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>董事會到場董事未過半時的處置。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>全體董事有半數未出席，主席得宣布當日延後開會，次數以2次為限；延後2次仍不足額，才重行召集。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>董事會、審計委員會不足額：當日延後，最多2次。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.135 第 150 題",
+   "label": "書 p.135 第 150 題",
+   "stem": "公開發行公司設有獨立董事者，應至少有多少席獨立董事親自出席董事會？",
+   "opts": [
+    "3 位",
+    "1 位",
+    "2 位",
+    "未強制規定"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>獨立董事出席董事會的最低人數。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>設有獨立董事者，應至少有1席獨立董事親自出席董事會。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.135 第 151 題",
+   "label": "書 p.135 第 151 題",
+   "stem": "公開發行公司與他公司無業務往來，亦無相互投資關係，但有短期融通資金之必要，其融資限額為：",
+   "opts": [
+    "貸與公司淨值之百分之十",
+    "貸與公司淨值之百分之二十",
+    "貸與公司淨值之百分之四十",
+    "貸與公司淨值之百分之六十"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>無業務往來公司的短期融通資金限額。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公司間有短期融通資金必要者，融資金額不得超過貸與企業淨值的40%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.135 第 152 題",
+   "label": "書 p.135 第 152 題",
+   "stem": "公開發行公司資金貸與他人前，非經下列何者同意不得為之？",
+   "opts": [
+    "公司董事會",
+    "公司董事長",
+    "公司總經理",
+    "公司財務經理"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>資金貸與他人的決策權責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>貸與前須提董事會決議，不得授權其他人決定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.135 第 153 題",
+   "label": "書 p.135 第 153 題",
+   "stem": "公開發行公司應於何時公告申報上月份資金貸與餘額？",
+   "opts": [
+    "每月 5 日前",
+    "每月 7 日前",
+    "每月 10 日前",
+    "每月 15 日前"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>資金貸與餘額的公告申報期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應於每月10日前公告申報本公司及子公司上月份資金貸與餘額。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.135 第 154 題",
+   "label": "書 p.135 第 154 題",
+   "stem": "公開發行公司向關係人取得不動產時，應檢附有關資料，原則上並經下列何種程序後，始得為之？",
+   "opts": [
+    "董事長同意即可",
+    "董事會通過即可",
+    "董事會通過及監察人承認",
+    "股東會決議通過"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>向關係人取得不動產的程序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應提交董事會通過及監察人承認後，才能進行。僅董事長同意、僅董事會通過或股東會決議都不是規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.136 第 155 題",
+   "label": "書 p.136 第 155 題",
+   "stem": "公開發行公司取得或處分非上市櫃公司有價證券之交易金額達多少以上者，應洽請會計師就交易價格之合理性表示意見？",
+   "opts": [
+    "實收資本額百分之十",
+    "新臺幣二億元以上",
+    "實收資本額百分之二十或新臺幣三億元以上者",
+    "實收資本額百分之三十或新臺幣一億元以上者"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>取得非上市櫃公司股票時須會計師表示意見的門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>交易金額達實收資本額20%或新臺幣3億元以上，應洽請會計師就交易價格合理性表示意見。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.136 第 156 題",
+   "label": "書 p.136 第 156 題",
+   "stem": "公開發行公司應於股東會召開日前備妥股東會議事手冊及補充資料，則應於股東常會開會幾日前，上傳資料電子檔至公開資訊觀測站？",
+   "opts": [
+    "5 日",
+    "15 日",
+    "21 日",
+    "30 日"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>股東常會議事手冊上傳公開資訊觀測站的時點。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>股東常會開會21日前、股東臨時會15日前上傳電子檔。本題問常會，是21日。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>常會21日；臨時會15日。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.136 第 157 題",
+   "label": "書 p.136 第 157 題",
+   "stem": "公開發行公司內部稽核主管之任免，應經下列何者通過？",
+   "opts": [
+    "股東會",
+    "董事會",
+    "監察人",
+    "臺灣證券交易所"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>內部稽核主管的任免。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應經董事會通過；有獨立董事反對或保留意見，要載入議事錄。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.137 第 158 題",
+   "label": "書 p.137 第 158 題",
+   "stem": "公開發行公司內部稽核所製作之稽核報告及追蹤報告陳核後，應於何時交付各監察人查閱？",
+   "opts": [
+    "彙總後每一季交付一次",
+    "於提報董事會報告之前",
+    "每年年底之前",
+    "於稽核項目完成之次月底之前"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>稽核報告與追蹤報告交付監察人的時點。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>陳核後，於稽核項目完成的次月底前交付各監察人查閱。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.137 第 159 題",
+   "label": "書 p.137 第 159 題",
+   "stem": "依「公開發行公司建立內部控制制度處理準則」規定，公開發行公司內部稽核人員發現重大違規情事或公司有受重大損害之虞時，應立即作成報告陳核，並通知：",
+   "opts": [
+    "主管機關",
+    "董事長",
+    "各監察人",
+    "總經理"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>稽核人員發現重大違規時的通知對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應立即作成報告陳核，並通知各監察人；設有獨立董事者一併通知。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.137 第 160 題",
+   "label": "書 p.137 第 160 題",
+   "stem": "公司如設置審計委員會，應訂定審計委員會組織規程，下列事項應被記載共有幾項？ 甲、人數；乙、任期；丙、職權事項；丁、議事規則",
+   "opts": [
+    "僅甲、乙、丙",
+    "僅甲、丙、丁",
+    "僅乙、丙、丁",
+    "甲、乙、丙、丁"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會組織規程的必載事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>至少要記載人數與任期、職權事項、議事規則、行使職權時公司應提供的資源。甲乙丙丁皆在內。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.138 第 161 題",
+   "label": "書 p.138 第 161 題",
+   "stem": "公開發行公司之審計委員會組織規程訂定應由何者決議通過？",
+   "opts": [
+    "董事會",
+    "股東會普通決議",
+    "股東會特別決議",
+    "主管機關"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會組織規程由誰決議。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>訂定與修正都應經董事會決議通過，不需股東會。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.138 第 162 題",
+   "label": "書 p.138 第 162 題",
+   "stem": "以下哪些組合符合公開發行公司審計委員會行使職權辦法所設置之審計委員會？",
+   "opts": [
+    "由董事長、總經理、2 位獨立董事組成之審計委員會",
+    "由公司所有獨立董事組成之 2 人審計委員會",
+    "由分別具生醫、法律、會計專業背景全體獨立董事共 4 位組成之審計委員會",
+    "以上組成皆為符合相關法規設置之審計委員會"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會的組成。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須由全體獨立董事組成，人數不得少於3人，其中1人為召集人，且至少1人具會計或財務專長。（1）含董事長、總經理不對；（2）只有2人不足；（3）4位全體獨立董事，符合。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.138 第 163 題",
+   "label": "書 p.138 第 163 題",
+   "stem": "公開發行公司審計委員會已屆開會時間，如審計委員會出席成員未達全體成員二分之一時，主席得宣布延後開會，以下敘述何者正確？",
+   "opts": [
+    "於當日延後開會，其延後次數以一次為限",
+    "於當日延後開會，其延後次數以二次為限",
+    "於七日內延後開會，其延後次數以一次為限",
+    "於七日內延後開會，其延後次數以二次為限"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會不足額時的延後開會。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>出席未達全體成員二分之一時，主席得宣布當日延後開會，次數以2次為限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.138 第 164 題",
+   "label": "書 p.138 第 164 題",
+   "stem": "下列關於公開發行公司審計委員會召集之敘述，何者正確？",
+   "opts": [
+    "審計委員會應至少每半年召開一次",
+    "審計委員會之召集，應載明召集事由，於十日前通知委員會各獨立董事成員",
+    "審計委員如不能親自出席，得以視訊參與會議",
+    "審計委員會之決議，應有全體成員三分之二以上之同意"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會的召集與決議。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>以視訊參與視為親自出席，（3）正確。（1）應每季召開，不是半年；（2）應於7日前通知，不是10日；（4）決議為全體成員二分之一以上同意，不是三分之二。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.139 第 165 題",
+   "label": "書 p.139 第 165 題",
+   "stem": "公開發行公司應將審計委員會之開會過程全程錄音或錄影存證，並至少保存多久？",
+   "opts": [
+    "2 年",
+    "3 年",
+    "5 年",
+    "7 年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>審計委員會開會錄音錄影的保存期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應全程錄音或錄影存證，至少保存5年，可用電子方式保存。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.139 第 166 題",
+   "label": "書 p.139 第 166 題",
+   "stem": "依「股票上市或於證券商營業處所買賣公司薪資報酬委員會設置及行使職權辦法」規定，薪資報酬委員會成員由____決議委任之，其人數不得少於____人，其中一人為召集人。",
+   "opts": [
+    "董事會，3",
+    "董事會，4",
+    "股東會，3",
+    "股東會，4"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>薪資報酬委員會成員的委任與人數。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>由董事會決議委任，人數不得少於3人，其中1人為召集人，任期與董事會屆期相同。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.139 第 167 題",
+   "label": "書 p.139 第 167 題",
+   "stem": "為申請於證券交易所創新板上市買賣或登錄興櫃於證券商營業處所買賣，申報首次辦理股票公開發行者，其公開說明書檢附之年度財務報告，下列何者正確？",
+   "opts": [
+    "得檢附最近年度之財務報告",
+    "重要會計項目明細表",
+    "最近二年度財務報告及會計師查核報告",
+    "最近一季依法公告申報之財務報告"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>創新板或興櫃首次公開發行的財報簡化。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>為加速創新事業進入資本市場，公開說明書得只檢附最近年度的財務報告。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.139 第 168 題",
+   "label": "書 p.139 第 168 題",
+   "stem": "依「公開發行公司取得或處分資產處理準則」規定，公開發行公司取得或處分不動產、設備或其使用權資產，除與國內政府機關交易、自地委建、租地委建，或取得、處分供營業使用之設備或其使用權資產外，交易金額達新臺幣____以上，應請二家以上之專業估價者估價。",
+   "opts": [
+    "5 億元",
+    "10 億元",
+    "15 億元",
+    "20 億元"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>取得不動產、設備須二家以上估價的門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>交易金額達新臺幣10億元以上，應請二家以上專業估價者估價；其他選項的金額都不是門檻。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/a02-issuance-mgmt:書 p.140 第 169 題",
+   "label": "書 p.140 第 169 題",
+   "stem": "依「證券發行人財務報告編製準則」規定，非流動負債係指非屬流動負債之其他負債，下列有關非流動負債之說明何者錯誤？",
+   "opts": [
+    "企業是否意圖或預期於資產負債表日後十二個月內清償該負債，將影響其流動性之分類",
+    "非流動負債包括海外公司債",
+    "非流動負債包括租賃負債",
+    "非流動負債包括遞延所得稅負債"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>非流動負債的判斷。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>非流動負債包括應付公司債（含海外公司債）、長期借款、租賃負債、遞延所得稅負債。企業是否意圖或預期於12個月內清償，不影響其流動性分類，（1）說會影響是錯的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  }
+ ],
+ "examples": []
+}

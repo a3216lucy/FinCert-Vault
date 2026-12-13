@@ -1,0 +1,360 @@
+<section class="unit" id="u0"><div class="unit-head"><h2>6-1 投資組合之報酬</h2></div>
+<div class="explain">
+<p class="sub-label">6-1.1 投資組合之意義</p>
+<ul>
+<li class="off-add" data-q="1"><strong>投資組合</strong>：把多種投資標的集合起來，不讓風險集中在單一標的，達到<strong>風險分散</strong>的目的<span class="src-tag">書 6-1.1</span></li>
+<li class="off-add untested">由<strong>一種以上</strong>的證券或資產所構成的集合，都可以稱為投資組合<span class="src-tag">書 6-1.1</span></li>
+<li class="off-add" data-q="1">有 n 種資產時的通式：投資組合 ＝ Σ（分配在各類資產的權數 × 該類資產）<span class="src-tag">書 6-1.1</span></li>
+<li class="off-add" data-q="3">白話：權數就是「每一類資產各放多少比例」，<strong>全部加起來等於 1</strong>（100%）<span class="src-tag">書 6-1.1</span></li>
+</ul>
+<p class="sub-label">6-1.2 投資組合報酬之計算</p>
+<ul>
+<li class="off-add hot" data-q="6">投資組合的<strong>預期報酬</strong>＝個別資產預期報酬的<strong>加權平均</strong><span class="src-tag">書 6-1.2</span></li>
+<li class="off-add" data-q="4">權數：各資產占投資組合的比重；<br/>預期報酬率：投資各資產所能獲得的預期報酬率<span class="src-tag">書 6-1.2</span></li>
+</ul>
+<div class="formula">
+<div class="formula-line hot" data-q="6">
+<span class="seg">投資組合預期報酬率 ＝ 資產一的比重 × 資產一的預期報酬率 ＋ 資產二的比重 × 資產二的預期報酬率 ＋ … ＋ 資產 n 的比重 × 資產 n 的預期報酬率 ＝ Σ（各資產的比重 × 各資產的預期報酬率）</span>
+</div>
+</div>
+<div class="callout-line" data-q="3">
+投資組合的<strong>報酬</strong>是直接加權平均；但<strong>風險（變異數）不能</strong>這樣算，見 6-2<span class="arrow">➜ 報酬好算、風險要多考慮相關係數</span>
+</div>
+</div>
+</section>
+<section class="unit" id="u1"><div class="unit-head"><h2>6-2 投資組合之風險</h2></div>
+<div class="explain">
+<ul>
+<li class="off-add" data-q="4">投資組合以<strong>標準差</strong>衡量風險，標準差愈大風險愈高<span class="src-tag">書 6-2</span></li>
+<li class="off-add" data-q="2">要算投資組合的標準差，須先求<strong>總合的變異數</strong><span class="src-tag">書 6-2</span></li>
+<li class="off-add" data-q="2">投資組合的變異數<strong>並非</strong>把個別資產的變異數直接加權平均就得到<span class="src-tag">書 6-2</span></li>
+</ul>
+<div class="callout-line" data-q="2">
+組合風險 ≠ 個別風險的加權平均，中間還差「兩資產的互相影響」<span class="arrow">➜ 考點注意：變異數不能直接加權平均</span>
+</div>
+<p class="sub-label">兩個資產組成的投資組合</p>
+<div class="formula">
+<div class="formula-line" data-q="1"><span class="seg">投資組合 ＝ 資產一的比重 × 資產一 ＋ 資產二的比重 × 資產二</span></div>
+<div class="formula-line" data-q="3"><span class="seg">投資組合預期報酬率 ＝ 資產一的比重 × 資產一的報酬率 ＋ 資產二的比重 × 資產二的報酬率</span></div>
+<div class="formula-line" data-q="2"><span class="seg">投資組合變異數 ＝ 變異數（資產一的比重 × 資產一的報酬率 ＋ 資產二的比重 × 資產二的報酬率）</span></div>
+<div class="formula-line" data-q="4"><span class="seg">＝ 資產一的比重<sup>2</sup> × 資產一的變異數 ＋ 資產二的比重<sup>2</sup> × 資產二的變異數 ＋ 2 × 資產一的比重 × 資產二的比重 × 兩資產報酬的共變異數</span></div>
+<div class="formula-line hot" data-q="5"><span class="seg">兩資產報酬的共變異數 ＝ 資產一與資產二的相關係數（ρ） × 資產一的標準差 × 資產二的標準差</span></div>
+<div class="formula-line" data-q="4"><span class="seg">投資組合變異數 ＝ 資產一的比重<sup>2</sup> × 資產一的變異數 ＋ 資產二的比重<sup>2</sup> × 資產二的變異數 ＋ 2 × 資產一的比重 × 資產二的比重 × 資產一與資產二的相關係數（ρ） × 資產一的標準差 × 資產二的標準差</span></div>
+</div>
+<ul>
+<li class="off-add hot" data-q="5">資產一與資產二的<strong>相關係數（ρ）</strong>，指兩資產報酬率的相關程度<span class="src-tag">書 6-2</span></li>
+</ul>
+<p class="sub-label">符號說明（看公式前先看這裡）</p>
+<ul>
+<li class="off-add" data-q="2"><strong>比重</strong>：兩個資產各占投資組合的比例（兩者相加＝1）；<strong>報酬率</strong>：兩個資產各自的報酬率<span class="src-tag">書 6-2</span></li>
+<li class="off-add hot" data-q="5"><strong>變異數</strong>：報酬率的變異數，數字越大代表波動越大；<strong>標準差（σ）</strong>＝變異數開根號，所以「變異數開根號」就是該資產的標準差<span class="src-tag">書 6-2</span></li>
+<li class="off-add" data-q="4"><strong>共變異數</strong>：看兩個資產報酬「一起漲跌」的程度<span class="src-tag">書 6-2</span></li>
+<li class="off-add hot" data-q="6"><strong>相關係數（ρ）</strong>：介於 －1 到 ＋1。＋1 代表完全同漲同跌；<br/>－1 代表一漲一跌完全相反；<br/>0 代表互不相干<span class="src-tag">書 6-2</span></li>
+<li class="off-add" data-q="2">白話：組合變異數 ＝ 兩個資產「各自的風險」（前兩項）＋ 兩者「互相影響」的部分（最後一項，由相關係數決定）<span class="src-tag">書 6-2</span></li>
+</ul>
+</div>
+<div class="formula">
+<div class="formula-line hot" data-q="5">
+<span class="seg"><span>σ<sub>p</sub> ＝ √[w<sub>A</sub><sup>2</sup>σ<sub>A</sub><sup>2</sup>＋w<sub>B</sub><sup>2</sup>σ<sub>B</sub><sup>2</sup>＋2w<sub>A</sub>w<sub>B</sub>ρ<sub>AB</sub>σ<sub>A</sub>σ<sub>B</sub>]</span></span>
+</div>
+</div>
+<div class="explain">
+<div class="callout-line" data-q="3">
+                共變異數 ＝ 相關係數 × σ<sub>A</sub> ×
+                σ<sub>B</sub>，所以看相關係數和看共變異數是同一件事：兩檔股票組成的投資組合能分散多少風險，取決於兩者的<strong>共變異數（相關係數）</strong>
+<span class="arrow">➜ 選項沒有相關係數時，選共變異數</span>
+</div>
+</div>
+</section>
+<section class="unit" id="u2"><div class="unit-head"><h2>6-3 多角化與風險分散</h2></div>
+<div class="explain">
+<p class="sub-label">6-3.1 相關係數 V.S. 風險分散</p>
+<ul>
+<li class="off-add" data-q="2">「不要將雞蛋放在同一個籃子裡」就是風險分散的道理；<br/>透過<strong>多角化投資</strong>可分散風險<span class="src-tag">書 6-3.1</span></li>
+<li class="off-add" data-q="4">分散效果多大，要看組合內個別資產間的<strong>相關係數</strong><span class="src-tag">書 6-3.1</span></li>
+<li class="off-add hot" data-q="5">相關係數<strong>愈大</strong>，分散效果愈差；相關係數<strong>愈小甚至為負</strong>，分散效果愈佳<span class="src-tag">書 6-3.1</span></li>
+</ul>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>相關係數</th>
+<th>相關性</th>
+<th>特性</th>
+</tr>
+<tr data-q="4">
+<td>－1</td>
+<td>完全負相關</td>
+<td>
+                      兩證券組成的投資組合標準差為 <strong>0</strong>，分散效果<strong>最佳</strong>，是無風險組合
+                    </td>
+</tr>
+<tr data-q="2">
+<td>0</td>
+<td>無相關</td>
+<td>表示兩證券價格走勢無關係</td>
+</tr>
+<tr data-q="4">
+<td>1</td>
+<td>完全正相關</td>
+<td>
+                      兩證券價格走勢一樣，持有相關係數為 1
+                      的證券<strong>沒有</strong>分散風險的效果
+                    </td>
+</tr>
+</table>
+</div>
+<ul>
+<li data-q="3">
+                  相關係數僅介於 1~－1 之間，只要相關係數<strong>不為 1</strong>，都有分散效果，但投資組合必須找低度相關的證券，分散效果才大
+                </li>
+</ul>
+<p class="sub-label">三種相關係數的公式對照（兩個資產）</p>
+<p class="sub-label">1. 相關係數 ＝ 1（完全正相關，無風險分散效果）</p>
+<div class="formula">
+<div class="formula-line" data-q="3">
+<span class="seg">投資組合變異數 ＝ 資產一的比重<sup>2</sup> × 資產一的變異數 ＋ 資產二的比重<sup>2</sup> × 資產二的變異數 ＋ 2 × 資產一的比重 × 資產二的比重 × 1 × 資產一的標準差 × 資產二的標準差 ＝（資產一的比重 × 資產一的標準差 ＋ 資產二的比重 × 資產二的標準差）<sup>2</sup></span>
+</div>
+<div class="formula-line" data-q="3">
+<span class="seg"><span class="arrow">→</span> 投資組合標準差（σ） ＝ 資產一的比重 × 資產一的標準差 ＋ 資產二的比重 × 資產二的標準差</span>
+</div>
+</div>
+<ul>
+<li class="off-add" data-q="3">投資組合標準差＝個別資產標準差的<strong>加權平均</strong>，<strong>無</strong>風險分散效果<span class="src-tag">書 6-3.1</span></li>
+<li class="off-add" data-q="2">白話：相關係數 ＝ 1 代入公式後，右邊剛好是「甲＋乙」的完全平方，開根號就得到加權平均。兩資產永遠同漲同跌，漲跌沒有互相抵銷，風險只是簡單加權，分散不到風險<span class="src-tag">書 6-3.1</span></li>
+</ul>
+<p class="sub-label">2. 相關係數介於 ＋1 與 －1 之間（不完全正相關或負相關，可分散部份風險）</p>
+<div class="formula">
+<div class="formula-line" data-q="2">
+<span class="seg">投資組合變異數 ＝ 資產一的比重<sup>2</sup> × 資產一的變異數 ＋ 資產二的比重<sup>2</sup> × 資產二的變異數 ＋ 2 × 資產一的比重 × 資產二的比重 × 資產一與資產二的相關係數（ρ） × 資產一的標準差 × 資產二的標準差</span>
+</div>
+<div class="formula-line" data-q="2">
+<span class="seg"><span class="arrow">→</span> 投資組合標準差（σ） ＜ 資產一的比重 × 資產一的標準差 ＋ 資產二的比重 × 資產二的標準差</span>
+</div>
+</div>
+<ul>
+<li class="off-add" data-q="3">投資組合標準差<strong>小於</strong>個別資產標準差的加權平均，<strong>有</strong>風險分散效果，可透過多角化投資分散風險<span class="src-tag">書 6-3.1</span></li>
+<li class="off-add" data-q="2">白話：相關係數小於 1，最後一項被縮小，兩資產漲跌有時會互相抵銷一部分，所以組合風險比單純加權還低；<br/>相關係數越小，抵銷越多<span class="src-tag">書 6-3.1</span></li>
+</ul>
+<p class="sub-label">3. 相關係數 ＝ －1（完全負相關，具有風險分散效果）</p>
+<div class="formula">
+<div class="formula-line" data-q="3">
+<span class="seg">投資組合變異數 ＝ 資產一的比重<sup>2</sup> × 資產一的變異數 ＋ 資產二的比重<sup>2</sup> × 資產二的變異數 ＋ 2 × 資產一的比重 × 資產二的比重 × (－1) × 資產一的標準差 × 資產二的標準差 ＝（資產一的比重 × 資產一的標準差 － 資產二的比重 × 資產二的標準差）<sup>2</sup></span>
+</div>
+<div class="formula-line" data-q="3">
+<span class="seg"><span class="arrow">→</span> 投資組合標準差（σ） ＝ ｜資產一的比重 × 資產一的標準差 － 資產二的比重 × 資產二的標準差｜，且標準差 ＞ 0</span>
+</div>
+</div>
+<ul>
+<li class="off-add" data-q="3">相關係數 ＝ －1，<strong>而且</strong>「資產一的比重 × 資產一的標準差」＝「資產二的比重 × 資產二的標準差」時，投資組合標準差才能降為 <strong>0</strong><span class="src-tag">書 6-3.1</span></li>
+<li class="off-add" data-q="2">白話：相關係數 ＝ －1 時右邊變成「甲－乙」的完全平方，一個漲另一個剛好跌，漲跌互相抵銷；<br/>只要兩邊「比重 × 標準差」一樣大，就能完全抵銷，風險降為 0<span class="src-tag">書 6-3.1</span></li>
+</ul>
+<div class="callout-line" data-q="3">
+相關係數 ＝ －1 只是「<strong>有機會</strong>」降到 0，還要兩邊「比重 × 標準差」相等；<br/>比重不對，標準差仍大於 0<span class="arrow">➜ 考點注意：不是 －1 就一定為 0</span>
+</div>
+<p class="sub-label">6-3.2 風險分散的極限</p>
+<ul>
+<li class="off-add" data-q="4">個別資產相關係數不為 1 時，可透過多角化降低風險；<br/>但無限增加資產種類<strong>不能</strong>把風險降為零<span class="src-tag">書 6-3.2</span></li>
+<li class="off-add hot" data-q="6">資產數增加到極限，能分散掉的是<strong>非系統風險</strong>，仍會殘留的是<strong>系統風險</strong><span class="src-tag">書 6-3.2</span></li>
+</ul>
+<ul>
+<li data-q="3">
+                  僅有<strong>非系統風險</strong>可靠分散降低，可利用持有多種證券、或加入相關係數<strong>較低（或負相關）</strong>的證券
+                </li>
+</ul>
+<p class="sub-label">若投資組合證券數增加越多：</p>
+<ul>
+<li data-q="2">非系統風險：將遞減<strong>趨近於 0</strong></li>
+<li data-q="1">系統風險：趨近於個別證券系統風險的加權平均</li>
+<li data-q="2">總風險：將趨近於<strong>系統風險</strong>，報酬率主要受市場因素影響</li>
+<li data-q="1">
+                  充分分散到只剩系統風險時，走勢就跟大盤一樣，與市場投資組合報酬率的<strong>相關係數 ＝ 1</strong>
+</li>
+</ul>
+<p class="sub-label">兩種風險對照</p>
+<div class="tbl-wrap off-add">
+<table>
+<tr>
+<th>項目</th>
+<th>非系統風險</th>
+<th>系統風險</th>
+</tr>
+<tr class="hot" data-q="8">
+<td>別名</td>
+<td><strong>個別風險、公司特有風險、可分散風險</strong></td>
+<td><strong>市場風險、不可分散風險</strong></td>
+</tr>
+<tr class="hot" data-q="5">
+<td>來源</td>
+<td>公司自己的事件：員工罷工、<br/>新產品開發、<br/>專利權、<br/>董監事成員、<br/>股權結構等，影響其股票市場價值</td>
+<td>基本經濟或政治因素：經濟成長、政府政策、通貨膨脹、政治因素等</td>
+</tr>
+<tr data-q="2">
+<td>特性</td>
+<td>通常獨立發生或隨機出現</td>
+<td>幾乎所有金融性資產都受「全面性」因素影響</td>
+</tr>
+<tr class="hot" data-q="5">
+<td>能不能分散</td>
+<td><strong>能</strong>，用有效的多角化投資分散掉</td>
+<td><strong>不能</strong>，多角化也難分散</td>
+</tr>
+<tr data-q="3">
+<td>衡量</td>
+<td>—</td>
+<td>通常以<strong>貝它係數（β）</strong>衡量</td>
+</tr>
+</table>
+</div>
+<p class="off-add untested" style="margin:0"><span class="src-tag">書 6-3.2</span></p>
+<div class="diagram-card">
+<svg role="img" style="max-width:240px" viewbox="0 0 240 122" xmlns="http://www.w3.org/2000/svg"><polyline fill="none" points="30.0,105.0 225.0,105.0" stroke="#8a8a8a" stroke-linejoin="round" stroke-width="1.4"></polyline><polyline fill="none" points="218.7,108.0 225.0,105.0 218.7,102.0" stroke="#8a8a8a" stroke-linejoin="round" stroke-width="1.4"></polyline><polyline fill="none" points="30.0,105.0 30.0,8.0" stroke="#8a8a8a" stroke-linejoin="round" stroke-width="1.4"></polyline><polyline fill="none" points="33.0,14.3 30.0,8.0 27.0,14.3" stroke="#8a8a8a" stroke-linejoin="round" stroke-width="1.4"></polyline><text fill="#8a8a8a" font-size="11" text-anchor="end" x="225" y="119">投資組合中的資產數目</text><text fill="#8a8a8a" font-size="11" text-anchor="start" x="34" y="6">總風險</text><polyline fill="none" points="35.0,22.0 48.0,45.0 62.0,62.0 80.0,76.0 105.0,84.0 140.0,88.0 205.0,90.0" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></polyline><polyline fill="none" points="30.0,92.0 215.0,92.0" stroke="#8a8a8a" stroke-dasharray="5 4" stroke-linejoin="round" stroke-width="1.5"></polyline><text fill="currentColor" font-size="10" text-anchor="start" x="125" y="45">非系統風險（可分散）</text><polyline fill="none" points="122.0,48.0 85.0,70.0" stroke="#8a8a8a" stroke-linejoin="round" stroke-width="1"></polyline><polyline fill="none" points="88.9,64.2 85.0,70.0 92.0,69.4" stroke="#8a8a8a" stroke-linejoin="round" stroke-width="1"></polyline><text fill="currentColor" font-size="10" text-anchor="start" x="48" y="102">系統風險（不可分散）</text></svg>
+<p class="cap">風險分散的極限（示意圖，依書上圖形繪製）</p>
+</div>
+</div>
+</section>
+<section class="unit" id="u3"><div class="unit-head"><h2>6-4 貝它係數（β）</h2></div>
+<div class="explain">
+<p class="sub-label">6-4.1 貝它係數的意義</p>
+<ul>
+<li class="off-add hot" data-q="6">貝它係數（β）衡量個別資產或<strong>投資組合</strong>系統風險的大小，也就是報酬率變動對市場報酬率變動的<strong>敏感度</strong><span class="src-tag">書 6-4.1</span></li>
+</ul>
+<p class="sub-label">6-4.2 貝它係數之計算</p>
+</div>
+<div class="formula">
+<div class="formula-line" data-q="4">
+<span class="seg">β 係數 ＝ 相關係數 ×</span>
+<span class="frac"><span class="num">效率資產報酬標準差</span><span class="den">市場投資組合報酬標準差</span></span>
+<span class="seg">＝</span>
+<span class="frac"><span class="num">證券與市場投組報酬的共變異數</span><span class="den">市場投組報酬的變異數</span></span>
+</div>
+<div class="formula-line" data-q="4">
+<span class="seg">投資組合 β ＝ Σ（各資產權重 × 各資產 β）</span>
+</div>
+</div>
+<div class="diagram-card">
+<svg viewbox="0 0 220 110">
+<line stroke="var(--ink-20)" x1="20" x2="205" y1="90" y2="90"></line>
+<line stroke="var(--ink-20)" x1="20" x2="20" y1="12" y2="90"></line>
+<line stroke="var(--jade)" stroke-width="2.5" x1="20" x2="185" y1="90" y2="18"></line>
+<line stroke="var(--gold)" stroke-dasharray="4 3" stroke-width="2.5" x1="20" x2="185" y1="90" y2="48"></line>
+<line stroke="var(--seal)" stroke-width="2.5" x1="20" x2="185" y1="90" y2="75"></line>
+<text class="mono" fill="var(--jade)" font-size="11" text-anchor="end" x="181" y="14">
+                  β&gt;1
+                </text>
+<text class="mono" fill="var(--gold)" font-size="11" text-anchor="end" x="181" y="43">
+                  β=1
+                </text>
+<text class="mono" fill="var(--seal)" font-size="11" text-anchor="start" x="190" y="84">
+                  0&lt;β&lt;1
+                </text>
+<text fill="var(--ink-40)" font-size="11" text-anchor="end" x="15" y="45">
+                  報酬
+                </text>
+<text fill="var(--ink-40)" font-size="11" x="90" y="105">
+                  市場報酬
+                </text>
+</svg>
+</div>
+<div class="explain">
+<ul>
+<li class="hot" data-q="5">
+                  β 衡量個別證券報酬率相對於<strong>市場投資組合</strong>報酬率的變動程度，代表<strong>系統風險</strong>
+</li>
+<li data-q="3">
+                  白話：β ＝ 市場動 1% 時，這個標的跟著動幾 %。所以 β ＝ 個股報酬變動 ÷ 市場報酬變動（市場動 5%、個股動 6% → β ＝ 1.2）
+                </li>
+<li data-q="3">
+                  β 的正負號跟「與市場的相關係數」<strong>相同</strong>（標準差一定是正數）→ β ＜ 0 代表市場漲它就跌，相關係數也 ＜ 0
+                </li>
+</ul>
+<ul>
+<li class="off-add" data-q="4">β 的公式有兩種寫法：「<strong>共變異數 ÷ 市場變異數</strong>」，或「<strong>相關係數 × 該資產標準差 ÷ 市場標準差</strong>」，兩者算出來一樣<span class="src-tag">書 6-4.2</span></li>
+<li class="off-add hot" data-q="5">β ＞ 1：報酬率變動幅度比市場大，系統風險<strong>較高</strong>；β ＜ 1：系統風險<strong>較小</strong><span class="src-tag">書 6-4.2</span></li>
+</ul>
+<p class="sub-label">β 值的五種狀況：</p>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>β 值</th>
+<th>市場漲 1% 時</th>
+<th>預期報酬率（CAPM）</th>
+<th>代表 / 誰會選</th>
+</tr>
+<tr data-q="4">
+<td><strong>β ＞ 1</strong></td>
+<td>漲超過 1%（跌也跌更多）</td>
+<td><strong>大於</strong>市場報酬率</td>
+<td>攻擊型股票；風險愛好者、積極成長型基金</td>
+</tr>
+<tr data-q="3">
+<td><strong>β ＝ 1</strong></td>
+<td>跟著漲 1%</td>
+<td><strong>等於</strong>市場報酬率</td>
+<td>市場投資組合（大盤）本身</td>
+</tr>
+<tr data-q="3">
+<td><strong>0 ＜ β ＜ 1</strong></td>
+<td>漲不到 1%（跌也跌較少）</td>
+<td>介於無風險利率和市場報酬率<strong>之間</strong></td>
+<td>防禦型、牛皮股：<strong>抗跌也抗漲</strong>；<br/>保守型投資人&gt;；；、債券型基金、公用事業</td>
+</tr>
+<tr data-q="3">
+<td><strong>β ＝ 0</strong></td>
+<td>完全不動</td>
+<td><strong>等於</strong>無風險利率</td>
+<td>無風險資產（國庫券），標準差也是 0</td>
+</tr>
+<tr data-q="2">
+<td><strong>β ＜ 0</strong></td>
+<td>反而下跌</td>
+<td><strong>小於</strong>無風險利率</td>
+<td>跟市場反向走的資產</td>
+</tr>
+</table>
+</div>
+<div class="callout-line" data-q="3">
+                反推題都看這張表：<br/>預期報酬＝無風險利率 → β＝0；<br/>預期報酬＝市場報酬率 → β＝1；<br/>預期報酬＞市場報酬率 → β＞1<br/>
+<span class="arrow">➜ β 可以是正數、負數或 0，沒有限制</span>
+</div>
+<p class="sub-label">什麼會讓 β 變大：</p>
+<ul>
+<li class="untested">
+<strong>財務槓桿、營業槓桿愈大</strong>、營收愈受景氣影響 → 獲利對景氣愈敏感 → β 愈大；<br/>反之 β 愈小
+                </li>
+</ul>
+<p class="sub-label">投資組合 β：</p>
+<ul>
+<li data-q="3">
+                  採<strong>加權平均</strong>：Σ（各資產權重 × 各資產 β）；<br/>權重也可以是機率（例：1.5×40%＋0.8×60%＝1.08）
+                </li>
+</ul>
+<div class="callout-line" data-q="3">
+                算投資組合 β 時只要<strong>權重與各資產 β</strong>，相關係數是計算投資組合標準差時才需要；<br/>無風險資產與其他資產的相關係數<strong>無定義</strong>
+<span class="arrow">➜ 常見干擾條件</span>
+</div>
+</div>
+</section>
+<section class="unit" id="u4"><div class="unit-head"><h2>6-5 市場投資組合</h2></div>
+<div class="explain">
+<p class="sub-label">6-5.1 市場投資組合的意義</p>
+<ul>
+<li class="hot" data-q="5">
+<strong>市場投資組合</strong>：包括市場上所有資產或證券的投資組合，可避免非系統風險，通常以大盤股價指數衡量其價格；<br/>每個證券的投資權數，以其市值占市場所有證券總市值的比例為權數
+                </li>
+<li data-q="2">
+<strong>效率投資組合</strong>：必為已充分分散風險之投資組合
+                </li>
+</ul>
+<ul>
+<li class="off-add" data-q="1">書上的說法：市場投資組合通常以<strong>臺灣證券交易所之全部上市股票</strong>來代替<span class="src-tag">書 6-5.1</span></li>
+</ul>
+<p class="sub-label">6-5.2 市場投資組合的風險</p>
+<ul>
+<li class="off-add" data-q="3">所含資產種類眾多，<strong>非系統風險</strong>會被多角化分散掉，只剩下<strong>系統風險</strong><span class="src-tag">書 6-5.2</span></li>
+<li class="off-add" data-q="4">市場投資組合的報酬率就是市場報酬率，所以它的 β <strong>等於 1</strong>；β ＞ 1 代表報酬率變動比市場大，反之較小<span class="src-tag">書 6-5.2</span></li>
+</ul>
+<div class="callout-line" data-q="3">
+市場投資組合的 β ＝ 1，但<strong>不表示沒有風險</strong>，因為它的標準差不等於 0（只是沒有非系統風險）<span class="arrow">➜ 考點注意：β ＝ 1 不是無風險</span>
+</div>
+</div>
+</section>

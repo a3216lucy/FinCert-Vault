@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/app/browser",
+  "rewrites": [{ "source": "/((?!assets/|data/|content/).*)", "destination": "/index.html" }]
+}

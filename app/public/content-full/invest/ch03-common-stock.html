@@ -1,0 +1,559 @@
+<section class="unit" id="u0">
+<div class="unit-head"><h2>3-1 股票評價模式</h2></div>
+<p class="sub-label">3-1.1 貨幣時間價值</p>
+<div class="explain">
+<ul>
+<li class="off-add untested"><strong>核心觀念</strong>：今天的 1 元比明天的 1 元<strong>有價值</strong><span class="src-tag">書 3-1.1</span></li>
+<li class="off-add untested"><strong>終值</strong>（FV）：現在的錢以報酬率投資，經過若干期後的價值；<strong>每年複利次數</strong>愈多，終值愈大<span class="src-tag">書 3-1.1</span></li>
+<li class="off-add" data-q="1"><strong>現值</strong>（PV）：未來某筆錢，用每期利率<strong>折回</strong>到今天的價值（＝折現）<span class="src-tag">書 3-1.1</span></li>
+</ul>
+</div>
+<div class="formula">
+<div class="formula-line untested">
+<span class="seg">終值 ＝ 本金 × （1＋報酬率 ／ 每年複利次數）<sup>每年複利次數 × 期數</sup></span>
+</div>
+<div class="formula-line" data-q="1">
+<span class="seg">現值 ＝</span>
+<span class="frac"><span class="num">終值</span><span class="den">（1＋報酬率 ／ 每年複利次數）<sup>每年複利次數 × 期數</sup></span></span>
+</div>
+</div>
+<p class="sub-label">3-1.2 股利折現模式</p>
+<div class="explain">
+<ul>
+<li class="off-add" data-q="2"><strong>一般化公式</strong>：股價 ＝ 未來<strong>各期股利</strong>，用折現率折現後<strong>加總</strong>（期數從 1 加到無窮大）<span class="src-tag">書 3-1.2</span></li>
+</ul>
+</div>
+<div class="formula">
+<div class="formula-line" data-q="2">
+<span class="seg">股價（Ps）＝ Σ</span>
+<span class="frac"><span class="num">第 i 期股利（Di）</span><span class="den">（1＋要求報酬率 K）<sup>i</sup></span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li class="off-add hot" data-q="6"><strong>零成長模式</strong>：公司獲利平平，每期都發<strong>固定</strong>股利，這種股票叫<strong>零成長股</strong>；折現率（K）必須 ＞ 0<span class="src-tag">書 3-1.2</span></li>
+<li class="off-add hot" data-q="12"><strong>固定成長模式</strong>：股利以固定成長率（g）成長，本期股利 D₀，下一期股利＝D₀×（1＋g），依此類推；<br/>此模式又稱<strong>高登模式（Gordon Model）</strong><span class="src-tag">書 3-1.2</span></li>
+<li class="off-add" data-q="2">固定成長模式條件：<strong>要求報酬率（K）＞股利成長率（g）＞ 0</strong><span class="src-tag">書 3-1.2</span></li>
+</ul>
+</div>
+<div class="formula">
+<div class="formula-line hot" data-q="12">
+<span class="seg">股價 ＝</span>
+<span class="frac"><span class="num">本期股利（D₀）× （1＋股利成長率）</span><span class="den">要求報酬率 － 股利成長率</span></span>
+<span class="seg">＝</span>
+<span class="frac"><span class="num">明年股利（D₁）</span><span class="den">要求報酬率 － 股利成長率</span></span>
+</div>
+</div>
+<!-- 以下為使用者原文：高登模式（股利固定成長模式） -->
+<p class="sub-label">高登模式（股利固定成長模式）</p>
+<div class="formula">
+<div class="formula-line hot" data-q="12">
+<span class="seg">股價 ＝</span>
+<span class="frac"><span class="num">現金股利 × （1 ＋ 股利成長率g）</span><span class="den">要求報酬率 － 股利成長率</span></span>
+</div>
+<div class="formula-line hot" data-q="5">
+<span class="seg">股利成長率 ＝ 權益報酬率 × （1 － 股利發放率） ＝ 權益報酬率 ×
+                盈餘保留率</span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li data-q="3">分子代表<strong>明年</strong>的股利（D₁）</li>
+<li data-q="1">分母代表折現用的超額報酬率</li>
+<li data-q="3">
+<strong>要求報酬率（折現率）必須大於股利成長率</strong>，否則公式無意義
+                </li>
+<li data-q="3">
+                  股利支付率 ＝
+                  <span class="frac"><span class="num">每股股利</span><span class="den">每股盈餘</span></span>（題目有時給股利支付率，須自己換算成股利金額）
+                </li>
+</ul>
+<p class="sub-label">分子陷阱：看題目字眼判斷股利是 D₀ 還是 D₁</p>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>題目字眼</th>
+<th>代表</th>
+<th>分子怎麼算</th>
+</tr>
+<tr class="hot" data-q="5">
+<td>「剛發放」、「去年發放」、「今年發放」</td>
+<td>當期股利 D₀<br/>（已經發掉的過去式）</td>
+<td>
+                      先 <strong>×（1＋股利成長率g）</strong> 換成明年股利 D₁
+                    </td>
+</tr>
+<tr data-q="3">
+<td>「預計明年發放」、「下一期將發放」</td>
+<td>明年股利 D₁</td>
+<td>
+                      直接放分子，<strong>不用再 ×（1＋股利成長率g）</strong>
+</td>
+</tr>
+</table>
+</div>
+<div class="callout-line hot" data-q="6">
+                零成長模式：股價 ＝
+                <span class="frac"><span class="num">現金股利</span><span class="den">要求報酬率</span></span>（把高登公式的股利成長率設為 0）
+                <span class="arrow">➜ 考點注意</span>
+</div>
+<p class="sub-label">股利折現模式適用對象：</p>
+<div class="callout-line hot" data-q="4">
+                股利折現模式是用「公司未來每年發多少<strong>現金股利</strong>」來算股價<br/>例：每年固定發
+                2 元現金股利，要求報酬率 10%，股價＝2÷10%＝20 元<br/>所以要用這個方法，公司必須：①<strong>有發現金股利</strong>（沒發就沒有數字可以算）②<strong>每年發多少能預估</strong>（忽高忽低就算不準）
+                <span class="arrow">➜ 判斷適不適合都看這兩點</span>
+</div>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>公司類型</th>
+<th>適合？</th>
+<th>原因</th>
+</tr>
+<tr data-q="2">
+<td>
+                      營運穩定、<br/>固定發放現金股利（如成熟期公司、公用事業）
+                    </td>
+<td><strong>適合</strong></td>
+<td>股利可預測，股利和成長率都估得出來</td>
+</tr>
+<tr data-q="2">
+<td>股利固定的特別股</td>
+<td><strong>適合</strong></td>
+<td>成長率＝0，用零成長模式</td>
+</tr>
+<tr data-q="2">
+<td>
+                      不發或很少發現金股利（如成長期公司把盈餘保留再投資）
+                    </td>
+<td><strong>不適合</strong></td>
+<td>模式只看現金股利，沒有股利就算不出價值</td>
+</tr>
+<tr data-q="1">
+<td>盈餘不穩定、連年虧損（如景氣循環股）</td>
+<td><strong>不適合</strong></td>
+<td>股利忽高忽低，成長率無法估計</td>
+</tr>
+<tr data-q="2">
+<td>股利成長率 ≥ 要求報酬率</td>
+<td><strong>不適合</strong></td>
+<td>分母 ≤ 0，公式無意義</td>
+</tr>
+</table>
+</div>
+</div>
+<p class="sub-label">3-1.3 本益比倍數還原法：股價 ＝ 每股盈餘 × 合理本益比</p>
+<div class="formula">
+<div class="formula-line hot" data-q="4">
+<span class="seg">本益比 ＝</span>
+<span class="frac"><span class="num">每股市價</span><span class="den">每股稅後盈餘</span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li class="off-add" data-q="1">本益比的<strong>倒數</strong>（每股盈餘 ÷ 每股市價）＝投資人買股票的<strong>預期報酬率</strong><span class="src-tag">書 3-1.3</span></li>
+<li class="off-add hot" data-q="4">也可檢驗股價合不合理：<strong>預期每股盈餘 × 合理本益比 ＝ 合理股價</strong><span class="src-tag">書 3-1.3</span></li>
+<li class="off-add" data-q="2">本益比合不合理，要看<strong>產業或公司特性</strong>：成長性愈高，可享有愈高的本益比；<br/>傳統產業或低成長公司，本益比較低<span class="src-tag">書 3-1.3</span></li>
+</ul>
+<div class="callout-line off-add" data-q="3">
+本益比與<strong>要求報酬率（K）成反比</strong>：K ＝ 無風險利率 ＋ β × （市場報酬率 － 無風險利率）（CAPM）<br/>國庫券殖利率↑ ＝ 無風險利率↑ → K↑ → 本益比↓
+<span class="arrow">➜ 考點注意</span><span class="src-tag">書 3-1.3</span>
+</div>
+</div>
+<div class="formula">
+<div class="formula-line hot" data-q="6">
+<span class="seg">股價 ＝</span>
+<span class="frac"><span class="num">明年股利</span><span class="den">要求報酬率 － 股利成長率</span></span>
+<span class="seg">＝</span>
+<span class="frac"><span class="num">本期股利 × （1＋股利成長率）</span><span class="den">要求報酬率 － 股利成長率</span></span>
+<span class="seg">＝</span>
+<span class="frac"><span class="num">本期每股盈餘 × 股利發放率 × （1＋股利成長率）</span><span class="den">要求報酬率 － 股利成長率</span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li class="off-add hot" data-q="4">股利發放率（d）；<br/>股利成長率 ＝ (1－d) × 權益報酬率（ROE）<span class="src-tag">書 3-1.3</span></li>
+</ul>
+</div>
+<!-- 以下為使用者原文：本益比與市價淨值比（本益比部分） -->
+<div class="explain">
+<ul>
+<li>
+                  本益比就是投資股票的<strong>回本年數</strong>，可作為「投資報酬率」的分析
+                  <ul>
+<li data-q="1">
+<strong>【低本益比股票】的「報酬率」通常較【高本益比股票】為高</strong>
+</li>
+</ul>
+</li>
+</ul>
+<div class="callout-line hot" data-q="4">
+<strong>本益比可能提高：</strong>股價淨值比提高、盈餘成長率提高、股利成長率提高、權益報酬率提高<br/><strong>本益比可能降低：</strong>無風險利率（國庫券殖利率）提高、通貨膨脹率上升、景氣循環股（營收易受景氣影響）
+                <span class="arrow">➜ 考點注意</span>
+</div>
+<div class="callout-line hot" data-q="4">
+<strong>本益比與高登模式的關係：</strong>本益比（P/E）＝
+                <span class="frac"><span class="num">股利發放率 × （1 ＋ 股利成長率）</span><span class="den">要求報酬率 － 股利成長率</span></span><br/>（由高登模式 P＝D/（K－g），D＝E×d×(1＋g) 代入並兩邊除以 E
+                推導而得）
+                <span class="arrow">➜ 涉及兩個公式的題型</span>
+</div>
+<p class="sub-label">本益比變化題的解題邏輯：</p>
+<div class="callout-line hot" data-q="4">
+                本益比只由公式裡三個變數決定：<strong>股利發放率</strong>（分子）、<strong>要求報酬率</strong>、<strong>成長率</strong>（分母）<br/>任何情況都先問：它動到的是哪一個變數？再看分子分母怎麼變<br/>現金比率、負債比率
+                等財務指標<strong>不在公式裡</strong>，不是決定本益比的因素
+                <span class="arrow">➜ 變化題都用這招</span>
+</div>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>變數</th>
+<th>變化</th>
+<th>本益比</th>
+<th>哪些情況會造成</th>
+</tr>
+<tr data-q="3">
+<td>要求報酬率（分母）</td>
+<td>上升</td>
+<td><strong>降低</strong></td>
+<td>
+                      國庫券殖利率（無風險利率）上升、<br/>通貨膨脹、<br/>風險變高（景氣循環股、盈餘不穩定或品質差、投資人更怕風險）
+                    </td>
+</tr>
+<tr data-q="2">
+<td>要求報酬率（分母）</td>
+<td>下降</td>
+<td><strong>提高</strong></td>
+<td>
+                      利率下降、<br/>通貨緊縮、<br/>風險變低（盈餘穩定、投資人風險規避傾向降低）
+                    </td>
+</tr>
+<tr data-q="3">
+<td>成長率（分母）</td>
+<td>上升</td>
+<td><strong>提高</strong></td>
+<td>成長股、權益報酬率提高、盈餘前景看好</td>
+</tr>
+<tr data-q="2">
+<td>成長率（分母）</td>
+<td>下降</td>
+<td><strong>降低</strong></td>
+<td>產業進入衰退期、盈餘前景轉差</td>
+</tr>
+<tr data-q="3">
+<td>股利發放率（分子）</td>
+<td>上升</td>
+<td><strong>提高</strong></td>
+<td>公司多發股利（其他條件不變）</td>
+</tr>
+</table>
+</div>
+<p class="sub-label">常見情況推導：</p>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>情況</th>
+<th>推導過程</th>
+<th>本益比</th>
+</tr>
+<tr data-q="2">
+<td>通貨膨脹</td>
+<td>
+                      物價上升<br/>→ 央行升息，國庫券殖利率上升<br/>→
+                      投資人買股票要求更高報酬<br/>→ 要求報酬率上升，分母變大
+                    </td>
+<td><strong>降低</strong></td>
+</tr>
+<tr data-q="1">
+<td>通貨緊縮</td>
+<td>
+                      物價下跌<br/>→ 央行降息，利率下降<br/>→
+                      要求報酬率下降，分母變小
+                    </td>
+<td><strong>提高</strong></td>
+</tr>
+<tr data-q="1">
+<td>景氣循環股</td>
+<td>
+                      盈餘隨景氣忽高忽低，<b>風險高</b><br/>→ 要求報酬率較高<br/>→
+                      景氣好時的高盈餘不會持續，成長率不可靠
+                    </td>
+<td><strong>較低</strong></td>
+</tr>
+<tr data-q="2">
+<td>成長股</td>
+<td>
+                      成長率高<br/>→ 分母變小<br/>→
+                      投資人願意用高價買未來的成長
+                    </td>
+<td><strong>較高</strong></td>
+</tr>
+</table>
+</div>
+<p class="sub-label">陷阱：股利發放率提高，本益比一定提高嗎？</p>
+<div class="callout-line" data-q="3">
+                股利發放率提高有兩股相反的力量：<br/>① 分子變大 → 本益比提高<br/>②
+                保留盈餘變少 → 成長率＝權益報酬率×（1－股利發放率）下降 →
+                本益比降低<br/>哪股力量贏，要看題目給的條件
+                <span class="arrow">➜ 進階題型</span>
+</div>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>題目條件</th>
+<th>判斷方式</th>
+<th>提高股利發放率，本益比</th>
+</tr>
+<tr data-q="3">
+<td>寫「其他條件不變」</td>
+<td>只看分子變大</td>
+<td><strong>提高</strong></td>
+</tr>
+<tr data-q="2">
+<td>權益報酬率 ＞ 資金成本</td>
+<td>盈餘留下來再投資比較划算，發出去反而可惜</td>
+<td><strong>降低</strong></td>
+</tr>
+<tr data-q="2">
+<td>權益報酬率 ＜ 資金成本</td>
+<td>再投資不划算，發給股東比較好</td>
+<td><strong>提高</strong></td>
+</tr>
+</table>
+</div>
+<div class="callout-line" data-q="1">
+<strong>跟債券同一個邏輯：</strong>股票和債券的價格都是「未來現金流折現」<br/>利率（折現率）上升
+                → 債券價格下跌、股價下跌、本益比<strong>降低</strong>
+<span class="arrow">➜ 一個觀念通兩章</span>
+</div>
+</div>
+<p class="sub-label">3-1.4 股價淨值比還原法：股價 ＝ 每股淨值 × 合理股價淨值比</p>
+<div class="formula">
+<div class="formula-line hot" data-q="4">
+<span class="seg">市價淨值比 ＝</span>
+<span class="frac"><span class="num">每股市價</span><span class="den">每股淨值</span></span>
+</div>
+<div class="formula-line" data-q="1">
+<span class="seg">股價淨值比 ＝</span>
+<span class="frac"><span class="num">每股市價</span><span class="den">每股帳面價值</span></span>
+<span class="seg">＝ 本益比 ×</span>
+<span class="frac"><span class="num">每股盈餘</span><span class="den">每股帳面價值</span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li class="off-add" data-q="1"><strong>股價淨值比 ＜ 1</strong>：每股市價 ＜ 帳面價值；帳面價值是用<strong>保守穩健</strong>的會計原則算出來的，所以代表股價<strong>被低估</strong><span class="src-tag">書 3-1.4</span></li>
+</ul>
+<!-- 以下為使用者原文：本益比與市價淨值比（P/B 部分） -->
+<div class="callout-line" data-q="1">
+                股東權益報酬率（ROE）愈大的公司，市價淨值比（P/B）通常<strong>愈大</strong>
+<span class="arrow">➜ 考點注意</span>
+</div>
+</div>
+<p class="sub-label">3-1.5 股利殖利率法：股價 ＝ 每股股利 ÷ 合理股利殖利率</p>
+<div class="formula">
+<div class="formula-line" data-q="1">
+<span class="seg">股利殖利率 ＝</span>
+<span class="frac"><span class="num">每股現金股利</span><span class="den">每股股價</span></span>
+</div>
+<div class="formula-line" data-q="1">
+<span class="seg">合理股價 ＝</span>
+<span class="frac"><span class="num">每股股利</span><span class="den">合理股利殖利率</span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li class="off-add untested">公司有盈餘<strong>不一定全發</strong>；股票沒賣掉之前，<strong>每年領到的股利就是投資報酬</strong>，所以可用股利殖利率衡量報酬多寡<span class="src-tag">書 3-1.5</span></li>
+<li class="off-add untested">分析某公司的股利殖利率資料，可評估股價<strong>合不合理</strong><span class="src-tag">書 3-1.5</span></li>
+</ul>
+</div>
+<p class="sub-label">3-1.6 成長型股票與價值型股票</p>
+<div class="explain">
+<div class="tbl-wrap off-add">
+<table>
+<tr>
+<th></th>
+<th>成長型股票<span class="en">（Growth Stock）</span></th>
+<th>價值型股票<span class="en">（Value Stock）</span></th>
+</tr>
+<tr data-q="1">
+<td>定義</td>
+<td>高成長潛力公司，股價大部分來自<strong>未來成長潛力</strong></td>
+<td>成熟、無高成長潛力公司，股價大部分來自<strong>目前營運資產價值</strong></td>
+</tr>
+<tr data-q="2">
+<td>說明</td>
+<td colspan="2">成長型：目前盈餘雖低，但投資人預期未來盈餘潛力大 → 股價高、<strong>本益比高</strong>；盈餘要留下來應付成長的投資需求 → <strong>股利殖利率低</strong></td>
+</tr>
+</table>
+</div>
+<p class="off-add"><span class="src-tag">書 3-1.6</span></p>
+</div>
+<!-- 以下為使用者原文：本益比與市價淨值比（股票類型） -->
+<div class="explain">
+<p class="sub-label">股票類型：</p>
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>價值型股票</th>
+<th>成長型股票</th>
+<th>資產股</th>
+</tr>
+<tr data-q="1">
+<td>低本益比、低市價淨值比、高股利率，適合保守投資人</td>
+<td>
+                      高本益比、<br/>高市價淨值比、<br/>低股利率，報酬主要來自資本利得（差價）
+                    </td>
+<td>
+                      公司擁有大量土地，通膨發生時對此類股<strong>最有利</strong><br/>適合用
+                      <span class="frac"><span class="num">每股股價</span><span class="den">每股重估淨值</span></span>
+                      評價
+                    </td>
+</tr>
+</table>
+</div>
+</div>
+<p class="sub-label untested">3-1.7 股利政策</p>
+<div class="explain">
+<ul>
+<li class="off-add untested"><strong>高度成長</strong>的公司：要擴張、投資，需要資金 → 股利發放率較低，甚至以<strong>股票股利</strong>為主，保留現金供投資<span class="src-tag">書 3-1.7</span></li>
+<li class="off-add untested"><strong>高度成熟</strong>的公司：投資需求低，股利較穩定，以<strong>現金股利</strong>為主、股票股利為輔<span class="src-tag">書 3-1.7</span></li>
+<li class="off-add untested">發股票股利會使<strong>股本擴大</strong>；若公司成長速度 ＜ 股本擴大速度 → <strong>盈餘稀釋</strong>，不利股價；所以有些公司採<strong>平衡股利政策</strong>（現金與股票股利各半）<span class="src-tag">書 3-1.7</span></li>
+</ul>
+</div>
+<!-- 以下為使用者原文：除權除息計算（官方 3-1 無對應小節，附於 3-1 末） -->
+<p class="sub-label">附：除權除息計算（官方無對應小節，使用者補充）</p>
+<div class="formula">
+<div class="formula-line" data-q="2">
+<span class="seg">除權參考價 ＝</span>
+<span class="frac"><span class="num">除權前股價</span><span class="den">1 ＋ 配股率</span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li data-q="1">
+<strong>除權</strong>：公司發股票股利，投資人拿到更多股數，公司市值（分子）不變，但流通股數（分母）變大，股價因此<strong>下降</strong>
+</li>
+<li data-q="1">
+<strong>除息</strong>：投資人拿到現金，股價會<strong>扣減</strong>發放的現金股利金額
+                </li>
+</ul>
+<div class="callout-line" data-q="1">
+<strong>含股票股利的題目：</strong><br/>
+                先換算配股率 ＝
+                <span class="frac"><span class="num">股票股利</span><span class="den">面額</span></span>，再把原持股乘上（1＋配股率）
+                <br/>現金股利是現金收入，股票股利是<strong>股數增加</strong>，兩者不能直接相加。<br/>
+<span class="arrow">➜ 報酬率先還原股數</span>
+</div>
+<div class="callout-line untested">
+<strong>含現金增資的除權參考價（較少考）：</strong><br/>
+                除權參考價 ＝
+                <span class="frac"><span class="num">除權前收盤價 － 每股現金股利 ＋ 現金增資認購價 ×
+                    現金增資配股率</span><span class="den">1 ＋ 無償配股率 ＋ 現金增資配股率</span></span><br/>須留意用「除權前收盤價」而非除權日收盤價
+              </div>
+<ul>
+<li>
+<strong>公司減資</strong>分為「庫藏股減資」、「現金減資」、「虧損減資」三種，公司無虧損情況下，三種減資皆會使流通在外股數<strong>減少</strong>、每股盈餘（EPS）<strong>上升</strong>
+<ul>
+<li data-q="1">
+                      庫藏股減資時，若買回股價 ＞ 面額，每股淨值<strong>下跌</strong>，買回股價 ＜ 面額則每股淨值<strong>上漲</strong>
+</li>
+</ul>
+</li>
+<li class="untested">
+                  上市公司「董監事改選」前，市場人士為爭取經營權會買進股票，現有董監事為穩固地位也可能收購股票，兩者皆使選前股價有<strong>助漲</strong>作用
+                </li>
+</ul>
+</div>
+</section>
+<section class="unit" id="u1">
+<div class="unit-head"><h2>3-2 股價指數編製方法</h2></div>
+<!-- 以下為使用者原文：股價指數編製（兩種指數對照表） -->
+<div class="explain">
+<div class="tbl-wrap">
+<table>
+<tr>
+<th>市值加權股價指數</th>
+<th>價格加權股價指數</th>
+</tr>
+<tr data-q="3">
+<td>
+                      利用成分股市值（股價×發行股數）加權計算，<strong>市值愈大對指數影響愈大</strong><br/>代表：臺灣加權指數、<br/>摩根台指數、<br/>S&amp;P500、<br/>那斯達克指數
+                    </td>
+<td>
+                      利用成分股股價加權計算<br/>代表：道瓊工業指數、日經 225
+                      指數
+                    </td>
+</tr>
+</table>
+</div>
+</div>
+<p class="sub-label">3-2.1 市值加權股價指數</p>
+<div class="explain">
+<ul>
+<li class="off-add" data-q="3"><strong>意義</strong>：當期<strong>總市值</strong> ÷ 基期<strong>總市值</strong><span class="src-tag">書 3-2.1</span></li>
+</ul>
+</div>
+<div class="formula">
+<div class="formula-line" data-q="2">
+<span class="seg">指數 ＝</span>
+<span class="frac"><span class="num">Σ（當期價格 × 當期發行股數）</span><span class="den">基期總市值</span></span>
+<span class="seg">× 100</span>
+</div>
+</div>
+<!-- 以下為使用者原文：股價指數編製（公式） -->
+<div class="formula">
+<div class="formula-line" data-q="1">
+<span class="seg">市值加權指數 ＝</span>
+<span class="frac"><span class="num">當日所有成分股市值</span><span class="den">指數除數（或每點對應市值）</span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li class="off-add untested">變數：當期價格＝採樣股票當期價格；<br/>當期發行股數＝採樣股票當期發行股數；<br/>基期價格＝採樣股票基期價格<span class="src-tag">書 3-2.1</span></li>
+<li class="off-add" data-q="2">臺灣加權股價指數與 <strong>S&amp;P 500</strong> 都是<strong>市值加權</strong>；臺灣以<strong>民國 55 年</strong>為基期<span class="src-tag">書 3-2.1</span></li>
+<li class="off-add">臺灣加權股價指數為避免<strong>斷層</strong>，必須<strong>調整基值</strong>。調整時機：<span class="src-tag">書 3-2.1</span>
+<ul>
+<li class="untested">(1) 新增或剔除採樣股票</li>
+<li class="untested">(2) 有償增資發行普通股</li>
+<li class="untested">(3) 公司合併，於合併後新股上市日</li>
+<li class="untested">(4) 轉換公司債轉換的債券換股權證，一併轉換普通股的上市日</li>
+<li class="untested">(5) 可轉換特別股轉換為普通股的上市日</li>
+<li class="untested">(6) 其他非交易競價而影響當期發行市值的因素</li>
+</ul>
+</li>
+</ul>
+<!-- 以下為使用者原文：股價指數編製（callout） -->
+<div class="callout-line untested">
+<strong>發行量加權計算： <br/></strong>每點市值 ＝
+                <span class="frac"><span class="num">昨日總市值</span><span class="den">昨日指數</span></span><br/>
+                今日指數 ＝
+                <span class="frac"><span class="num">今日總市值</span><span class="den">每點市值</span></span><br/>股數較多、股價較高的成分股<strong>影響較大</strong>。
+                <br/>
+<span class="arrow">➜ 指數計算兩步</span>
+</div>
+<div class="callout-line" data-q="1">
+                臺灣證交所發行量加權股價指數採<strong>市值加權</strong>方式（非算術平均）<br/>
+                臺灣指數公司編製的市值型指數（如富時臺灣指數系列）則另採「自由流通量係數」進行市值調整
+                <span class="arrow">➜ 考點注意</span>
+</div>
+</div>
+<p class="sub-label">3-2.2 價格加權股價指數</p>
+<div class="explain">
+<ul>
+<li class="off-add" data-q="3"><strong>道瓊工業指數（DJIA）</strong>是<strong>價格加權</strong>指數，編法跟臺灣加權指數不同<span class="src-tag">書 3-2.2</span></li>
+<li class="off-add" data-q="2">最單純：<strong>30 種</strong>採樣股票價格加總 ÷ 30＝平均值；<br/>實際上因股票分割、發股票股利，<strong>除數必須調整</strong>才能反映影響<span class="src-tag">書 3-2.2</span></li>
+</ul>
+</div>
+<div class="formula">
+<div class="formula-line" data-q="2">
+<span class="seg">道瓊指數 ＝</span>
+<span class="frac"><span class="num">Σ 當期樣本股票價格</span><span class="den">固定除數</span></span>
+</div>
+</div>
+<div class="explain">
+<ul>
+<li class="off-add" data-q="1">分母是<strong>固定除數</strong><span class="src-tag">書 3-2.2</span></li>
+<li class="off-add" data-q="1">發生<strong>股票分割</strong>或<strong>發股票股利（比例高於 10%）</strong>時，為免指數斷層，也要<strong>調整分母的除數</strong>，維持指數連續<span class="src-tag">書 3-2.2</span></li>
+</ul>
+</div>
+</section>

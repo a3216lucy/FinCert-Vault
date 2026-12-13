@@ -1,0 +1,571 @@
+{
+ "subjects": [
+  {
+   "id": "chuye",
+   "title": "錯題觀念白話整理",
+   "level": "初業",
+   "chapters": [
+    {
+     "id": "concept-review",
+     "oldKey": "concept-review",
+     "title": "錯題觀念白話整理",
+     "hasContent": true,
+     "qCount": 153,
+     "exCount": 0
+    }
+   ]
+  },
+  {
+   "id": "invest",
+   "title": "投資學",
+   "level": "高業",
+   "chapters": [
+    {
+     "id": "ch01-market-concepts",
+     "oldKey": "bank-investment/ch01-market-concepts",
+     "title": "1｜投資與金融市場概念",
+     "hasContent": true,
+     "qCount": 136,
+     "exCount": 4
+    },
+    {
+     "id": "ch02-fixed-income",
+     "oldKey": "bank-investment/ch02-fixed-income",
+     "title": "2｜固定收益證券分析",
+     "hasContent": true,
+     "qCount": 201,
+     "exCount": 4
+    },
+    {
+     "id": "ch03-common-stock",
+     "oldKey": "bank-investment/ch03-common-stock",
+     "title": "3｜普通股分析",
+     "hasContent": true,
+     "qCount": 61,
+     "exCount": 6
+    },
+    {
+     "id": "ch04-technical-analysis",
+     "oldKey": "bank-investment/ch04-technical-analysis",
+     "title": "4｜證券投資技術分析",
+     "hasContent": true,
+     "qCount": 167,
+     "exCount": 0
+    },
+    {
+     "id": "ch05-fundamental-analysis",
+     "oldKey": "bank-investment/ch05-fundamental-analysis",
+     "title": "5｜證券投資基本分析",
+     "hasContent": true,
+     "qCount": 157,
+     "exCount": 0
+    },
+    {
+     "id": "ch06-portfolio-analysis",
+     "oldKey": "bank-investment/ch06-portfolio-analysis",
+     "title": "6｜投資組合分析",
+     "hasContent": true,
+     "qCount": 99,
+     "exCount": 4
+    },
+    {
+     "id": "ch07-capital-market-theory",
+     "oldKey": "bank-investment/ch07-capital-market-theory",
+     "title": "7｜資本市場理論",
+     "hasContent": true,
+     "qCount": 133,
+     "exCount": 4
+    },
+    {
+     "id": "ch08-portfolio-management",
+     "oldKey": "bank-investment/ch08-portfolio-management",
+     "title": "8｜投資組合管理",
+     "hasContent": true,
+     "qCount": 126,
+     "exCount": 0
+    },
+    {
+     "id": "ch09-derivatives",
+     "oldKey": "bank-investment/ch09-derivatives",
+     "title": "9｜衍生性金融商品",
+     "hasContent": true,
+     "qCount": 80,
+     "exCount": 0
+    }
+   ]
+  },
+  {
+   "id": "bank-fin",
+   "title": "財務分析",
+   "level": "高業",
+   "chapters": [
+    {
+     "id": "ch01-tools",
+     "oldKey": "bank-fin/ch01-tools",
+     "title": "1｜財務報表分析的工具與技術概要",
+     "hasContent": true,
+     "qCount": 79,
+     "exCount": 0
+    },
+    {
+     "id": "ch02-liquidity",
+     "oldKey": "bank-fin/ch02-liquidity",
+     "title": "2｜流動資產、負債與短期流動性分析",
+     "hasContent": true,
+     "qCount": 91,
+     "exCount": 2
+    },
+    {
+     "id": "ch03-cashflow",
+     "oldKey": "bank-fin/ch03-cashflow",
+     "title": "3｜現金流量分析及財務預測",
+     "hasContent": true,
+     "qCount": 84,
+     "exCount": 0
+    },
+    {
+     "id": "ch04-noncurrent",
+     "oldKey": "bank-fin/ch04-noncurrent",
+     "title": "4｜非流動資產、負債及權益",
+     "hasContent": true,
+     "qCount": 128,
+     "exCount": 1
+    },
+    {
+     "id": "ch05-capital-structure",
+     "oldKey": "bank-fin/ch05-capital-structure",
+     "title": "5｜資本結構及償債能力分析",
+     "hasContent": true,
+     "qCount": 65,
+     "exCount": 0
+    },
+    {
+     "id": "ch06-roi-efficiency",
+     "oldKey": "bank-fin/ch06-roi-efficiency",
+     "title": "6｜投資報酬率及資產運用效率的分析",
+     "hasContent": true,
+     "qCount": 58,
+     "exCount": 0
+    },
+    {
+     "id": "ch07-profit-analysis",
+     "oldKey": "bank-fin/ch07-profit-analysis",
+     "title": "7｜損益分析",
+     "hasContent": true,
+     "qCount": 150,
+     "exCount": 4
+    },
+    {
+     "id": "ch08-eps",
+     "oldKey": "bank-fin/ch08-eps",
+     "title": "8｜每股盈餘的計算與評估",
+     "hasContent": true,
+     "qCount": 47,
+     "exCount": 3
+    },
+    {
+     "id": "ch09-earnings-forecast",
+     "oldKey": "bank-fin/ch09-earnings-forecast",
+     "title": "9｜盈餘的評估及預測",
+     "hasContent": true,
+     "qCount": 39,
+     "exCount": 0
+    },
+    {
+     "id": "ch10-financial-mgmt",
+     "oldKey": "bank-fin/ch10-financial-mgmt",
+     "title": "10｜財務管理",
+     "hasContent": true,
+     "qCount": 178,
+     "exCount": 6
+    },
+    {
+     "id": "ch11-consolidated",
+     "oldKey": "bank-fin/ch11-consolidated",
+     "title": "11｜關係企業三書表之編製",
+     "hasContent": true,
+     "qCount": 25,
+     "exCount": 0
+    }
+   ]
+  },
+  {
+   "id": "inv-extra",
+   "title": "補充題｜投資學",
+   "level": "高業",
+   "chapters": [
+    {
+     "id": "ch01-investment-tools",
+     "oldKey": "investment/ch01-investment-tools",
+     "title": "1｜各類投資工具",
+     "hasContent": false,
+     "qCount": 8,
+     "exCount": 0
+    },
+    {
+     "id": "ch02-bond-features",
+     "oldKey": "investment/ch02-bond-features",
+     "title": "2｜債券特性與種類",
+     "hasContent": false,
+     "qCount": 7,
+     "exCount": 0
+    },
+    {
+     "id": "ch03-bond-duration",
+     "oldKey": "investment/ch03-bond-duration",
+     "title": "3｜債券存續期間與價格",
+     "hasContent": false,
+     "qCount": 8,
+     "exCount": 0
+    },
+    {
+     "id": "ch04-stock-valuation",
+     "oldKey": "investment/ch04-stock-valuation",
+     "title": "4｜股價評估與報酬率",
+     "hasContent": false,
+     "qCount": 36,
+     "exCount": 0
+    },
+    {
+     "id": "ch05-technical-analysis",
+     "oldKey": "investment/ch05-technical-analysis",
+     "title": "5｜股票技術分析",
+     "hasContent": false,
+     "qCount": 15,
+     "exCount": 0
+    },
+    {
+     "id": "ch06-risk-capm",
+     "oldKey": "investment/ch06-risk-capm",
+     "title": "6｜風險指標與 CAPM",
+     "hasContent": false,
+     "qCount": 45,
+     "exCount": 0
+    },
+    {
+     "id": "ch07-cml-sml",
+     "oldKey": "investment/ch07-cml-sml",
+     "title": "7｜E(R)、CML、SML",
+     "hasContent": false,
+     "qCount": 14,
+     "exCount": 0
+    },
+    {
+     "id": "ch08-efficient-market",
+     "oldKey": "investment/ch08-efficient-market",
+     "title": "8｜投資態度、策略與效率市場",
+     "hasContent": false,
+     "qCount": 21,
+     "exCount": 0
+    },
+    {
+     "id": "ch09-derivatives",
+     "oldKey": "investment/ch09-derivatives",
+     "title": "9｜衍生性金融商品與選擇權",
+     "hasContent": false,
+     "qCount": 8,
+     "exCount": 0
+    },
+    {
+     "id": "ch10-economic-indicators",
+     "oldKey": "investment/ch10-economic-indicators",
+     "title": "10｜經濟指標與貨幣政策",
+     "hasContent": false,
+     "qCount": 30,
+     "exCount": 0
+    }
+   ]
+  },
+  {
+   "id": "fin-extra",
+   "title": "補充題｜財務分析",
+   "level": "高業",
+   "chapters": [
+    {
+     "id": "ch01-accounting-basics",
+     "oldKey": "finance/ch01-accounting-basics",
+     "title": "1｜會計觀念、原則與三大報表",
+     "hasContent": false,
+     "qCount": 1,
+     "exCount": 0
+    },
+    {
+     "id": "ch02-current-assets",
+     "oldKey": "finance/ch02-current-assets",
+     "title": "2｜資產類別－流動資產",
+     "hasContent": false,
+     "qCount": 27,
+     "exCount": 0
+    },
+    {
+     "id": "ch03-noncurrent-assets",
+     "oldKey": "finance/ch03-noncurrent-assets",
+     "title": "3｜資產類別－非流動資產",
+     "hasContent": false,
+     "qCount": 18,
+     "exCount": 0
+    },
+    {
+     "id": "ch04-liabilities",
+     "oldKey": "finance/ch04-liabilities",
+     "title": "4｜負債類別",
+     "hasContent": false,
+     "qCount": 3,
+     "exCount": 0
+    },
+    {
+     "id": "ch05-equity",
+     "oldKey": "finance/ch05-equity",
+     "title": "5｜權益類別",
+     "hasContent": false,
+     "qCount": 2,
+     "exCount": 0
+    },
+    {
+     "id": "ch06-income-statement",
+     "oldKey": "finance/ch06-income-statement",
+     "title": "6｜綜合損益表",
+     "hasContent": false,
+     "qCount": 2,
+     "exCount": 0
+    },
+    {
+     "id": "ch07-leverage",
+     "oldKey": "finance/ch07-leverage",
+     "title": "7｜損益兩平與槓桿比率",
+     "hasContent": false,
+     "qCount": 1,
+     "exCount": 0
+    },
+    {
+     "id": "ch09-cash-flow",
+     "oldKey": "finance/ch09-cash-flow",
+     "title": "9｜現金流量表",
+     "hasContent": false,
+     "qCount": 20,
+     "exCount": 0
+    },
+    {
+     "id": "ch10-statement-analysis",
+     "oldKey": "finance/ch10-statement-analysis",
+     "title": "10｜財報編制與分析方法",
+     "hasContent": false,
+     "qCount": 2,
+     "exCount": 0
+    },
+    {
+     "id": "ch11-capital-budgeting",
+     "oldKey": "finance/ch11-capital-budgeting",
+     "title": "11｜投資融資決策與租賃",
+     "hasContent": false,
+     "qCount": 2,
+     "exCount": 0
+    },
+    {
+     "id": "ch12-ratios",
+     "oldKey": "finance/ch12-ratios",
+     "title": "12｜財務比率分析",
+     "hasContent": false,
+     "qCount": 19,
+     "exCount": 0
+    }
+   ]
+  },
+  {
+   "id": "reg-extra",
+   "title": "補充題｜法規",
+   "level": "高業",
+   "chapters": [
+    {
+     "id": "ch01-extra",
+     "oldKey": "reg-extra/ch01-extra",
+     "title": "你原本整理、官方沒有的",
+     "hasContent": false,
+     "qCount": 7,
+     "exCount": 0
+    }
+   ]
+  },
+  {
+   "id": "bank-reg",
+   "title": "證券法規與實務",
+   "level": "高業",
+   "chapters": [
+    {
+     "id": "a01-general",
+     "oldKey": "bank-reg/a01-general",
+     "title": "法規篇 1｜總則",
+     "hasContent": true,
+     "qCount": 155,
+     "exCount": 0
+    },
+    {
+     "id": "a02-issuance-mgmt",
+     "oldKey": "bank-reg/a02-issuance-mgmt",
+     "title": "法規篇 2｜發行市場管理",
+     "hasContent": true,
+     "qCount": 169,
+     "exCount": 0
+    },
+    {
+     "id": "a03-insider",
+     "oldKey": "bank-reg/a03-insider",
+     "title": "法規篇 3｜公開發行公司發行人與內部人之義務",
+     "hasContent": true,
+     "qCount": 84,
+     "exCount": 0
+    },
+    {
+     "id": "a04-securities-firms",
+     "oldKey": "bank-reg/a04-securities-firms",
+     "title": "法規篇 4｜證券商之管理",
+     "hasContent": true,
+     "qCount": 126,
+     "exCount": 0
+    },
+    {
+     "id": "a05-trading-mgmt",
+     "oldKey": "bank-reg/a05-trading-mgmt",
+     "title": "法規篇 5｜交易市場管理",
+     "hasContent": true,
+     "qCount": 108,
+     "exCount": 0
+    },
+    {
+     "id": "a06-fund-mgmt",
+     "oldKey": "bank-reg/a06-fund-mgmt",
+     "title": "法規篇 6｜基金管理",
+     "hasContent": true,
+     "qCount": 131,
+     "exCount": 0
+    },
+    {
+     "id": "a07-arbitration",
+     "oldKey": "bank-reg/a07-arbitration",
+     "title": "法規篇 7｜仲裁",
+     "hasContent": true,
+     "qCount": 40,
+     "exCount": 0
+    },
+    {
+     "id": "b01-market-overview",
+     "oldKey": "bank-reg/b01-market-overview",
+     "title": "實務篇 1｜證券市場概要",
+     "hasContent": true,
+     "qCount": 43,
+     "exCount": 0
+    },
+    {
+     "id": "b02-registration",
+     "oldKey": "bank-reg/b02-registration",
+     "title": "實務篇 2｜募集發行有價證券之登錄制度",
+     "hasContent": true,
+     "qCount": 45,
+     "exCount": 0
+    },
+    {
+     "id": "b03-disclosure",
+     "oldKey": "bank-reg/b03-disclosure",
+     "title": "實務篇 3｜證券市場公開資訊",
+     "hasContent": true,
+     "qCount": 47,
+     "exCount": 0
+    },
+    {
+     "id": "b04-underwriting",
+     "oldKey": "bank-reg/b04-underwriting",
+     "title": "實務篇 4｜承銷制度",
+     "hasContent": true,
+     "qCount": 46,
+     "exCount": 0
+    },
+    {
+     "id": "b05-overseas",
+     "oldKey": "bank-reg/b05-overseas",
+     "title": "實務篇 5｜發行海外有價證券",
+     "hasContent": true,
+     "qCount": 21,
+     "exCount": 0
+    },
+    {
+     "id": "b06-products",
+     "oldKey": "bank-reg/b06-products",
+     "title": "實務篇 6｜證券市場之商品",
+     "hasContent": true,
+     "qCount": 61,
+     "exCount": 0
+    },
+    {
+     "id": "b07-ownership",
+     "oldKey": "bank-reg/b07-ownership",
+     "title": "實務篇 7｜股權管理與收購",
+     "hasContent": true,
+     "qCount": 47,
+     "exCount": 0
+    },
+    {
+     "id": "b08-share-affairs",
+     "oldKey": "bank-reg/b08-share-affairs",
+     "title": "實務篇 8｜股務處理",
+     "hasContent": true,
+     "qCount": 29,
+     "exCount": 0
+    },
+    {
+     "id": "b09-exchange",
+     "oldKey": "bank-reg/b09-exchange",
+     "title": "實務篇 9｜集中市場",
+     "hasContent": true,
+     "qCount": 136,
+     "exCount": 0
+    },
+    {
+     "id": "b10-otc",
+     "oldKey": "bank-reg/b10-otc",
+     "title": "實務篇 10｜店頭市場",
+     "hasContent": true,
+     "qCount": 116,
+     "exCount": 0
+    },
+    {
+     "id": "b11-margin",
+     "oldKey": "bank-reg/b11-margin",
+     "title": "實務篇 11｜信用交易",
+     "hasContent": true,
+     "qCount": 61,
+     "exCount": 0
+    },
+    {
+     "id": "b12-funds",
+     "oldKey": "bank-reg/b12-funds",
+     "title": "實務篇 12｜基金",
+     "hasContent": true,
+     "qCount": 40,
+     "exCount": 0
+    },
+    {
+     "id": "b13-tax-fees",
+     "oldKey": "bank-reg/b13-tax-fees",
+     "title": "實務篇 13｜稅賦與必要費用",
+     "hasContent": true,
+     "qCount": 16,
+     "exCount": 2
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "beginner-guide",
+   "title": "導讀"
+  },
+  {
+   "id": "memory-tips",
+   "title": "記憶技巧與口訣"
+  },
+  {
+   "id": "formulas",
+   "title": "常用公式整理"
+  }
+ ]
+}

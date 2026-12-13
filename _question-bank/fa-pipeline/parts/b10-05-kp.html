@@ -1,0 +1,207 @@
+<!-- CHAPTER 10 財務管理 -->
+          <section class="unit">
+            <div class="unit-head"><h2>10-3.5 利潤指數法</h2></div>
+            <div class="explain">
+              <p class="sub-label">利潤指數（PI）</p>
+              <ul>
+                <li><strong>利潤指數</strong>＝
+                  <span class="frac"><span class="num">各期現金流量折現值的總和（Σ C<sub>t</sub>／(1＋折現率)<sup>t</sup>，t＝1～T）</span><span class="den">－期初投資金額（－C<sub>0</sub>）</span></span>
+                </li>
+                <li>分母是期初投資金額；因 C<sub>0</sub> 為負，故在其前加負號</li>
+                <li>意義：期初每投資一元所獲得報酬（現金流量）之現值</li>
+              </ul>
+              <p class="sub-label">決策準則</p>
+              <div class="tbl-wrap">
+                <table>
+                  <thead><tr><th>利潤指數</th><th>淨現值</th><th>決策</th></tr></thead>
+                  <tbody>
+                    <tr><td>大於 1</td><td>為正</td><td>可考慮接受</td></tr>
+                    <tr><td>小於 1</td><td>為負</td><td>考慮拒絕</td></tr>
+                    <tr><td>等於 1</td><td>為零</td><td>接受或拒絕均可</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul>
+                <li>沒有資本限額、且計畫之間互相獨立（非互斥）時，利潤指數法與淨現值法的接受／拒絕決策<strong>一致</strong></li>
+                <li>計畫<strong>互斥</strong>時，兩法的決策可能不一樣，特別是各計畫期初投入金額不同時</li>
+              </ul>
+            </div>
+          </section>
+          <section class="unit">
+            <div class="unit-head"><h2>10-4 資金成本率的估計</h2></div>
+            <div class="explain">
+              <ul>
+                <li><strong>資金成本率</strong>：投資人要求的報酬率</li>
+                <li>無風險計畫的現金流量，應以無風險情況下投資人要求的報酬率（如定存利率）折現</li>
+                <li>有風險的投資計畫，現金流量應以投資人考慮風險後所要求的期望報酬率折現</li>
+              </ul>
+              <p class="sub-label">10-4.1 風險與報酬率</p>
+              <ul>
+                <li>投資決策考慮的因素：<strong>期望報酬率</strong>（報酬率的期望值）與<strong>風險</strong></li>
+                <li>多半假設投資人喜歡高報酬率但不喜歡風險，故風險愈大，要求的期望報酬愈大</li>
+                <li>投資人基於風險分攤考量，會同時投資多種證券，因此關心的是整個投資組合的期望報酬率與風險</li>
+              </ul>
+              <p class="sub-label">10-4.2 投資組合報酬率與風險之分析</p>
+              <p class="sub-label">投資組合的期望報酬率：個別證券期望報酬率的加權平均（權數為資金分配於各證券的比率）</p>
+              <ul>
+                <li><strong>投資組合期望報酬率</strong>＝Σ（<strong>資金權重</strong>×<strong>個別證券期望報酬率</strong>），加總 i＝1～N（N 為組合內證券種數）</li>
+              </ul>
+              <p class="sub-label">投資組合的風險：變異數或標準差</p>
+              <ul>
+                <li><strong>投資組合變異數</strong>＝ΣΣ（權重<sub>i</sub>×權重<sub>j</sub>×共變數<sub>ij</sub>），i、j 各加總 1～N</li>
+                <li><strong>共變數</strong>（i 證券與 j 證券報酬率）＝E｛［i 報酬率－E(i 報酬率)］［j 報酬率－E(j 報酬率)］｝</li>
+                <li>當 i＝j 時，共變數即為該證券報酬率的<strong>變異數</strong></li>
+                <li><strong>相關係數</strong>＝
+                  <span class="frac"><span class="num">i 與 j 的共變數</span><span class="den">i 的標準差×j 的標準差</span></span>
+                </li>
+                <li>可改寫：投資組合變異數＝ΣΣ（權重<sub>i</sub>×權重<sub>j</sub>×相關係數<sub>ij</sub>×標準差<sub>i</sub>×標準差<sub>j</sub>）</li>
+              </ul>
+              <div class="tbl-wrap">
+                <table>
+                  <thead><tr><th>相關係數</th><th>意義與效果</th></tr></thead>
+                  <tbody>
+                    <tr><td>範圍</td><td>介於 －1 到 ＋1 之間</td></tr>
+                    <tr><td>＋1</td><td>兩證券報酬率<strong>完全正相關</strong>；組合標準差＝個別證券標準差的加權平均（權數即資金權重）</td></tr>
+                    <tr><td>－1</td><td>兩證券報酬率<strong>完全負相關</strong>；選擇適當權重，可將風險完全分散掉，標準差為零</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="sub-label">10-4.3 風險與期望報酬率間的關係</p>
+              <div class="tbl-wrap">
+                <table>
+                  <thead><tr><th>風險種類</th><th>內容</th><th>可否分散</th></tr></thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>系統性風險</strong></td>
+                      <td>個別證券報酬率受整體市場波動而波動的部分；成因包括投資人對未來整體經濟表現看法改變、預期通貨膨脹率改變、實質利率改變等</td>
+                      <td>影響整個市場，<strong>無法</strong>藉形成投資組合消除</td>
+                    </tr>
+                    <tr>
+                      <td><strong>非系統性風險</strong></td>
+                      <td>個別公司獨有的風險，例如管理人員決策好壞、罷工或火災發生等</td>
+                      <td>通常<strong>可以</strong>透過形成投資組合消除</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul>
+                <li>投資組合的變異數共有 N² 項，其中 N(N－1) 個是共變數，只有 N 個是變異數</li>
+                <li>衡量一證券報酬率的風險時，主要關心其與其他證券報酬率的<strong>相關情形</strong>，不需考慮其本身的變異程度；Sharpe 提出的「<strong>貝它</strong>（beta）」即此想法的體現</li>
+                <li>貝它衡量的是<strong>系統性風險</strong>，是證券報酬率與整個市場報酬率相關程度的指標；此處的投資組合指整個市場中所有可供投資的對象</li>
+                <li>貝它愈大，表示證券愈易受市場影響，系統性風險也愈大</li>
+              </ul>
+              <p class="sub-label">貝它的定義</p>
+              <ul>
+                <li><strong>貝它</strong>＝
+                  <span class="frac"><span class="num">證券 i 報酬率與市場報酬率的共變數</span><span class="den">市場報酬率的變異數</span></span>
+                </li>
+                <li>另由相關係數定義：<strong>貝它</strong>＝<strong>相關係數</strong>（證券 i 與市場）×
+                  <span class="frac"><span class="num">證券 i 報酬率的標準差</span><span class="den">市場報酬率的標準差</span></span>
+                </li>
+              </ul>
+              <p class="sub-label">資本資產定價模式（CAPM，Capital Asset Pricing Model）</p>
+              <ul>
+                <li>由 Sharpe、Lintner、Treynor、Mossin 推導；假設投資人不喜歡風險，故貝它愈大，投資人要求的報酬也愈高</li>
+                <li><strong>證券期望報酬率</strong>＝<strong>無風險利率</strong>＋<strong>貝它</strong>×（<strong>市場期望報酬率</strong>－<strong>無風險利率</strong>）</li>
+                <li>投資人嫌惡風險時，市場期望報酬率大於無風險利率，因此貝它愈大，期望報酬率也愈大，反之亦然</li>
+                <li>貝它為<strong>負</strong>的股票：報酬率與市場報酬率反向（經濟良好時表現較差，不景氣時反而表現較佳）；對嫌惡風險的投資人是絕佳投資對象，需求高、價錢高，期望報酬率因而較低</li>
+                <li>貝它小到為負的股票幾乎不存在，表示系統性風險是無法分散掉的</li>
+              </ul>
+            </div>
+          </section>
+          <section class="unit">
+            <div class="unit-head"><h2>10-5 融資決策</h2></div>
+            <div class="explain">
+              <ul>
+                <li>前面多假設投資所需資金來自自有資金（權益資金）；本節探討各種資金來源及籌資方式對公司價值或普通股權益價值的影響</li>
+              </ul>
+              <p class="sub-label">10-5.1 長期資金的來源</p>
+              <ul>
+                <li>主要來源：中長期貸款、附息公司債、可轉換公司債、特別股、普通股等</li>
+                <li><strong>權益</strong>：最主要、最基本的資金來源；含股本、資本公積，以及累積未發放的盈餘（<strong>保留盈餘</strong>）；分為普通股股東權益與特別股股東權益</li>
+                <li><strong>特別股</strong>：報酬主要依特別股股利率及面額計算股息，數字常固定，類似債券利息；可附特殊權利，如可轉換為普通股者稱<strong>可轉換特別股</strong>，可要求公司贖回者稱<strong>可贖回特別股</strong></li>
+                <li><strong>負債</strong>：債權人報酬一般固定；發行負債所付利息屬公司費用，可減少所得稅負擔，稱為<strong>稅盾</strong>（兩稅合一實施前確有節稅效果）</li>
+                <li>發行股票，無論普通股或特別股，所發放的股利並非費用，<strong>不可節稅</strong></li>
+                <li>兩稅合一實施後，節稅效果的多寡需考慮公司與個人所得稅稅率大小；整體而言，兩稅合一實施後，公司舉債節稅的效果較實施前下降</li>
+              </ul>
+              <p class="sub-label">10-5.2 融資方式的選擇：1. 莫米（Modigliani and Miller，MM）理論</p>
+              <ul>
+                <li>資本市場<strong>完美</strong>時，MM 證明：投資計畫決定後，不管用何種方式融資，公司整體價值都一樣</li>
+                <li>關鍵假設：無論公司未來現金流量如何切割，不影響投資人最終的消費選擇；公司與個人均可依無風險利率無限制地借貸</li>
+                <li><strong>完美資本市場</strong>：完全競爭、沒有人能透過交易影響市場價格；沒有各種稅捐（含營利事業所得稅）及手續費；並包含上述現金流量切割不影響投資人消費選擇的假設</li>
+                <li><strong>MM 第一定理</strong>：公司的價值不會隨公司的融資方式（舉債、發行股票或其他融資工具）而改變</li>
+                <li>舉債增加權益的期望報酬率，但也增加股東報酬的風險，風險增加恰好抵銷期望報酬率增加，故股東福利並未因舉債而改變</li>
+              </ul>
+              <p class="sub-label">不考慮營利事業所得稅及個人綜合所得稅時的公式</p>
+              <ul>
+                <li><strong>公司資產期望報酬率</strong>（加權平均資金成本率）＝
+                  <span class="frac"><span class="num">負債市價</span><span class="den">負債市價＋權益市價</span></span>×<strong>負債期望報酬率</strong>＋
+                  <span class="frac"><span class="num">權益市價</span><span class="den">負債市價＋權益市價</span></span>×<strong>權益期望報酬率</strong>
+                </li>
+                <li>MM 第一定理下，公司價值固定，不隨融資方式改變</li>
+                <li><strong>MM 第二定理</strong>：<strong>權益期望報酬率</strong>＝<strong>資產期望報酬率</strong>＋
+                  <span class="frac"><span class="num">負債市價</span><span class="den">權益市價</span></span>×（<strong>資產期望報酬率</strong>－<strong>負債期望報酬率</strong>）</li>
+                <li>權益的資金成本隨負債對權益比率增加而增加；舉債愈多，風險愈高，股東要求的報酬率也愈高</li>
+                <li><strong>資產貝它</strong>＝
+                  <span class="frac"><span class="num">負債市價</span><span class="den">負債市價＋權益市價</span></span>×<strong>負債貝它</strong>＋
+                  <span class="frac"><span class="num">權益市價</span><span class="den">負債市價＋權益市價</span></span>×<strong>權益貝它</strong>
+                </li>
+                <li>移項：<strong>權益貝它</strong>＝<strong>資產貝它</strong>＋
+                  <span class="frac"><span class="num">負債市價</span><span class="den">權益市價</span></span>×（<strong>資產貝它</strong>－<strong>負債貝它</strong>）</li>
+                <li>負債比率愈高，權益報酬率的貝它愈大，對應的權益期望報酬率也愈大</li>
+                <li>負債無風險時，負債貝它為零：<strong>資產貝它</strong>＝
+                  <span class="frac"><span class="num">權益市價</span><span class="den">負債市價＋權益市價</span></span>×<strong>權益貝它</strong></li>
+              </ul>
+              <p class="sub-label">2. 考慮營利事業所得稅，但不考慮個人綜合所得稅</p>
+              <ul>
+                <li>兩稅合一實施前：舉債利息可自課稅所得中扣除，股利則不是公司費用，不能扣除；以下先討論此情況，並假設不考慮個人綜合所得稅</li>
+                <li>舉債的節稅效果＝<strong>邊際稅率</strong>×利息給付（負債利率×本金），稱為每期的<strong>稅盾效果</strong>，未來每期均發生</li>
+                <li>以負債利率折現，各期稅盾現值總和：<strong>稅盾的現值</strong>＝
+                  <span class="frac"><span class="num">稅盾（稅率×負債利率×負債本金）</span><span class="den">負債利率</span></span>＝<strong>稅率×負債本金</strong></li>
+                <li>假設各期現金流量期望值相同（永續年金）、公司沒有成長機會，股東在未舉債時要求的期望報酬率為資產報酬率：</li>
+                <li><strong>公司價值</strong>＝
+                  <span class="frac"><span class="num">每期現金流量</span><span class="den">資產報酬率</span></span>＋<strong>稅率×負債本金</strong>，稱為<strong>調整後現值（APV）</strong></li>
+                <li>右邊第一項為不舉債時公司的價值；第二項是舉債帶來的價值（稅盾的價值）</li>
+              </ul>
+              <div class="callout-line">
+                <span class="arrow">➜ 舉債的壞處</span>
+                由公式看似舉債愈多愈好、最好百分之百融資，與實際不符，因為忽略舉債的壞處：
+              </div>
+              <ul>
+                <li><strong>破產的直接成本</strong>：破產時發生的法律成本等</li>
+                <li><strong>破產的間接成本</strong>：公司因宣告破產而使營運受影響所帶來的成本等</li>
+                <li><strong>代理成本</strong>：公司雖未破產，但舉債甚多（接近破產）時，經營人員（代理人）可能做對債權人不利的事；債權人事先預知而要求較高利率，最後必須擔負成本的仍是普通股股東</li>
+                <li>因此調整後現值公式應再減去<strong>財務危機所帶來的期望損失</strong>，其效果隨負債比率增加而提高，與稅盾效果剛好相反；故最佳負債比率應是<strong>不高不低</strong>，而非極端的零或一</li>
+              </ul>
+              <p class="sub-label">有營利事業所得稅時的加權平均資金成本（WACC）</p>
+              <ul>
+                <li><strong>加權平均資金成本</strong>（WACC）＝
+                  <span class="frac"><span class="num">權益市價</span><span class="den">公司價值</span></span>×<strong>權益資金成本</strong>＋
+                  <span class="frac"><span class="num">負債市價</span><span class="den">公司價值</span></span>×<strong>負債資金成本</strong>×（1－稅率）</li>
+                <li>與不考慮所得稅的差別僅在負債項多乘（1－稅率），因利息費用可節稅</li>
+                <li>負債為零時，WACC＝權益資金成本＝資產報酬率（為常數）</li>
+                <li>WACC 與權益報酬率均隨舉債多寡而改變：WACC 與負債比率為<strong>反向</strong>關係，權益報酬率為<strong>正向</strong>關係</li>
+                <li>公司價值會隨資本結構改變，故前述第一定理不成立</li>
+                <li><strong>權益資金成本</strong>（有舉債）＝<strong>資產報酬率</strong>＋（<strong>資產報酬率</strong>－<strong>負債資金成本</strong>）×（1－稅率）×
+                  <span class="frac"><span class="num">負債市價</span><span class="den">權益市價</span></span></li>
+                <li>WACC 與未舉債時權益資金成本（資產報酬率）的關係：<strong>WACC</strong>＝<strong>資產報酬率</strong>×
+                  （1－稅率×<span class="frac"><span class="num">負債市價</span><span class="den">公司價值</span></span>）</li>
+                <li><strong>有舉債貝它</strong>＝<strong>未舉債貝它</strong>×［1＋（1－稅率）×
+                  <span class="frac"><span class="num">負債市價</span><span class="den">權益市價</span></span>］</li>
+              </ul>
+              <p class="sub-label">3. Miles 及 Ezzel（ME）的模型</p>
+              <ul>
+                <li>MM 假設未來現金流量為<strong>永續年金</strong>，且舉債金額固定、不隨公司價值變化</li>
+                <li>ME 放鬆假設：現金流量發生期間可為有限，型態不必為年金；舉債金額與公司整體價值的比率為<strong>固定常數</strong>（公司價值變大時，舉債金額成比例增加，反之減少），較符合實際</li>
+                <li>在連續非離散期間假設下，ME 證明：</li>
+                <li><strong>WACC</strong>＝
+                  <span class="frac"><span class="num">權益市價</span><span class="den">公司價值</span></span>×<strong>權益資金成本</strong>＋<strong>負債資金成本</strong>×（1－稅率）×
+                  <span class="frac"><span class="num">負債市價</span><span class="den">公司價值</span></span>，也可寫為 <strong>WACC</strong>＝<strong>資產報酬率</strong>－<strong>負債資金成本</strong>×<strong>稅率</strong>×
+                  <span class="frac"><span class="num">負債市價</span><span class="den">公司價值</span></span></li>
+                <li><strong>權益資金成本</strong>＝<strong>資產報酬率</strong>＋（<strong>資產報酬率</strong>－<strong>負債資金成本</strong>）×
+                  <span class="frac"><span class="num">負債市價</span><span class="den">權益市價</span></span></li>
+                <li>舉債與未舉債貝它的關係：<strong>有舉債貝它</strong>＝<strong>未舉債貝它</strong>×（1＋<span class="frac"><span class="num">負債市價</span><span class="den">權益市價</span></span>）（延續自 p372 首行；各符號意義與前小節相同）</li>
+              </ul>
+            </div>
+          </section>
+          <!-- FIGURE p362-371: 本批頁面無圖表，僅有公式 -->

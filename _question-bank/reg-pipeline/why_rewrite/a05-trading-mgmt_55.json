@@ -1,0 +1,164 @@
+{
+ "bank-reg/a05-trading-mgmt:書 p.261 第 55 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商辦理融資融券的財務條件之一：自有資本適足比率門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>申請日前半年自有資本適足比率須不低於百分之一百五十，低於就不能辦。其他選項的數字都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.261 第 56 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>申請辦理融資融券的證券商，淨值有最低門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>最近期會計師查核簽證的財務報告淨值要達新臺幣二億元。其他金額都不是門檻。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.261 第 57 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>自辦融資融券的證券商，對客戶融資、融券有總額上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>融資總金額與融券總金額，分別不得超過淨值的百分之二百五十，也就是 2.5 倍。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.261 第 58 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>單一股票的融資與融券出借，上限不同。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>融券加上有價證券借貸出借的合計，不得超過淨值百分之五。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>單一股票融資上限是淨值百分之十；融券加出借合計是百分之五。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.261 第 59 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>客戶融券賣出價款與融券保證金，只能用在法定用途。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>可作融資資金來源、向證金事業轉融通證券的擔保、銀行存款等；向金融機構轉融通當擔保不在允許範圍，所以選它。其餘三項都是允許的運用。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.262 第 60 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>我國信用交易採雙軌制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>由證券金融公司與自辦融資融券的證券商共同辦理：證金公司直接對投資人融資融券，自辦券商資金或券不足時再向證金公司轉融通。銀行代辦、單一機構獨占都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.262 第 61 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>能與證交所訂立使用集中市場契約的，只有經紀商與自營商。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>承銷商不直接在集中市場交易，所以不在內。含承銷商的選項都錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.262 第 62 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>櫃買市場證券商繳存的給付結算基金，採共同責任制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>各證券商繳存的基金共同負責，並設基金管理委員會。分別責任與比率責任都不是規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.262 第 63 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>集中市場買賣債權對交割結算基金的受償順位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>順序是證券交易所、委託人，最後才是證券經紀商與自營商，即甲、丙、乙。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>委託人排在經紀商、自營商之前。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.263 第 64 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>買賣一方不履行交付時，交易所指定他人代為交付，差額與費用的賠付來源。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>價金差額及一切費用，交易所應先動用交割結算基金代償。賠償準備金、營業保證金是基金不足時的後續來源，經手費不是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.263 第 65 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>集保事業的參加人有法定範圍。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>包括證券交易所、證券商、證券金融事業等機構；一般投資人不是參加人，投資人是透過證券商開戶。所以含甲的選項都錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.263 第 66 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商入會制度是強制入會。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證券商不加入同業公會就不得開業，所以是強制入會，不能任意、選擇或隨時退出。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.264 第 67 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所為發揮公益功能，董監事有一定比例由主管機關指派專家。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>至少三分之一，由主管機關指派非股東的有關專家擔任。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.264 第 68 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>各證券機構的組織型態不同。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>櫃檯買賣中心是財團法人，不是公司組織；證交所、證券商、集保結算所都是股份有限公司。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.264 第 69 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證交所的業務是提供集中交易市場，買賣方式以競價為主。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>集中市場的主要買賣方式是競價，不是議價，所以（4）敘述錯誤，題目問錯誤者選它。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.264 第 70 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證交所組織分會員制與公司制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>臺灣證券交易所目前是公司制，不是會員制，也不是財團法人。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.264 第 71 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>每一證券交易所開設的集中交易市場數量有限制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>每一證券交易所以開設一個集中交易市場為限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.264 第 72 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會員制交易所的會員資格以自營商和經紀商為限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>承銷商不能當會員，所以只有甲、丙。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.265 第 73 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>會員制交易所的會員人數下限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>會員不得少於七人。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.265 第 74 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所的組織與股票規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>組織以股份有限公司為限，（1）正確。（2）（4）錯：其股票不得在自己或他人開設的集中市場上市。（3）錯：存續期間不得逾十年，不是二十年。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>公司制交易所存續期間是十年（可申請延長），股票不得上市。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.265 第 75 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所為發揮公益功能，董監事有一定比例由主管機關指派專家。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>至少三分之一，由主管機關指派非股東的有關專家擔任。其他比例都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.265 第 76 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所發行股票的型式限制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>不得發行無記名股票，所以只能發行記名股票。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.266 第 77 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>經紀商違反交易所章則時，交易所可採的處置。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>依契約可令繳納違約金、停止或限制買賣、或終止契約，三種都可以，所以選皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.266 第 78 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證交所依法要訂定的規範。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>要訂定上市審查準則與上市契約準則報主管機關核定，也要建立市場監視制度辦法，三者都是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.266 第 79 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>集中市場買賣債權對交割結算基金的受償順序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>順序是證券交易所最優先，其次委託人，最後是經紀商與自營商。所以交易所為最優先者正確。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>順序：交易所、委託人、經紀商與自營商。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.266 第 80 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市證券原則上須在集中市場買賣，私人間直接讓受有例外。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>數量不超過一個成交單位，且前後兩次相隔不少於三個月。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.267 第 81 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>秩序罰是以罰鍰處罰的行政罰。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>交易所因不可抗拒事故臨時停止集會，未向主管機關申報，處罰鍰，屬行政罰。其他選項涉及未經核准募集、未經核准經營、以核准宣傳保證價值，屬刑事責任。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.267 第 82 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>買賣一方不履行交付義務時的處理程序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>由證券交易所指定其他經紀商或自營商代為交付，不是由同業公會處理，也不是交易所自己先交付。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.267 第 83 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>不履行交付時，價差與費用的清償來源。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>先動用交割結算基金，不足由交易所代為支付；賠償準備與證券商營業保證金也屬可用資金。交易所自己的營業保證金不能用在這裡，所以選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.268 第 84 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市公司發生重大公害或食品藥物安全事件，影響市場秩序或損害公益之虞。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>主管機關可命令停止該證券一部或全部買賣，或限制自營商、經紀商買賣數量；沒有強制上市或終止上市的權限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.268 第 85 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>與他人通謀，以約定價格互為相對買賣，稱為相對委託。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>這是操縱行為之一。沖洗買賣是自己同時買賣同一證券製造交易假象；連續交易操縱是連續高價買入或低價賣出。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>相對委託：與人通謀、約定價格；連續交易：自行或借他人名義連續高買低賣。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.268 第 86 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>連續高價買入或低價賣出以影響價格，是連續交易操縱。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>相對委託需與他人通謀約定價格，違約交割是不履行交割，兩者都與題意不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.269 第 87 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>散布流言或不實資料以影響交易價格，屬操縱行為。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>要負民事與刑事責任，不是言論自由，也不因是謠言就免責。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.269 第 88 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>帳簿劃撥可用的範圍。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>集保事業保管的證券，其買賣交割和設質交付都可用帳簿劃撥；但上市證券一般買賣的給付或交割，原則上是現款現貨。題目是設質的交付，所以選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.269 第 89 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>操縱行為與違約不履行交割足以影響市場秩序的刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>處三年以上十年以下有期徒刑，得併科一千萬元以上二億元以下罰金。其他刑度都偏輕。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.269 第 90 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>散布不實消息抬高股價，屬操縱行為。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>甲不是股東也不是內部人，所以不構成短線交易或內線交易，是操縱行為責任。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>短線交易、內線交易都限內部人；散布不實消息誰都可能構成操縱。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.270 第 91 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>櫃檯買賣市場準用集中市場的哪些規範。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>操縱行為、短線交易、內線交易的禁止，櫃檯買賣市場都適用；但上市證券不得為場外交易，是集中市場才有的要求，櫃買不適用，所以選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.270 第 92 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>操縱股價的刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>處三年以上十年以下有期徒刑，得併科新臺幣一千萬元以上二億元以下罰金。其餘刑度與罰金都不是這個規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.271 第 93 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>短線交易所得利益的歸屬。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>內部人在六個月內買賣獲利，歸公司所有，不是歸股東、交易所或主管機關。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.271 第 94 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市證券可在集中市場外交易的例外。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>例外有政府債券、依法律規定取得或喪失所有權、私人間不超過一個成交單位且前後兩次相隔三個月以上。五百張以上鉅額交易不在其中，所以選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.271 第 95 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>主管機關可撤銷交易所決議案的目的。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>是為保護公益或投資人利益，不是因為交易所賺錢多或為保護證券商。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.271 第 96 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>處分交易所須經上級機關核准。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>主管機關要解散交易所或停止、禁止其全部或一部業務，應先報經行政院核准。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.272 第 97 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>交易所人員收受不正利益的刑責。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>交易所的董事、監察人或受僱人，對職務行為要求、期約或收受不正利益，處五年以下有期徒刑，所以最高為五年。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.272 第 98 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所設立與管理規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>最低實收資本額五億元、股票不得上市、不得發行無記名股票都正確；但組織應為發起設立的股份有限公司，不是募集設立，所以（4）錯誤。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>公司制交易所：發起設立，不是募集設立。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.272 第 99 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所的最低實收資本額。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>為新臺幣五億元，其他金額都不是規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.272 第 100 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所設立經營的規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>要一次提存五千萬元賠償準備金、要繳存營業保證金、最低實收資本額五億元，前三項都正確。違約損失準備不是交易所的設立規定，所以選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.273 第 101 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>交易所登記成立後，須向國庫繳存營業保證金。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>金額是會員出資總額或公司實收資本額的百分之五。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.273 第 102 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司制交易所登記後向國庫繳存的是營業保證金。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>金額為實收資本額百分之五。賠償準備金不是繳存國庫，交割結算基金與違約損失準備金也不是這項。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>營業保證金繳國庫、金額百分之五；賠償準備金另依經手費提存。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.273 第 103 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>賠償準備金設立時先一次提存，之後每季繼續提存。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>每季終了後按證券交易經手費收入的百分之二十繼續提存。設立時一次提存五千萬元。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.273 第 104 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>賠償準備金須專戶保管，運用範圍受限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>非經核准只能用於政府債券、銀行存款或郵政儲金，不能購買基金或股票，所以僅甲、乙。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.274 第 105 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>櫃檯買賣中心的業務。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>受理上櫃申請、提供等價自動成交系統撮合、受理管理股票上櫃買賣等屬於櫃買中心業務；管理商品期貨交易不是，所以題目問非者選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.274 第 106 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>終止櫃檯買賣時發行人的公告期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行人應於接到櫃買中心通知日起二日內揭露。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.274 第 107 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>具證券性質的虛擬通貨要具備的投資性質。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>包括出資人出資、出資於共同事業或計畫、出資人有獲利期待、利潤主要取決於發行人或第三人的努力，另外要有密碼學與分散式帳本技術。選項丙說利潤來自投資人的努力，與規定相反，所以不選丙；甲、乙、丁正確。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/a05-trading-mgmt:書 p.274 第 108 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>股票出現特定情形時，交易所與櫃買中心可公告暫停融資融券。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>股價波動過度劇烈、股權過度集中、每股淨值低於票面，都是暫停原因，所以選皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ }
+}

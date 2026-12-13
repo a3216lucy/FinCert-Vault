@@ -1,0 +1,122 @@
+{
+ "bank-reg/b12-funds:書 p.681 第 1 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>基金依流通交易方式分類。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>開放式基金由投資人向投信申請贖回；封閉式基金在集中市場買賣。其他選項（委託型、公司型、公開型）都不是依流通方式分的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.681 第 2 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>開放式基金不在市場買賣，投資人是向投信申請買回。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>封閉式基金受益憑證在集中市場交易；認購權證、轉換公司債也都在集中市場或櫃買買賣。只有開放式基金是找投信買回。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.681 第 3 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考投信契約應記載事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>契約記載的是制度性事項，如基金名稱、存續期間、淨值計算、保管機構義務責任。「成立以來報酬率」是績效資訊，不是契約應記載事項，所以選它。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.681 第 4 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考金管會對契約內費用與報酬訂的計算上限項目。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>費用類（申購費用、買回費用、保管費）都有上限規定。「收益分配」是分配給受益人的錢，不是費用或報酬，所以不是上限項目。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.681 第 5 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考投信運用基金資產的規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>投信得不定期盤點基金資產，故（4）正確。基金不得信用交易；資產運用不得隨意委託他人處理；持有資產應登記在基金專戶名下，而非投信名下。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.682 第 6 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考基金資金的合法用途與禁止事項。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>政府債券是合法標的。未上市櫃股票不得投資；不得信用交易（含融券放空）；投資任一公司股票及公司債金融債的總額，不得超過基金淨值的 10%，超過就違規。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.682 第 7 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考單一基金持有同一公司無擔保公司債的比例上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>每一基金投資任一公司無擔保公司債總額，不得超過該公司所發行無擔保公司債總額的 10%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.682 第 8 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考指數股票型基金（ETF）的定義。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>ETF 的特徵是追蹤、模擬或複製標的指數，在市場交易，申購買回採實物或契約約定方式交付。組合型、多重資產型、平衡型都不是這個定義。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.682 第 9 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考主動式 ETF 的定義。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>關鍵是「主動分析作成決策」，與 ETF 追蹤指數的被動操作不同，所以是主動式交易所交易基金。槓桿型、反向型是追蹤指數的正反倍數表現。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.683 第 10 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考哪種 ETF 的標的指數可同時含股票與債券。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>多資產型 ETF 的標的指數成分證券可同時包括股票及債券。主動式不是追蹤指數；槓桿型與反向型的標的指數成分證券不得同時包括股票及債券。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.683 第 11 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考組合型基金的子基金數量。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>組合型基金至少要投資 5 個以上子基金。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>5 個是子基金最少數量；30% 是單一子基金的投資上限，兩個數字別搞混。</span>"
+ },
+ "bank-reg/b12-funds:書 p.683 第 12 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考組合型基金單一子基金的投資上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>每個子基金最高投資上限不得超過組合型基金淨資產價值的 30%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>30% 是單一子基金上限；至少 5 個是子基金最少數量。</span>"
+ },
+ "bank-reg/b12-funds:書 p.683 第 13 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考保本型基金的保本比率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>保本型基金的保本比率應達投資本金的 90% 以上，不是 100%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.683 第 14 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考貨幣市場基金的投資標的期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>貨幣市場基金以剩餘到期日在一年內的標的為限。可轉讓定期存單、國庫券、60 天期附買回票券都在一年內；2 年期公債超過一年，不可能是主要標的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.684 第 15 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考基金依法律關係的分類。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>依法律關係分為公司型與契約型。我國、日本、韓國屬契約型，美國屬公司型。其他選項是依投資標的或性質分類。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.684 第 16 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考開放式基金的買回價格。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>買回價格以買回請求到達投信或其代理機構之當日或次一營業日的基金淨資產價值計算。不是按面額，也不是僅限當日淨值。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.684 第 17 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考買回價金的給付期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>國內基金應於買回請求到達之次一營業日起五個營業日內給付買回價金。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.684 第 18 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考基金淨資產價值的計算規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>淨值每營業日計算，依法令及一般公認會計原則，計算標準由投信投顧公會擬訂，報金管會核定。所以「由各基金公司自行擬訂」是錯的，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.684 第 19 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考基金存續期間由誰決定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>基金存續期間依證券投資信託契約約定，不是由受益人會議、公會或主管機關決定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.685 第 20 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考基金募集成立的期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>投信應於核准函送達日起 6 個月內開始募集，開始募集後 30 天內募集成立。本題問成立期限，答 30 日。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>6 個月是核准後須開始募集的期限；30 天是開始募集後須成立的期限。</span>"
+ },
+ "bank-reg/b12-funds:書 p.685 第 21 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考核准後開始募集的期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>首次募集基金案件，應於核准函送達日起 6 個月內開始募集。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>6 個月是開始募集；開始後 30 天內要募集成立；取得營業執照後 1 個月內要申請募集。</span>"
+ },
+ "bank-reg/b12-funds:書 p.685 第 22 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考證券投資信託基金的最低成立金額。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>投信取得營業執照後 1 個月內申請募集的證券投資信託基金，最低成立金額為新臺幣 20 億元。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.685 第 23 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考 ETF 連結基金的資產價值計算。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>連結單一 ETF 主基金時，以計算日該 ETF 主基金的單位淨資產價值為準，不用市價。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.685 第 24 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考投資上市股票的計價方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>基金投資上市股票，資產價值以計算日集中交易市場的收盤價格為準，不是開盤價或平均價。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.686 第 25 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考封閉式基金折溢價判斷。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市價 22 元高於淨值 20 元，為溢價。市價低於淨值才是折價。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>市價高於淨值叫溢價，低於淨值叫折價。</span>"
+ },
+ "bank-reg/b12-funds:書 p.686 第 26 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考受益憑證的交易單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>受益憑證以一千受益權單位為一交易單位。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.686 第 27 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考封閉式基金受益憑證上市條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>國內封閉式基金經核准公開發行且成立，其基金發行總額在新臺幣 20 億元以上，證交所得同意受益憑證上市。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.686 第 28 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考境外基金募集銷售案件的受理單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>金管會得委託集保結算所受理境外基金募集及銷售案件，所以不是不得委託，也不是公會或證交所。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.686 第 29 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考境外基金總代理人的家數。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>境外基金管理機構應委任單一的總代理人，在國內代理募集及銷售，限一個。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>總代理人限一個；但銷售機構可代理一個以上境外基金，沒有數量限制。</span>"
+ },
+ "bank-reg/b12-funds:書 p.687 第 30 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考銷售機構可代理的境外基金數量。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>銷售機構得在國內代理一個以上境外基金的募集及銷售，沒有數量限制。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>總代理人限一個；銷售機構可代理多檔境外基金。</span>"
+ },
+ "bank-reg/b12-funds:書 p.687 第 31 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考誰可擔任境外基金總代理人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>經核准營業的投信、投顧、證券經紀商都可以，所以三者皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.687 第 32 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考境外基金募集銷售的程序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>一般境外基金由總代理人送公會審查，再轉報金管會核准或申報生效後，才可募集及銷售。程序最終由金管會核准或申報生效，不是公會或證交所核准。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.687 第 33 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考一般境外基金的審查與核准單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>總代理人先送證券投資信託暨顧問商業同業公會審查，再轉報金管會核准或申報生效。證券商公會、證交所不在這個流程內。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.687 第 34 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考境外 ETF 的申請程序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>境外指數股票型基金由總代理人送投信投顧公會審查，轉報金管會核准後才可募集銷售，並向證交所申請上市交易。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.688 第 35 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考申報生效制的生效時間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>符合一定條件的境外基金機構適用申報生效制，金管會收到申報書即日起屆滿 45 個營業日生效。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.688 第 36 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考基金各項費用何時產生。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>新申購開放式基金，當下會有銷售費用（申購手續費）。證券手續費只有在市場買賣封閉式基金才有；轉換費是轉換標的時才有；管理費則是持有期間從淨值扣除。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.688 第 37 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考後收型基金的費用。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>後收型基金申購時不收手續費，買回時依持有期間收遞延手續費；持有超過約定年限就不收遞延手續費。管理費、保管費、分銷費仍從淨值扣除。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.688 第 38 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考 ETF 可申請暫停交易的情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>成分證券的國外市場連續五個營業日以上休市而國內仍交易；或淨值低於 30 億元；或申請日前兩個營業日折溢價均達 3%，皆符合申請條件，所以選以上皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.689 第 39 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考哪些基金可申請休市期間暫停交易。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>指數股票型基金、主動式交易所交易基金，以及其加掛 ETF 受益憑證，符合條件都可以向證交所申請暫停交易，所以三者皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b12-funds:書 p.689 第 40 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考「基金成分證券之國外市場」的認定標準。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>基金投資於該市場的有價證券或投資標的，達基金淨資產價值 60%（含）以上，才算是該基金成分證券的國外市場。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ }
+}

@@ -1,0 +1,109 @@
+<div class="site-header">
+  <div class="site-search" [class.open]="searchOpen">
+    <input
+      type="text"
+      class="site-search-input"
+      placeholder="搜尋全站內容…"
+      autocomplete="off"
+      [(ngModel)]="query"
+      (input)="onSearch()"
+      (focus)="onSearch()"
+      (keydown.escape)="searchOpen = false; showResults = false"
+    />
+    @if (showResults) {
+      <div class="site-search-results">
+        @if (!results.length) {
+          <div class="site-search-empty">找不到符合的內容</div>
+        }
+        @for (r of results; track $index) {
+          <a class="site-search-item" href="javascript:void(0)" (click)="goResult(r)">
+            <span class="site-search-heading">{{ r.heading }}</span>
+            <span class="site-search-page">{{ r.page }}</span>
+            <span class="site-search-snippet">{{ r.snippet.slice(0, 70) }}…</span>
+          </a>
+        }
+      </div>
+    }
+  </div>
+  <div class="hdr-right">
+  @if (!searchOpen) {
+    <button type="button" class="acct-btn search-btn" aria-label="搜尋" title="搜尋" (click)="openSearch(); $event.stopPropagation()">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+    </button>
+  }
+  <button type="button" class="acct-btn theme-btn" [attr.aria-label]="dark ? '切換為淺色模式' : '切換為深色模式'" [title]="dark ? '切換為淺色模式' : '切換為深色模式'" (click)="toggleTheme(); $event.stopPropagation()">{{ dark ? '☀' : '☾' }}</button>
+  @if (auth.enabled) {
+    <div class="acct">
+      @if (auth.user$ | async; as u) {
+        <button type="button" class="acct-btn on" aria-label="帳號" (click)="acctOpen = !acctOpen; $event.stopPropagation()">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        </button>
+        @if (acctOpen) {
+          <div class="acct-menu" (click)="$event.stopPropagation()">
+            <div class="acct-email">{{ u.email }}</div>
+            <div class="sync-state" [class.err]="(sync.state$ | async) === 'error'">{{ sync.stateText }}{{ sync.message ? '：' + sync.message : '' }}</div>
+            <button type="button" class="tool-btn ghost" (click)="auth.logout(); acctOpen = false">登出</button>
+          </div>
+        }
+      } @else {
+        <button type="button" class="acct-btn" aria-label="登入" (click)="acctOpen = !acctOpen; $event.stopPropagation()">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        </button>
+        @if (acctOpen) {
+          <div class="acct-menu" (click)="$event.stopPropagation()">
+            <div class="sync-state">登入後，記錄可以跨裝置同步。</div>
+            <button type="button" class="tool-btn" (click)="auth.login(); acctOpen = false">Google 登入</button>
+            @if (auth.error) {
+              <div class="sync-state err">{{ auth.error }}</div>
+            }
+          </div>
+        }
+      }
+    </div>
+  }
+  </div>
+</div>
+<div class="nav-scrim" [class.show]="mobileOpen" (click)="mobileOpen = false"></div>
+@if (showTop) {
+  <button type="button" class="to-top" aria-label="回到頂端" title="回到頂端" (click)="toTop()">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+}
+<button class="nav-toggle" aria-label="開啟選單" (click)="toggleNav()">☰</button>
+
+<div class="app-shell" [class.desktop-collapsed]="collapsed">
+  <div class="sidebar" [class.open]="mobileOpen">
+    <a class="sidebar-brand" routerLink="/">
+      <span class="eyebrow">證券商高級業務員</span>
+      <h1>高業考前重點</h1>
+    </a>
+    <nav>
+      <div class="nav-group-title">入門</div>
+      <a class="nav-link" routerLink="/page/beginner-guide" routerLinkActive="current">導讀</a>
+
+      <div class="nav-group-title">初業</div>
+      @for (s of subjectsOf('初業'); track s.id) {
+        @for (c of s.chapters; track c.id) {
+          <a class="nav-link" [routerLink]="['/read', s.id, c.id]" routerLinkActive="current">{{ c.title }}</a>
+        }
+      }
+
+      @for (s of subjectsOf('高業'); track s.id) {
+        @if (hasReadable(s)) {
+          <div class="nav-group-title">高業｜{{ s.title }}</div>
+          @for (c of s.chapters; track c.id) {
+            <a class="nav-link" [routerLink]="['/read', s.id, c.id]" routerLinkActive="current">{{ c.title }}</a>
+          }
+        }
+      }
+
+      <div class="nav-group-title">考前速記</div>
+      <a class="nav-link" routerLink="/page/memory-tips" routerLinkActive="current">記憶技巧與口訣</a>
+      <a class="nav-link" routerLink="/page/formulas" routerLinkActive="current">常用公式整理</a>
+      <a class="nav-link" routerLink="/practice" routerLinkActive="current">刷題練習</a>
+    </nav>
+  </div>
+  <div class="content">
+    <router-outlet />
+  </div>
+</div>

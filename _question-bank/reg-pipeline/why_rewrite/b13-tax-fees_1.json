@@ -1,0 +1,50 @@
+{
+ "bank-reg/b13-tax-fees:書 p.698 第 1 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>每年依發行總面值向發行人收取的費用名稱。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>發行人掛牌後，每年依有價證券總面值繳給交易所的是「上市費」。掛牌費、場地費、服務費都不是這項費用的名稱。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.698 第 2 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>股票交易手續費向誰收取。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>現行制度買進和賣出都要付手續費，不是只收單邊。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>手續費買賣雙方都收；證交稅只向賣方收。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.698 第 3 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>買進成本＝成交金額加手續費，買進不用繳證交稅。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>100 張＝10 萬股，成交金額 10 萬×30＝3,000,000 元；手續費 3,000,000×0.1425%＝4,275 元；合計 3,004,275 元。其他選項金額都對不上。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>證交稅只在賣出時課徵，買進不用算。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.698 第 4 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>經手費費率由誰會同擬定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>交易所向買賣雙方證券商收取經手費，費率由交易所會同證券商業同業公會擬定，再報主管機關核定。其他機構都不是會同擬定的對象。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.698 第 5 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>經手費帳單的繳款期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>交易所於每月終開出帳單，證券商應於次月十日前繳清。三日、五日、十五日都不是規定期限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.699 第 6 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>臺灣存託憑證的證交稅率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證交稅按賣出價課徵：股票及表明股票權利的證書為 3‰；公司債及其他經核准的有價證券為 1‰。臺灣存託憑證屬後者，故為 0.1%。0.3% 是股票稅率；0.1425% 是手續費率。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>股票 0.3%，TDR 0.1%；0.1425% 是手續費不是稅。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.699 第 7 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>槓桿型債券 ETF 不適用停徵。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>債券 ETF 的證交稅暫停徵，但槓桿型及反向型不適用停徵，仍照一般稅率 0.1% 課徵。停徵只適用非槓桿、非反向型；0.1425% 是手續費率；0.3% 是股票稅率。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>非槓桿、非反向債券 ETF 停徵；槓桿型、反向型照課 0.1%。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.699 第 8 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>一般（非槓桿型、非反向型）債券 ETF 的證交稅。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>暫停徵期間內，以債券為主要投資標的的上市櫃 ETF 賣出時免繳證交稅。其他稅率選項都是有課稅的情形，不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>槓桿型、反向型債券 ETF 不在停徵範圍，仍課 0.1%。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.699 第 9 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公司債及金融債券的證交稅。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>為活絡債券市場，一定期間內賣出公司債及金融債券免徵證交稅，所以是免稅。0.3%、0.1425%、0.1% 都是有課稅的稅率或費率。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.699 第 10 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>政府債券的證交稅。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>買賣政府公債一律免徵證交稅，不論在交易所或櫃買中心。其他選項都是有課稅的稅率或費率。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.700 第 11 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證交稅由誰負擔。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證交稅向出賣有價證券的人課徵，由證券商於交割當日代徵，收據交給賣方，所以由賣方負擔。買方不用繳；也不看是否獲利。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>手續費買賣雙方都付，證交稅只有賣方付。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.700 第 12 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>股票證交稅＝賣出金額×3‰。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>10,000 股×30 元＝300,000 元，×3‰＝900 元。300、600、1,200 元的稅率算法都不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.700 第 13 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>買賣政府債券仍須就利息繳所得稅。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>政府債券買賣免徵證交稅，但債券利息屬利息所得，要繳所得稅，所以選利息所得稅。「完全免稅」錯在利息仍要課稅；證所稅已停徵，不適用。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.700 第 14 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證交稅只在賣出時，依賣價計算。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證交稅向賣方課徵，按賣出成交價計算，買進不計稅，也不是買賣各算一次。稅是代徵後繳國庫，不是證券商自己收取的收入。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>手續費買賣各算一次；證交稅只賣出算一次。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.700 第 15 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>經紀商手續費可自訂並給折扣。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>經紀商可在上限 1.425‰ 內自訂費率，也可打折或訂每筆最低費用，所以有折扣空間。只收賣出或只收買進皆錯，買賣都收；上限是 1.425‰，不是 3.0‰。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>3.0‰ 是股票證交稅率，手續費上限是 1.425‰。</span>"
+ },
+ "bank-reg/b13-tax-fees:書 p.700 第 16 題": {
+  "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>黃金現貨不屬於證交法上的有價證券。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>黃金現貨交易不用繳證交稅，只要付經紀商手續費，費率由雙方自行約定。其他稅率選項都假設要課證交稅，不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>黃金現貨出售的利得屬財產交易所得，要併入所得申報，但不是證交稅。</span>"
+ }
+}

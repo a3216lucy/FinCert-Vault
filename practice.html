@@ -42,8 +42,10 @@
                   <optgroup label="官方題庫">
                     <option value="bank-investment">官方題庫｜投資學</option>
                   </optgroup>
-                  <optgroup label="錯題">
-                    <option value="wrong">錯題本（全部科目）</option>
+                  <optgroup label="我的記錄（全部科目）">
+                    <option value="wrong">待複習的錯題</option>
+                    <option value="star">收藏的題目</option>
+                    <option value="ws">錯題＋收藏</option>
                   </optgroup>
                 </select>
               </label>
@@ -72,10 +74,17 @@
               <label class="tool-check"
                 ><input type="checkbox" id="f-calc" /> 只出計算／數字題</label
               >
+              <label class="tool-check"
+                ><input type="checkbox" id="f-new" /> 只出還沒做過的題目</label
+              >
               <button type="button" class="tool-btn" id="start" disabled>
                 開始
               </button>
               <p class="tool-hint" id="pool-info">題庫載入中…</p>
+              <p class="tool-hint bk-warn" id="bk-hint" hidden>
+                已經幾天沒備份了，記錄只存在這個瀏覽器。
+                <a href="/wrong-book.html#backup">去備份</a>
+              </p>
             </div>
 
             <div class="tool-status" id="status" hidden>
@@ -174,6 +183,7 @@
                   ch: CHUYE_CATS[it.node.getAttribute("data-cat")],
                   qno: it.qno,
                   calc: it.calc,
+                  qid: it.qid,
                 };
               });
           });
@@ -222,7 +232,7 @@
                 var qno = textOf(q.querySelector(".qno"));
                 q.setAttribute("data-page", ch.url);
                 q.setAttribute("data-qno", qno);
-                items.push({ node: q, ch: ch, qno: qno, calc: isCalc(q) });
+                items.push({ node: q, ch: ch, qno: qno, calc: isCalc(q), qid: q.getAttribute("data-qid") });
               });
               cache[ch.url] = items;
               return items;
@@ -232,39 +242,65 @@
             });
         }
 
-        function wrongItems() {
-          var book = GYPractice.load(GYPractice.BOOK_KEY, {});
-          return Object.keys(book).map(function (id) {
-            var e = book[id];
-            var q = document.createElement("div");
-            q.className = "q-item";
-            q.innerHTML = e.html;
-            q.setAttribute("data-page", e.page);
-            q.setAttribute("data-qno", e.qno);
-            return {
-              node: q,
-              ch: { url: e.page, subj: e.subj, title: e.title },
-              qno: e.qno,
-              calc: isCalc(q),
-            };
-          });
+        // 我的記錄：待複習的錯題／收藏／兩者（題目用記錄裡的快照）
+        function recordItems(kind) {
+          var recs = GYPractice.load(GYPractice.REC_KEY, {});
+          return Object.keys(recs)
+            .filter(function (id) {
+              var r = recs[id];
+              if (!r.html) return false;
+              var w = GYPractice.isActiveWrong(r);
+              return kind === "wrong" ? w : kind === "star" ? r.star : w || r.star;
+            })
+            .map(function (id) {
+              var r = recs[id];
+              var q = document.createElement("div");
+              q.className = "q-item";
+              q.innerHTML = r.html;
+              q.setAttribute("data-qid", id);
+              q.setAttribute("data-page", r.page);
+              q.setAttribute("data-qno", r.qno);
+              q.setAttribute("data-subj", r.subj);
+              q.setAttribute("data-title", r.title);
+              return {
+                node: q,
+                ch: { url: r.page, subj: r.subj, title: r.title },
+                qno: r.qno,
+                calc: isCalc(q),
+                qid: id,
+              };
+            });
+        }
+        function isRecordSubj(subj) {
+          return subj === "wrong" || subj === "star" || subj === "ws";
         }
 
         function filtered() {
           var ch = $("f-ch").value;
           var calc = $("f-calc").checked;
+          var nw = $("f-new").checked;
+          var seen = nw ? GYPractice.load(GYPractice.SEEN_KEY, {}) : {};
           return pool.filter(function (it) {
-            return (!ch || it.ch.url === ch) && (!calc || it.calc);
+            return (
+              (!ch || it.ch.url === ch) &&
+              (!calc || it.calc) &&
+              (!nw || !seen[it.qid])
+            );
           });
         }
 
         function updateInfo() {
           var all = filtered();
+          var sj = $("f-subj").value;
           $("pool-info").textContent = pool.length
             ? "符合條件的題目：" + all.length + " 題"
-            : $("f-subj").value === "wrong"
-              ? "錯題本還是空的：在練習或章節頁的練習模式答錯，題目就會收進來。"
-              : "找不到題目。";
+            : sj === "wrong"
+              ? "目前沒有待複習的錯題：答錯的題目會自動收進來，連續答對 " + GYPractice.gradN() + " 次才會畢業。"
+              : sj === "star"
+                ? "還沒有收藏：作答時點題目右上角的星號就能收藏。"
+                : sj === "ws"
+                  ? "沒有待複習的錯題，也沒有收藏。"
+                  : "找不到題目。";
           $("start").disabled = !all.length;
         }
 
@@ -272,10 +308,23 @@
           var subj = $("f-subj").value;
           var chSel = $("f-ch");
           $("start").disabled = true;
-          if (subj === "wrong") {
-            chSel.innerHTML = '<option value="">全部章節</option>';
-            chSel.disabled = true;
-            pool = wrongItems();
+          if (isRecordSubj(subj)) {
+            pool = recordItems(subj);
+            var urls = [];
+            pool.forEach(function (it) {
+              if (urls.indexOf(it.ch.url) === -1) urls.push(it.ch.url);
+            });
+            chSel.disabled = false;
+            chSel.innerHTML =
+              '<option value="">全部章節</option>' +
+              urls
+                .map(function (u) {
+                  var it = pool.filter(function (x) {
+                    return x.ch.url === u;
+                  })[0];
+                  return '<option value="' + u + '">' + it.ch.subj + " " + it.ch.title + "</option>";
+                })
+                .join("");
             updateInfo();
             return;
           }
@@ -411,6 +460,11 @@
             items = shuffle(filtered().slice());
             if (n) items = items.slice(0, n);
           }
+          var sj0 = $("f-subj").value;
+          GYPractice.level =
+            sj0 === "c-regulations" || sj0 === "inv-fin" || sj0 === "chuye"
+              ? "初業"
+              : "高業";
           var quiz = $("quiz");
           quiz.innerHTML = "";
           $("result").innerHTML = "";
@@ -422,6 +476,9 @@
             q.querySelectorAll(".opt.picked").forEach(function (o) {
               o.classList.remove("picked");
             });
+            q.setAttribute("data-subj", it.ch.subj);
+            q.setAttribute("data-title", it.ch.title);
+            if (it.qid) q.setAttribute("data-qid", it.qid);
             var qno = q.querySelector(".qno");
             if (qno) {
               qno.textContent = "";
@@ -502,7 +559,7 @@
             (blank
               ? "（" + blank + " 題沒作答，考試時不倒扣，一定要猜）"
               : "") +
-            '<span class="note">答錯的題目已收進錯題本，記得寫下「錯在哪個動作」。</span></div>' +
+            '<span class="note">答錯的題目已收進錯題本，連續答對 ' + GYPractice.gradN() + ' 次就會畢業；有疑問的題目可以按右上角星號收藏。</span></div>' +
             '<p><button type="button" class="tool-btn" id="review">檢討全部題目</button> <a class="tool-btn ghost" href="/wrong-book.html">打開錯題本</a></p>';
           $("status-text").textContent =
             "完成 · 答對 " + right + " / " + qs.length;
@@ -558,9 +615,11 @@
         $("f-subj").addEventListener("change", loadSubject);
         $("f-ch").addEventListener("change", updateInfo);
         $("f-calc").addEventListener("change", updateInfo);
+        $("f-new").addEventListener("change", updateInfo);
+        $("bk-hint").hidden = !GYPractice.backupDue();
 
-        if (/[?&]src=wrong/.test(window.location.search))
-          $("f-subj").value = "wrong";
+        var srcM = /[?&]src=(wrong|star|ws)/.exec(window.location.search);
+        if (srcM) $("f-subj").value = srcM[1];
         loadSubject();
       })();
     </script>

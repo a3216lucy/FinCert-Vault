@@ -1,0 +1,182 @@
+<app-login-gate>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <span class="eyebrow">考前速記 · 刷題</span>
+      <h1>刷題練習</h1>
+    </div>
+  </header>
+  <main>
+    <section class="unit">
+      @if (!running) {
+        <div class="tool-panel tool-grid">
+          <label class="tool-field"
+            >科目
+            <select [(ngModel)]="subj" (ngModelChange)="sec = null; loadSubject()">
+              @for (g of groups; track g) {
+                <optgroup [label]="g">
+                  @for (o of optionsOf(g); track o.key) {
+                    <option [value]="o.key">{{ o.label }}</option>
+                  }
+                </optgroup>
+              }
+            </select>
+          </label>
+          <label class="tool-field"
+            >方式
+            <select [(ngModel)]="mode" (ngModelChange)="$event === 'exam' && (ch = ''); sec = null">
+              <option value="practice">練習（作答後馬上對答案）</option>
+              <option value="num">數字速記（只出含數字的題，作答後馬上對答案）</option>
+              <option value="exam">模擬考（交卷才對答案）</option>
+            </select>
+          </label>
+          @if (mode === 'exam') {
+            <p class="tool-hint">模擬考：固定 50 題、全部亂序，全科共 {{ examMinutes }} 分鐘。</p>
+          }
+          @if (mode !== 'exam') {
+            <label class="tool-field"
+              >章節
+              <select [(ngModel)]="ch" (ngModelChange)="sec = null">
+                <option value="">全部章節</option>
+                @for (c of chapterOptions; track c.key) {
+                  <option [value]="c.key">{{ c.label }}</option>
+                }
+              </select>
+            </label>
+            <label class="tool-field"
+              >題數
+              <select [(ngModel)]="count">
+                <option [ngValue]="50">50 題</option>
+                <option [ngValue]="0">全部</option>
+              </select>
+            </label>
+            <label class="tool-field"
+              >順序
+              <select [(ngModel)]="order">
+                <option value="random">全部亂序</option>
+                <option value="seq">依書上題號順序（從頭往後）</option>
+              </select>
+            </label>
+          }
+          @if (order === 'seq' && mode !== 'exam') {
+            <label class="tool-field"
+              >從第幾題開始（符合條件的題目中的第幾題）
+              <input type="number" min="1" [max]="filtered.length || 1" [(ngModel)]="startAt" />
+            </label>
+          }
+          <label class="tool-check"
+            ><input type="checkbox" [(ngModel)]="calcOnly" /> 只出計算／數字題</label
+          >
+          <label class="tool-check"
+            ><input type="checkbox" [(ngModel)]="newOnly" /> 只出還沒做過的題目</label
+          >
+          <label class="tool-check"
+            ><input type="checkbox" [(ngModel)]="doubtOnly" /> 只出有疑慮的題目</label
+          >
+          @if (sec !== null) {
+            <p class="tool-hint">
+              只出小節「{{ secTitle }}」的題目
+              <button type="button" class="tool-btn ghost" (click)="sec = null">清除</button>
+            </p>
+          }
+          <button type="button" class="tool-btn" [disabled]="!filtered.length" (click)="start()">
+            開始
+          </button>
+          <p class="tool-hint">{{ info }}</p>
+        </div>
+      } @else {
+        <div class="tool-status" [class.urgent]="exam && left <= 300">
+          <span>
+            @if (finished) {
+              完成 · 答對 {{ rightCount }} / {{ items.length }}
+            } @else if (exam) {
+              已作答 {{ doneCount }} / {{ items.length }}
+            } @else {
+              已作答 {{ doneCount }} / {{ items.length }} · 答對 {{ rightCount }}
+            }
+          </span>
+          <span>
+            @if (exam && !finished) {
+              <span class="mono">{{ timeText }}</span>
+            }
+            <button type="button" class="tool-btn ghost" (click)="reset()">重新設定</button>
+            @if (exam && !finished) {
+              <button type="button" class="tool-btn" (click)="confirmSubmit()">交卷</button>
+            }
+          </span>
+        </div>
+
+        @if (!reviewAll && items.length) {
+          <div class="quiz quiz-single" [class.quiz-exam]="exam">
+            <app-question-card
+              [item]="items[cur]"
+              [index]="cur"
+              [picked]="picks[cur]"
+              [answered]="answered[cur]"
+              (pick)="pick(cur, $event)"
+            />
+          </div>
+          <div class="quiz-nav">
+            <button
+              type="button"
+              class="tool-btn ghost"
+              [disabled]="cur === 0"
+              (click)="go(cur - 1)"
+            >
+              ← 上一題
+            </button>
+            <span class="quiz-pos">{{ cur + 1 }} / {{ items.length }}</span>
+            <button
+              type="button"
+              class="tool-btn"
+              [disabled]="cur === items.length - 1"
+              (click)="go(cur + 1)"
+            >
+              下一題 →
+            </button>
+          </div>
+          <details class="quiz-map">
+            <summary>題號總覽（點數字跳題）</summary>
+            <div class="chips">
+              @for (it of items; track $index) {
+                <button type="button" [class]="chipClass($index)" (click)="go($index)">
+                  {{ $index + 1 }}
+                </button>
+              }
+            </div>
+          </details>
+        } @else if (reviewAll) {
+          <div class="quiz">
+            @for (it of items; track $index) {
+              <app-question-card
+                [item]="it"
+                [index]="$index"
+                [picked]="picks[$index]"
+                [answered]="true"
+              />
+            }
+          </div>
+        }
+
+        @if (finished) {
+          <div class="callout-line">
+            答對 <strong>{{ rightCount }} / {{ items.length }}</strong
+            >，換算 <strong>{{ score }} 分</strong>
+            @if (blankCount) {
+              （{{ blankCount }} 題沒作答，考試時不倒扣，一定要猜）
+            }
+            <span class="note"
+              >答錯的題目已收進錯題本，連續答對
+              {{ rec.gradN }} 次就算已學會；有疑問的題目可以按右上角星號收藏。</span
+            >
+          </div>
+          <p>
+            <button type="button" class="tool-btn" (click)="reviewAll = true">檢討全部題目</button>
+            <a class="tool-btn ghost" routerLink="/practice" [queryParams]="{ subj: 'wrong' }"
+              >練習錯題</a
+            >
+          </p>
+        }
+      }
+    </section>
+  </main>
+</app-login-gate>

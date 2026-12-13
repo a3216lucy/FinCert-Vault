@@ -1,0 +1,205 @@
+          <!-- CHAPTER 10 財務管理 -->
+          <section class="unit"><div class="unit-head"><h2>10-2 股票評價</h2></div><div class="explain">
+          <p class="sub-label">股價與預期股利（多期股利折現）</p>
+          <ul>
+          <li>每期股價＝（下一期預期股利＋下一期預期股價）折現一期；依此逐期代入，當期數趨近無限大時：</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">目前股價 ＝ Σ（t＝1～∞）</span>
+          <span class="frac"><span class="num">第t期預期股利</span><span class="den">（1＋要求報酬率）<sup>t</sup></span></span>
+          </div>
+          </div>
+          <ul>
+          <li><mark class="key">目前股價＝預期未來各期股利現值的總和</mark></li>
+          <li>投資人不喜歡風險：現金流量（股利）風險愈大，投資人要求的報酬率（k）愈高</li>
+          </ul>
+          <p class="sub-label">由股價與股利估計要求報酬率</p>
+          <ul>
+          <li>固定成長股利模型：目前股價＝<span class="frac"><span class="num">下一期預期股利</span><span class="den">要求報酬率 － 股利成長率</span></span></li>
+          <li>改寫後：</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">要求報酬率（資金成本率）＝</span>
+          <span class="frac"><span class="num">下一期預期股利</span><span class="den">目前股價</span></span>
+          <span class="seg">＋ 股利成長率</span>
+          </div>
+          </div>
+          <ul>
+          <li>投資人要求報酬率＝<strong>預期股利殖利率</strong>＋<strong>預估成長率</strong></li>
+          <li>公司每期將盈餘的固定比例保留轉投資，且權益報酬率固定：<mark class="key">股利成長率＝盈餘保留比率 × 權益報酬率</mark>（快速估計成長率的方法）</li>
+          </ul>
+          <p class="sub-label">另一種評價方式：無成長價值＋成長機會現值</p>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">目前股價 ＝</span>
+          <span class="frac"><span class="num">下一期每股盈餘（EPS<sub>1</sub>）</span><span class="den">要求報酬率</span></span>
+          <span class="seg">＋ 成長機會現值（PV(GO)）</span>
+          </div>
+          </div>
+          <ul>
+          <li>EPS<sub>1</sub>：下一期每股盈餘，即沒有成長的情況下各期預計的平均每股盈餘</li>
+          <li>PV(GO)：成長機會的現值</li>
+          <li>若成長機會現值為零，則下一期每股盈餘與股價的比（<strong>益本比</strong>）即為投資人要求的報酬率</li>
+          </ul>
+          </div></section>
+          <section class="unit"><div class="unit-head"><h2>10-3 評估投資計畫的方法</h2></div><div class="explain">
+          <ul>
+          <li>評估投資計畫（即制訂投資決策）的方法：<strong>淨現值法、內部報酬率法、回收期間法、平均會計報酬率法、利潤指數法</strong></li>
+          </ul>
+          <p class="sub-label">10-3.1 淨現值法</p>
+          <ul>
+          <li><strong>淨現值法</strong>：考慮貨幣時間價值的資本預算決策準則，又稱「<strong>現金流量折現法</strong>」；將所有現金流量以資金成本折算為現值，使其產生的時間回到決策時點，在相同時間基礎上比較各期淨現金流量與投入成本的大小</li>
+          <li><strong>淨現值（NPV）</strong>＝未來各期淨現金流量折現值總和 － 期初現金流出；此剩餘值代表投資計畫對公司價值的<strong>直接貢獻</strong></li>
+          <li>現金流出不一定只發生在第一期，且第一期不一定是流出，也可能是流入</li>
+          <li>令第t期現金流量為C<sub>t</sub>：小於零表示流出，大於零表示流入；計畫期限為T期，各期資金成本均為k</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">淨現值（NPV）＝ C<sub>0</sub> ＋</span>
+          <span class="frac"><span class="num">C<sub>1</sub></span><span class="den">（1＋k）<sup>1</sup></span></span>
+          <span class="seg">＋</span>
+          <span class="frac"><span class="num">C<sub>2</sub></span><span class="den">（1＋k）<sup>2</sup></span></span>
+          <span class="seg">＋</span>
+          <span class="frac"><span class="num">C<sub>3</sub></span><span class="den">（1＋k）<sup>3</sup></span></span>
+          <span class="seg">＋ … ＝ Σ（t＝0～T）</span>
+          <span class="frac"><span class="num">C<sub>t</sub></span><span class="den">（1＋k）<sup>t</sup></span></span>
+          </div>
+          </div>
+          <ul>
+          <li>各期資金成本（投資人要求報酬率）不一定不變：第0期時已知投資人要求第t期的報酬率為k<sub>t</sub>，且投資期限可為無窮久，則：</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">淨現值（NPV）＝ C<sub>0</sub> ＋ Σ（t＝1～∞）</span>
+          <span class="frac"><span class="num">C<sub>t</sub></span><span class="den">（1＋k<sub>t</sub>）<sup>t</sup></span></span>
+          </div>
+          </div>
+          <ul>
+          <li>最典型的例子：C<sub>0</sub>為負，其他的C<sub>t</sub>為正</li>
+          </ul>
+          <p class="sub-label">淨現值法的決策準則</p>
+          <ul>
+          <li><mark class="key">NPV ＞ 0（未來淨現金流量折現值總和大於期初支出）：可接受；NPV ＜ 0：應拒絕</mark></li>
+          <li>淨現值法是財務學中<strong>最正統</strong>的評估投資計畫方法，相對於其他方法缺點最少</li>
+          <li>前提要件：資本市場必須是<strong>「完美」（Perfect）</strong>的，意指投資人可以自由無限制地以固定利率借貸，投資資金不虞匱乏；實際情況與此假設有差距，因此未必能任意運用</li>
+          <li><strong>互斥（Mutually Exclusive）</strong>計畫（僅能在兩者擇一）都具有正的淨現值時：應選擇<strong>淨現值最大</strong>的一個</li>
+          <li>淨現值法被排斥之處：許多人覺得「淨現值」的觀念不易瞭解；風險不同的計畫折現率也不同，如何估計折現率（資金成本率）並不容易，估計數字的可靠性令人懷疑；錯誤的折現率將導致不該接受的被接受、不該拒絕的被拒絕</li>
+          </ul>
+          <p class="sub-label">10-3.2 內部報酬率法</p>
+          <ul>
+          <li><strong>內部報酬率（IRR）</strong>：使投資計畫所產生之現金流量折現值總和恰等於期初投入成本的折現率，即能使 <strong>NPV 剛好為 0</strong> 的折現率</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">淨現值（NPV）＝ 0 ＝ C<sub>0</sub> ＋ Σ（t＝1～∞）</span>
+          <span class="frac"><span class="num">C<sub>t</sub></span><span class="den">（1＋內部報酬率）<sup>t</sup></span></span>
+          <span class="seg">（解此方程式求內部報酬率）</span>
+          </div>
+          </div>
+          <div class="tbl-wrap">
+          <table>
+          <thead>
+          <tr><th>IRR 與資金成本比較</th><th>決策</th><th>意義</th></tr>
+          </thead>
+          <tbody>
+          <tr><td>IRR ＞ 資金成本</td><td>可接受</td><td>滿足股東必要報酬率，且提供必要報酬率以外的<strong>剩餘報酬</strong></td></tr>
+          <tr><td>IRR ＜ 資金成本</td><td>應拒絕</td><td>—</td></tr>
+          <tr><td>IRR ＝ 資金成本</td><td>接受與否不影響公司利益</td><td>—</td></tr>
+          </tbody>
+          </table>
+          </div>
+          <ul>
+          <li>內部報酬率法與淨現值法均將存續期間所有現金流量及發生時間納入考慮，大部分情形下兩者決策<strong>完全相同</strong></li>
+          <li>數學上，若投資計畫的淨現值是其折現率（資金成本）的<strong>遞減函數</strong>，則兩種方法結論一樣：折現率＜IRR 則 NPV＞0；折現率＝IRR 則 NPV＝0；折現率＞IRR 則 NPV＜0</li>
+          <li>若上述遞減關係不成立，採用內部報酬率法可能導致錯誤決策，有以下幾種情形：</li>
+          </ul>
+          <p class="sub-label">1. 有些時候內部報酬率愈低愈好</p>
+          <ul>
+          <li>若淨現值與折現率的關係為遞增，則內部報酬率愈低愈好</li>
+          <li>若計畫現金流量在兩期以上，金額又是正負互現，沒有一定規則，就無法判定內部報酬率愈低愈好，除非可推算出淨現值與報酬率是正向關係；否則還是採用<strong>淨現值法</strong>最為穩當</li>
+          </ul>
+          <p class="sub-label">2. 一計畫可能不只有一個內部報酬率或一個也沒有</p>
+          <ul>
+          <li>現金流量<strong>正負符號改變不只一次</strong>（正負號交替出現多次）時，可能不只有一個內部報酬率</li>
+          <li>範例（此類計算題已收入題庫）：淨現值會隨折現率先增後減，由負轉為正再轉為負，因此有<strong>兩個內部報酬率</strong>；兩個IRR都大於資金成本，但NPV為負，應以淨現值為準</li>
+          </ul>
+          <p class="sub-label">3. 短期利率與長期利率不等</p>
+          <ul>
+          <li>一般資本預算假設未來各期資金成本均相等，使用同樣折現率計算現值</li>
+          <li>當各期適用的折現率不等時（例如短期利率低於長期利率），若計算出的內部報酬率小於某些折現率卻又大於另一些折現率，就不清楚到底該接受還是拒絕</li>
+          </ul>
+          <p class="sub-label">4. 當計畫為互斥的時候</p>
+          <ul>
+          <li>企業為達成某一目的有多種方案可供選擇、只需擇一執行時，若根據內部報酬率法選擇內部報酬率最高者，<strong>常會導致錯誤的決策</strong></li>
+          <li>互斥計畫應遵循<strong>淨現值法</strong>（公司目的是使股東財富愈大愈好，而不是使報酬率愈高愈好；報酬率高不一定創造的財富愈多）；若有其他資金需求較少的投資計畫，再將其獲利納入考慮（範例已收入題庫）</li>
+          </ul>
+          <p class="sub-label">內部報酬率法小結</p>
+          <ul>
+          <li>內部報酬率法有不少問題，雖有時可設法解決，但還是使用淨現值法較為簡單直接；不過相較於回收期間法及會計報酬率法，內部報酬率法還是比較好</li>
+          </ul>
+          <p class="sub-label">10-3.3 回收期間法</p>
+          <ul>
+          <li><strong>回收期間</strong>：計畫產生之<strong>累積現金流入</strong>等於最初現金流出（資本投資金額）所需之時間</li>
+          <li>決策：將回收期間與<strong>最大可接受回收期間</strong>比較，比標準短則接受，反之拒絕；互斥計畫中擇一時，選<strong>回收期間較短</strong>者</li>
+          <li>每年現金流入相等：</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">回收期間（PB）＝</span>
+          <span class="frac"><span class="num">期初投資金額</span><span class="den">每年現金流入</span></span>
+          </div>
+          </div>
+          <ul>
+          <li>每年現金流入不等：計算累積現金流入等於期初投資的時點，以<strong>插補法（Extrapolation）</strong>計算：</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">回收期間（PB）＝ T ＋</span>
+          <span class="frac"><span class="num">A － B</span><span class="den">C － B</span></span>
+          </div>
+          </div>
+          <ul>
+          <li>T：累積現金流入尚小於期初投資金額的最後一整年</li>
+          <li>A：期初投資金額</li>
+          <li>B：到第T年為止累積的現金流入</li>
+          <li>C：到第T＋1年的累積現金流入</li>
+          </ul>
+          <p class="sub-label">回收期間法的主要缺點</p>
+          <ul>
+          <li>忽略回收期間<strong>以後的現金流量</strong>，不能適當衡量投資計畫的獲利能力，可能拒絕獲利甚佳但回收較慢的計畫，喪失獲利機會（投資目的是獲利而非立刻回收）</li>
+          <li>不考慮不同時間發生的現金流量價值可能不同，<strong>忽略貨幣的時間價值</strong></li>
+          <li>公司所訂定的最大可接受回收期間常流於<strong>主觀</strong>，同一計畫由不同公司評估，可能因採用不同標準而得到不同結果</li>
+          </ul>
+          <p class="sub-label">10-3.4 平均會計報酬率法</p>
+          <ul>
+          <li><strong>平均會計報酬率法</strong>：計算投資計畫的會計報酬率，與公司事先訂定的標準（或所屬產業的平均會計報酬率）相比，超過則採行，否則拒絕；互斥計畫選擇時，應選擇會計報酬率<strong>最高</strong>者</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">平均會計報酬率 ＝</span>
+          <span class="frac"><span class="num">計畫執行期間平均的期望稅後淨利</span><span class="den">平均的會計帳面投資金額</span></span>
+          </div>
+          </div>
+          <p class="sub-label">平均會計報酬率法的優缺點</p>
+          <ul>
+          <li><strong>優點</strong>：無須估計資金成本率；全部使用會計資料，多半可由預算或財務規劃中取得；方法簡明易懂；與先前提過的資產報酬率（投資報酬率）觀念一致</li>
+          <li><strong>缺點 1</strong>：如同回收期間法須訂定一個標準，標準之決定常流於<strong>主觀、武斷</strong>；有些公司以目前已實現的會計報酬率為標準，報酬率高的公司往往會拒絕一些好的投資計畫，報酬率低的公司會接受一些壞的計畫</li>
+          <li><strong>缺點 2</strong>：使用<strong>會計淨利</strong>而非現金流量，兩者通常不相等，差異稱為「<strong>應計數字</strong>」（現金制與應計制的差額）；應計數字有些可由會計人員裁決，有些則否（例如公司透過存貨計價方法改變而使存貨金額改變的數字）</li>
+          <li><strong>缺點 3</strong>：忽視<strong>貨幣的時間價值</strong>（貨幣的機會成本）</li>
+          </ul>
+          <p class="sub-label">10-3.5 利潤指數法</p>
+          <ul>
+          <li><strong>利潤指數（PI）</strong>亦稱<strong>效益成本比率</strong>，是一計畫預期未來淨現金流量之現值與最初投資金額的比值</li>
+          </ul>
+          <div class="formula">
+          <div class="formula-line">
+          <span class="seg">利潤指數（PI）＝</span>
+          <span class="frac"><span class="num">Σ（t＝1～T）C<sub>t</sub>／（1＋k）<sup>t</sup></span><span class="den">－C<sub>0</sub></span></span>
+          </div>
+          </div>
+          </div></section>
+          <!-- FIGURE p357: 紫、朱兩投資計畫表（期初／期末現金流量、IRR、NPV），範例已收題庫 -->
+          <!-- FIGURE p358: 甲、乙兩計畫現金流量與累積現金流量表，範例已收題庫 -->
+          <!-- FIGURE p360: 大佳公司三年預擬損益表與投資帳面毛額／累積折舊／帳面淨額表，範例已收題庫 -->

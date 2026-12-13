@@ -1,0 +1,1911 @@
+{
+ "id": "bank-reg/b09-exchange",
+ "oldKey": "bank-reg/b09-exchange",
+ "items": [
+  {
+   "id": "bank-reg/b09-exchange:書 p.563 第 1 題",
+   "label": "書 p.563 第 1 題",
+   "stem": "發行人與其證券承銷商有下列何項情事時，證交所拒絕接受該證券承銷商所出具之評估報告？",
+   "opts": [
+    "非屬同一集團企業",
+    "任何一方股份總額5%之股份為相同之股東持有",
+    "任何一方董事長與對方之董事長具有三親等親屬關係",
+    "雙方互為有價證券初次上市或上櫃評估報告之評估"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考發行人與承銷商之間哪種關係，證交所會拒收評估報告。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>情事包括：雙方互為初次上市櫃評估報告的評估人、屬同一集團企業、一方董事長與對方董事長為二等親內親屬、20%以上股份為相同股東持有。（4）互相評估屬禁止情事。（1）非同一集團反而可以；（2）是5%，未達20%；（3）是三親等，禁止的是二等親以內。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>關係門檻是二等親、20%，不是三親等、5%。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.563 第 2 題",
+   "label": "書 p.563 第 2 題",
+   "stem": "申請上市公司之設立年限，應依公司法設立登記至少：",
+   "opts": [
+    "已逾五個會計年度",
+    "已逾四個會計年度",
+    "已滿五年以上",
+    "已滿三年以上"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>申請股票上市的公司設立年限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>依公司法設立登記屆滿三年以上，即可符合。其餘選項的五年、四年都過長，且「會計年度」說法並非規定用語。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.563 第 3 題",
+   "label": "書 p.563 第 3 題",
+   "stem": "公開發行公司（股票面額十元）其財務報告之淨利占年度決算之財報告所列示股本比率，最近兩個會計年度均達多少以上比例，證交所得同意其股票上市？",
+   "opts": [
+    "5%",
+    "6%",
+    "12%",
+    "10%"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市獲利能力標準之一：稅前淨利占股本比率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>最近兩個會計年度均達6%以上，且最近一個會計年度無累積虧損。（1）5%、（3）12%、（4）10%皆不是規定比率。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>兩年皆6%；若是最近五個會計年度，則門檻降為3%。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.564 第 4 題",
+   "label": "書 p.564 第 4 題",
+   "stem": "一般公開發行公司（股票面額十元）初次申請股票上市條件，公司「獲利能力」標準之一為稅前淨利占年度決算之財務報告所列示股本比率，最近二個會計年度均需達多少者，始合乎獲利能力標準？",
+   "opts": [
+    "3%以上",
+    "5%以上",
+    "6%以上",
+    "10%以上"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>一般公司上市的獲利能力門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>三種標準之一：最近兩年均達6%；最近兩年平均達6%且最近一年較前一年佳；最近五年均達3%。本題問「最近二個會計年度均需達」，答6%以上。3%是五年期的門檻。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>6%對應兩年，3%對應五年。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.564 第 5 題",
+   "label": "書 p.564 第 5 題",
+   "stem": "某水泥業者初次申請股票上市條件，其股權分散規定為記名股東人數至少須有多少人？",
+   "opts": [
+    "五百人",
+    "一千人",
+    "一千五百人",
+    "二千人"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市的股權分散條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>記名股東人數需在一千人以上。（1）五百人太少，（3）（4）過多，皆非規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.564 第 6 題",
+   "label": "書 p.564 第 6 題",
+   "stem": "市值、營收、現金流量及淨值符合一定條件之公司，申請上市時可免除哪方面條件？",
+   "opts": [
+    "設立年限",
+    "資本額",
+    "獲利能力",
+    "股權分散"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>大型公司可免除的上市條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市值、營收、現金流量及淨值達一定規模時，可免除獲利能力要求，只需符合其他條件。設立年限、資本額、股權分散仍須符合。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.564 第 7 題",
+   "label": "書 p.564 第 7 題",
+   "stem": "公司欲申請上市，____超過____或60億元以上者，可在同時符合其他條件下免除獲利能力條件要求。以上空格為：",
+   "opts": [
+    "市值、20億",
+    "營收、30億",
+    "市值、50億",
+    "營收、50億"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>市值夠大可免獲利能力條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市值達50億元以上可適用較寬鬆規定；市值達60億元以上可適用更寬鬆規定。題目空格第二個為60億元，第一個填市值、50億。（1）20億太低，（2）（4）營收門檻不是此組合。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>50億與60億分屬兩個層級，都以市值計。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.564 第 8 題",
+   "label": "書 p.564 第 8 題",
+   "stem": "申請以科技事業上市之發行公司，其實收資本額至少應達新臺幣多少以上？",
+   "opts": [
+    "一億元",
+    "三億元",
+    "五億元",
+    "十億元"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>科技事業上市的資本額門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須有主管機關出具的科技事業意見書，且實收資本額達三億元以上、普通股達兩千萬股以上。（1）一億元太低，（3）（4）過高。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>三億元搭配兩千萬股。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.565 第 9 題",
+   "label": "書 p.565 第 9 題",
+   "stem": "科技事業申請上市，其申請上市最近期財務報告之淨值，不得低於財務報告所列示股本多少？",
+   "opts": [
+    "2/5",
+    "3/4",
+    "2/3",
+    "1/2"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>科技事業上市的淨值門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>最近期財務報告淨值不得低於股本的三分之二。（1）2/5、（2）3/4、（4）1/2皆非規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>科技事業是2/3，不是1/2。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.565 第 10 題",
+   "label": "書 p.565 第 10 題",
+   "stem": "以下何者為「科技或文化創業事業」之上市標準？",
+   "opts": [
+    "申請上市之實收資本額達新台幣6億元以上",
+    "記名股東人數在1千人以上",
+    "普通股股數達3千萬股以上",
+    "最近期財務報告之淨值不低於財務報告所列示股本二分之一者"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>科技或文化創意事業上市標準。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>記名股東人數須在一千人以上，且內部人及其持股逾50%之法人以外的記名股東不少於五百人。（1）資本額是三億元，不是6億元；（3）普通股是兩千萬股，不是三千萬股；（4）淨值是三分之二，不是二分之一。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.565 第 11 題",
+   "label": "書 p.565 第 11 題",
+   "stem": "某公司屬於政府獎勵民間參與之國家重大公共建設事業，取得中央政府出資50%以上之法人核准投資興建及營運之特許權合約欲申請上市時，其特許營運權尚有存續期間需至少有多少年以上？",
+   "opts": [
+    "7年",
+    "10年",
+    "20年",
+    "無此條件"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>國家重大公共建設事業（特許權）的上市條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>特許營運權尚有存續期間須在20年以上。（1）7年、（2）10年太短，（4）也並非沒有條件。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.566 第 12 題",
+   "label": "書 p.566 第 12 題",
+   "stem": "申請股票上市之發行公司雖符合上市審查準則之上市條件，但有以下何種情況，經證交所認為不宜上市，得不同意其股票上市？",
+   "opts": [
+    "財務或業務未能與他人獨立劃分",
+    "所營事業嚴重衰退",
+    "申請公司或其現任董事、總經理或實質負責人於最近三年內有違反誠信原則",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>符合條件仍可被拒絕上市的情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>財務或業務未能與他人獨立劃分、所營事業嚴重衰退、公司或現任董事、總經理或實質負責人最近三年內有違反誠信原則之行為，都屬於證交所可不同意上市的情事。三項皆是，故選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.566 第 13 題",
+   "label": "書 p.566 第 13 題",
+   "stem": "申請股票上市之發行公司雖符合上市審查準則之上市條件，但有以下何種情況，經證交所認為不宜上市，得不同意其股票上市？",
+   "opts": [
+    "有足以影響公司財務業務正常營運之重大勞資糾紛或污染環境情事，但已經改善",
+    "有重大非常規交易，但已經改善",
+    "申請公司或其現任董事、總經理或實質負責人於最近十年前有違反誠信原則",
+    "有虛偽不實或違法情事，足以影響其上市後之證券價格，而及於市場秩序或損害公益之虞"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證交所可不同意上市的情事。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>重點是「尚未改善」才會被拒。（1）（2）已改善，不算；（3）違反誠信是看最近三年，十年前不算；（4）有虛偽不實或違法情事足以影響上市後證券價格，屬可拒絕情事。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>勞資糾紛、非常規交易：未改善才拒，已改善不拒。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.566 第 14 題",
+   "label": "書 p.566 第 14 題",
+   "stem": "初次申請股票上市之發行公司，所應提交集中保管股票之總計比率，在已發行股份總額三千萬股以下者，應提交股份總額百分之多少？",
+   "opts": [
+    "5%",
+    "15%",
+    "25%",
+    "50%"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市前應提交集中保管的股票比率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>已發行股份總額在三千萬股以下者，應提交股份總額25%。（1）5%、（2）15%、（4）50%皆不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.567 第 15 題",
+   "label": "書 p.567 第 15 題",
+   "stem": "某初次申請上市公司，於證交所函知同意上市後，擬辦理公開承銷，惟遭股市大跌之影響，擬申請延後上市買賣，如何辦理？",
+   "opts": [
+    "有正當理由，但僅有一個月緩衝期",
+    "有正當理由，得延長至承銷商規劃任何上市買賣之日期",
+    "不得延長",
+    "有正當理由，得延長三個月，延長以一次為限"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市契約生效後延後上市買賣。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須在證交所函知之日起三個月內上市買賣，否則上市契約被撤銷。有正當理由可申請延長三個月，且以一次為限。（1）（2）期限不對，（3）並非不得延長。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>原三個月，可延三個月，只能延一次。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.567 第 16 題",
+   "label": "書 p.567 第 16 題",
+   "stem": "證券公司申請其股票上市，除符合上市審查準則有關規定外，並應同時經營證券承銷、自行買賣及行紀或居間等三種業務屆滿幾個完整會計年度？",
+   "opts": [
+    "二個",
+    "三個",
+    "五個",
+    "七個"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券公司申請上市的經營年資。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>須同時經營承銷、自行買賣、行紀或居間三種業務滿五個完整會計年度。其餘年數皆不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.567 第 17 題",
+   "label": "書 p.567 第 17 題",
+   "stem": "某上市公司之市值20億元子公司擬申請上市，其合併財務報表中最近一個會計年度之淨值總額達10億元，且稅前淨利占淨值總額之比率，於最近二個會計年度均達6%以上，以下敘述何者為是？",
+   "opts": [
+    "目前法令不允許母子公司皆上市",
+    "該公司不符上市資格，因該公司最近一個會計年度之股東權益未達新臺幣20億元以上",
+    "該子公司具備上市資格",
+    "選項（1）（2）（3）皆非"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>子公司上市的淨值與獲利門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>合併財務報表最近一年淨值總額須達10億元以上，且最近兩年稅前淨利占淨值總額比率均達3%以上。此子公司淨值10億、比率6%，兩項都符合，具備上市資格。（1）母子公司並非不得同時上市；（2）20億並非要求。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>母子公司皆上市並未禁止。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.568 第 18 題",
+   "label": "書 p.568 第 18 題",
+   "stem": "某創投創業投資公司申請股票上市，以下何者為必要滿足條件？",
+   "opts": [
+    "章程應載明公司永續經營之意旨",
+    "申請上市時實收資本額達新台幣十五億元以上且募集發行普通股股數達七千五百萬股以上",
+    "未從事「創業投資事業輔導辦法」規定以外之任何業務",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>創業投資公司申請上市的必要條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>章程須載明公司永續經營之意旨；實收資本額須達十五億元以上且普通股達七千五百萬股以上；不得從事創投輔導辦法以外的業務。三項都是必要條件，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.568 第 19 題",
+   "label": "書 p.568 第 19 題",
+   "stem": "某創投創業投資公司申請股票上市，以下何者非必要滿足條件？",
+   "opts": [
+    "符合有價證券上市審查準則第四條上市標準",
+    "申請上市時最近期財務報告之投資總額達申請公司資產總額60%以上",
+    "申請上市時持有任一公開發行公司之股份未逾該公開發行公司已發行有表決權股份總數之20%",
+    "申請上市時投資任一被投資公司之投資總額未逾申請公司最近期財務報告資產總額之20%"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>創投公司上市條件中找出不是必要條件者。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>持有任一公開發行公司股份，須未逾該公司有表決權股份總數的30%，不是20%，所以（3）敘述錯誤。其餘（1）（2）（4）皆為規定：符合一般上市標準、投資總額達資產總額60%以上、投資任一被投資公司不超過資產總額20%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>持股上限30%，單一投資額上限20%，兩個數字別對調。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.568 第 20 題",
+   "label": "書 p.568 第 20 題",
+   "stem": "申請資產基礎證券上市之公司，證交所得同意其上市所須符合之條件，以下何者為非？",
+   "opts": [
+    "自上市買賣日起算，其到期日滿一年",
+    "受益人或持有人人數須達三人",
+    "發行總額達新臺幣伍億元以上",
+    "面額為新臺幣十萬元"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>資產基礎證券上市條件，找出錯誤者。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>受益人或持有人須達五人以上，不是三人，所以（2）錯誤。其餘正確：到期日須一年以上、發行總額達五億元以上、面額為十萬元。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.569 第 21 題",
+   "label": "書 p.569 第 21 題",
+   "stem": "外國發行人暨其存託機構擬將其發行之臺灣存託憑證申請上市，則依據註冊地國法律發行之股票或表彰其股票之有價證券，依法需符合何種條件？",
+   "opts": [
+    "需於外國證券市場上市滿三年",
+    "不需任何條件，即可於證交所上市",
+    "不得申請於我國證券市場上市",
+    "已在金管會核定之外國證券市場主板上市者"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國發行人發行臺灣存託憑證（TDR）上市的條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>其原股票須在主管機關核定的海外證券市場主板掛牌交易，不需掛牌滿一定期間。（1）三年是錯的，（2）並非無條件，（3）可以申請。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.569 第 22 題",
+   "label": "書 p.569 第 22 題",
+   "stem": "國外有價證券發行臺灣存託憑證申請上市，外國發行人依據註冊地法律發行之股票，需在經主管機關核定之海外證券市場之一主板掛牌交易滿多久者，始得申請？",
+   "opts": [
+    "三個月",
+    "一年",
+    "三年",
+    "無限制"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>TDR 原股票在海外上市的期間要求。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>只要已在核定的海外證券市場主板掛牌交易即可，沒有滿多久的限制。（1）三個月、（2）一年、（3）三年都是多加的條件。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.569 第 23 題",
+   "label": "書 p.569 第 23 題",
+   "stem": "假設甲證券公司發生資本額變更，則應於幾日內，填具變更登記申請書，連同有關文件送交證交所加具意見後轉報主管機關核准變更？",
+   "opts": [
+    "一日",
+    "三日",
+    "五日",
+    "十日"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商變更資本額的申報期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>資本額、營業處所或董事長變更，應於五日內填具變更登記申請書，送證交所加具意見後轉報主管機關核准。其餘日數不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.570 第 24 題",
+   "label": "書 p.570 第 24 題",
+   "stem": "證券商應按月編造資本適足明細申報表一份，於次月何日前送達證交所？",
+   "opts": [
+    "三日",
+    "七日",
+    "十日",
+    "十五日"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>資本適足明細申報表的申報期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>按月編造，於次月十日前以電子媒體向證交所申報。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.570 第 25 題",
+   "label": "書 p.570 第 25 題",
+   "stem": "證券商在集中交易市場買賣，當日輸入委託或自行買賣總金額，不得超過其可動用資金淨值的：",
+   "opts": [
+    "二倍",
+    "五倍",
+    "十倍",
+    "二十倍"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商當日買賣申報總金額上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>不得超過可動用資金淨額的20倍，超過時證交所得停止其輸入買賣申報。（1）（2）（3）倍數過低，是淨值不足時才調降的倍數。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>20倍是基本值；淨值不足實收資本時才調降。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.570 第 26 題",
+   "label": "書 p.570 第 26 題",
+   "stem": "證券商淨值僅達實收資本額3/4者，其每日申報委託或自行買賣上市有價證券之總金額，為其可動用資金淨額之幾倍？",
+   "opts": [
+    "二倍",
+    "五倍",
+    "十倍",
+    "二十倍"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>淨值不足時的倍數調整。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>淨值低於實收資本額但高於二分之一，倍數調整為10倍；低於二分之一調整為5倍；連續三個月低於二分之一調整為2倍。本題淨值為實收資本額的3/4，落在中間段，所以是10倍。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.570 第 27 題",
+   "label": "書 p.570 第 27 題",
+   "stem": "初次申請股票上市之發行公司，其有價證券上市契約生效後，於證交所函知之日起多久以內未依規定上市，其上市案會被撤銷？",
+   "opts": [
+    "一個月",
+    "三個月",
+    "六個月",
+    "十二個月"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市契約生效後須依期上市買賣。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>自證交所函知之日起三個月內未上市買賣，上市案應撤銷並報主管機關備查。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.570 第 28 題",
+   "label": "書 p.570 第 28 題",
+   "stem": "發行公司申請有價證券上市，需在何時起上傳申報其公開說明書？",
+   "opts": [
+    "買賣開始日期",
+    "買賣開始日期一日前",
+    "與證交所簽訂上市契約日期",
+    "與證交所簽訂上市契約並接到證交所通知後"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>公開說明書上傳的時點。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>與證交所簽訂上市契約後，接到證交所通知，就要把公開說明書電子檔上傳至指定申報系統。（1）（2）是買賣開始日，時點太晚；（3）簽約當日還未接到通知。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>公開說明書是接到通知後上傳；上市公告事項才是買賣開始日一日前。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.571 第 29 題",
+   "label": "書 p.571 第 29 題",
+   "stem": "發行公司申請有價證券上市，應在何時將上市有關事項，上傳證交所指定之網際網路資訊申報系統？",
+   "opts": [
+    "買賣開始日期",
+    "買賣開始日期一日前",
+    "買賣開始日期後一日內",
+    "與證交所簽訂上市契約日期"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市有關事項的申報時點。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應於與證交所洽定的上市買賣開始日期一日前，向指定網際網路資訊申報系統申報。（1）買賣開始日當天、（3）買賣開始後，皆太晚；（4）簽約日是上傳公開說明書的階段。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.571 第 30 題",
+   "label": "書 p.571 第 30 題",
+   "stem": "發行公司申請有價證券上市，何者並非應申報之上市公告事項？",
+   "opts": [
+    "上市有價證券種類、數量",
+    "上市買賣開始日期",
+    "公司存續期間",
+    "證券承銷商名稱"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市公告事項包括哪些。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>包括公司名稱、有價證券種類與數量、權利義務、面額、買賣開始日期、核准文號、過戶機構、承銷商名稱、承銷期間價格數量等。公司存續期間不在其中，選（3）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.571 第 31 題",
+   "label": "書 p.571 第 31 題",
+   "stem": "上市公司辦理有價證券過戶或股票分割事宜，應於接受申請日起幾日內辦理完竣？",
+   "opts": [
+    "二日內",
+    "三日內",
+    "五日內",
+    "七日內"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市公司辦理過戶或股票分割的期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應於接受申請日起三日內辦理完竣。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.571 第 32 題",
+   "label": "書 p.571 第 32 題",
+   "stem": "有關證交所終止上市公司上市之情形，不包括下列何者？",
+   "opts": [
+    "經法院裁定准予重整確定",
+    "依證券交易法§36規定公告並申報之最近期財務報告淨值為負數者",
+    "重大違反上市契約規定者",
+    "公司營業範圍有變更"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證交所終止上市的情形，找不包括者。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>准予重整確定、淨值為負數、重大違反上市契約，都是終止上市事由。公司營業範圍變更並無此規定，所以選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.572 第 33 題",
+   "label": "書 p.572 第 33 題",
+   "stem": "上市特別股發行總額低於多少或發行股數低於一定股數，證交所應報經主管機關終止其上市？",
+   "opts": [
+    "2億元",
+    "4億元",
+    "6億元",
+    "10億元"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>上市特別股的終止上市標準。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>特別股發行總額低於新臺幣2億元，或發行股數低於2千萬股，證交所終止其上市並報請主管機關備查。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.572 第 34 題",
+   "label": "書 p.572 第 34 題",
+   "stem": "證券商受託買賣輸入買賣申報項目不包括：",
+   "opts": [
+    "交易種類",
+    "證券商代號",
+    "委託人帳號",
+    "委託人銀行帳戶餘額"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>買賣申報輸入項目。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>需輸入證券商代號、委託書編號、委託書種類、委託人帳號、有價證券代號、交易種類、價格、數量、買賣別與有效期別。委託人銀行帳戶餘額不屬申報項目，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.572 第 35 題",
+   "label": "書 p.572 第 35 題",
+   "stem": "集中市場於交易時間內即時資訊之揭示決定原則，以下何者為是？",
+   "opts": [
+    "僅揭成交價量",
+    "揭露最佳二檔買賣價格及未成交數量",
+    "揭露所有買賣價格",
+    "揭露最佳五檔買賣價格及未成交數量"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>交易時間內即時資訊揭示內容。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>揭示成交價量，以及未成交的最高五檔買進與最低五檔賣出價量。（1）（2）揭露太少，（3）也不是全部揭露。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>是五檔，不是二檔。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.572 第 36 題",
+   "label": "書 p.572 第 36 題",
+   "stem": "證券經紀商將買賣申報輸入證交所後，欲申請變更買賣申報，以下哪種情況須先撤銷原買賣申報，再重新申報？",
+   "opts": [
+    "增加申報數量",
+    "減少申報數量",
+    "變更限價買賣申報之價格",
+    "選項（1）（2）（3）皆不須先撤銷再重新申報"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>變更買賣申報的規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>減少申報數量或變更限價價格可直接變更；其他變更（如增加數量）須先撤銷原申報再重新申報。所以增加數量須撤單重報，選（1）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>減量、改限價：可直接改。增量：須撤單重來。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.573 第 37 題",
+   "label": "書 p.573 第 37 題",
+   "stem": "我國股市「開盤價」以何種方式決定及開盤時在同價位情況下，成交優先順序如何決定？",
+   "opts": [
+    "採集合競價，同價位以電腦隨機排序決定",
+    "採集合競價，同價位以時間決定",
+    "採逐筆交易，同價位以時間決定",
+    "採逐筆交易，同價位以電腦隨機排序決定"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>開盤採集合競價，同價位的優先順序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>題庫答案：採集合競價，同價位以時間決定。</span><span class=\"why-sec\"><span class=\"why-h\">答案</span>（2）</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.573 第 38 題",
+   "label": "書 p.573 第 38 題",
+   "stem": "若一檔證券最佳五檔價量如下表，在逐筆交易時段內某人以市價買入 20 張，若此段期間內沒有其他人下單或取消下單，某人交易結果為何？ 買進價格|買進張數|賣出價格|賣出張數 18.62|17|18.63|17 18.61|7|18.64|8 18.60|5|18.65|6 18.59|2|18.66|3 18.58|1|18.67|1",
+   "opts": [
+    "僅 17 張 18.63 元成交",
+    "僅 17 張 18.62 元成交",
+    "17 張 18.63 元成交、3 張 18.64 元成交",
+    "17 張 18.62 元成交、3 張 18.61 元成交"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>逐筆交易時段市價買進的撮合。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市價買單從最低賣價依序吃進。賣方18.63有17張，全吃後還差3張，再以18.64成交3張，共20張。（1）只成交17張不夠；（2）（4）是買方價位，買單不會用。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>買單往上吃賣價；賣單往下吃買價。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.573 第 39 題",
+   "label": "書 p.573 第 39 題",
+   "stem": "若一檔證券最佳五檔價量如下表，在逐筆交易時段內某人以市價賣出 20 張，若此段期間內沒有其他人下單或取消下單，某人交易結果為何？ 買進價格|買進張數|賣出價格|賣出張數 18.62|17|18.63|17 18.61|7|18.64|8 18.60|5|18.65|6 18.59|2|18.66|3 18.58|1|18.67|1",
+   "opts": [
+    "僅 17 張 18.63 元成交",
+    "僅 17 張 18.62 元成交",
+    "17 張 18.63 元成交、3 張 18.64 元成交",
+    "17 張 18.62 元成交、3 張 18.61 元成交"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>逐筆交易時段市價賣出的撮合。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市價賣單從最高買價依序成交。買方18.62有17張，不足3張再以18.61成交3張，共20張。（1）（3）是賣方價位，賣單不會用。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>賣單往下吃買價。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.574 第 40 題",
+   "label": "書 p.574 第 40 題",
+   "stem": "現行股票集中市場交易制度中實施所謂之「瞬間價格穩定措施」，在下列何者情況不適用？",
+   "opts": [
+    "個股收盤前 10 分鐘",
+    "個股開盤參考價低於 1 元者",
+    "初次上市普通股採無升降幅度限制期間",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>瞬間價格穩定措施的適用範圍。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>初次上市普通股無升降幅度限制期間、被延長撮合間隔時間的證券、開盤競價基準低於一元者，都不適用；收盤前一段時間也不適用。三項皆不適用，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.574 第 41 題",
+   "label": "書 p.574 第 41 題",
+   "stem": "下列何種情況不能以市價進行委託？",
+   "opts": [
+    "初次上市普通股採無升降幅度限制期間",
+    "無升降幅度限制之有價證券",
+    "被證交所施行延長撮合間隔時間之有價證券",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>不得以市價申報的情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>初次上市普通股無升降幅度限制期間、無升降幅度限制的有價證券、被延長撮合間隔時間的有價證券，皆不得以市價申報。三項皆是，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.575 第 42 題",
+   "label": "書 p.575 第 42 題",
+   "stem": "若一檔證券最佳五檔價量如下表，在逐筆交易時段內甲以市價賣出 18 張，乙同時以限價 18.60 元賣出 5 張，若此段期間內沒有其他人下單或取消下單，乙之成交價格將為： 買進價格|買進張數|賣出價格|賣出張數 18.62|17|18.63|17 18.61|7|18.64|8 18.60|5|18.65|6 18.59|2|18.66|3 18.58|1|18.67|1",
+   "opts": [
+    "18.63 元",
+    "18.62 元",
+    "18.61 元",
+    "18.60 元"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>市價賣單與限價賣單同時進場的成交價。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>甲市價賣18張，先以18.62成交17張，再以18.61成交1張，買單18.61剩6張。乙限價賣18.60，可在18.60以上成交，故吃18.61的買單，成交價18.61。市價單在撮合順序上優先於限價單。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>賣出限價是底線，成交價可以比限價更高。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.575 第 43 題",
+   "label": "書 p.575 第 43 題",
+   "stem": "若一檔證券最佳五檔價量如下表，在逐筆交易時段內甲以市價賣出 20 張，乙同時以限價 18.61 元賣出 15 張，若此段期間內沒有其他人下單或取消下單，乙可立即成交幾張？ 買進價格|買進張數|賣出價格|賣出張數 18.62|17|18.63|17 18.61|7|18.64|8 18.60|5|18.65|6 18.59|2|18.66|3 18.58|1|18.67|1",
+   "opts": [
+    "0 張",
+    "5 張",
+    "4 張",
+    "15 張"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>接續上題的撮合。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>甲市價賣20張，吃掉18.62的17張與18.61的3張，18.61買單剩4張。乙限價賣18.61，可接受18.61以上，所以僅能立即成交4張，剩下11張掛在賣方等待。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.576 第 44 題",
+   "label": "書 p.576 第 44 題",
+   "stem": "投資人下單購買上市公司股票，買賣申報有效期別可為：",
+   "opts": [
+    "當日有效",
+    "立即成交否則取消",
+    "立即全部成交否則取消",
+    "選項（1）（2）（3）皆可"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>買賣申報有效期別。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>分為當日有效、立即成交否則取消、立即全部成交否則取消三種，都可使用。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.576 第 45 題",
+   "label": "書 p.576 第 45 題",
+   "stem": "採集合競價期間，可用何種方式下單？",
+   "opts": [
+    "限價且當日有效",
+    "市價且當日有效",
+    "限價立即成交否則取消",
+    "市價立即全部成交否則取消"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>集合競價期間可用的下單方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市價，或立即成交否則取消、立即全部成交否則取消，只能在逐筆交易期間輸入。所以集合競價只能用限價且當日有效，選（1）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>集合競價只能限價、當日有效。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.576 第 46 題",
+   "label": "書 p.576 第 46 題",
+   "stem": "以下有關買賣委託之敘述，何者錯誤？",
+   "opts": [
+    "買賣申報價格分為限價與市價",
+    "市價係指委託人未限定價格",
+    "限價賣出時，不得在限價以下成交",
+    "限價賣出時，得在限價以下成交"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>限價與市價的成交規則，找錯誤者。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>限價賣出時，只能在限價或更高價格成交，不得低於限價。所以（4）敘述錯誤。（1）（2）（3）皆正確。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>限價買：限價或更低；限價賣：限價或更高。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.576 第 47 題",
+   "label": "書 p.576 第 47 題",
+   "stem": "下列有關買賣申報價格之敘述何者正確？",
+   "opts": [
+    "市價係指委託人未限定價格，得在該有價證券當日升降幅度內成交",
+    "立即成交否則取消係指買賣申報輸入時，如未能於當次撮合全部成交，其餘量取消",
+    "當日有效係指買賣申報如未能一次全部成交，其餘量未撤銷，當市有效",
+    "選項（1）（2）（3）皆正確"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>買賣申報價格與有效期別的敘述。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>三項敘述都正確：市價是未限定價格，在當日升降幅度內成交；立即成交否則取消，未能當次全部成交則其餘量取消；當日有效，其餘量未撤銷則當市有效。選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.577 第 48 題",
+   "label": "書 p.577 第 48 題",
+   "stem": "下列有關買賣申報價格之敘述何者正確？",
+   "opts": [
+    "市價係指委託人未限定價格，得在該有價證券當日升降幅度內成交",
+    "限價買進時，可成交之最高價即限價",
+    "限價賣出時，可成交之最低價即限價",
+    "選項（1）（2）（3）皆正確"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>限價與市價的成交範圍。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市價是在當日升降幅度內成交；限價買進時最高只能付限價，限價賣出時最低只能賣到限價。三項敘述都正確，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.577 第 49 題",
+   "label": "書 p.577 第 49 題",
+   "stem": "初次上市之有價證券競價買賣，為計算升降幅度之參考基準，係按上市前之何種價格？",
+   "opts": [
+    "帳面價格",
+    "公開銷售價格",
+    "申報買賣價格",
+    "成交加權平均價格"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>初次上市證券的升降幅度參考價。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>初次上市的證券競價買賣，以上市前的公開銷售價格為計算升降幅度的參考基準。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.577 第 50 題",
+   "label": "書 p.577 第 50 題",
+   "stem": "在證券交易集中市場對申報買賣之價格單位，係以：",
+   "opts": [
+    "股票以一股為準",
+    "公債及公司債以面額百元為準",
+    "受益憑證以每受益權單位為準",
+    "選項（1）（2）（3）皆正確"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>申報買賣的價格單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>股票以一股為準，公債及公司債以面額百元為準，受益憑證以每受益權單位為準。三項皆正確，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.577 第 51 題",
+   "label": "書 p.577 第 51 題",
+   "stem": "集中交易市場申報買賣之升降單位，轉換公司債市價一百元者，其每一升降單位為何？",
+   "opts": [
+    "一分",
+    "五分",
+    "五角",
+    "一元"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>轉換公司債的升降單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>轉換公司債價格未滿150元，升降單位為5分；150元至未滿1,000元為一元；1,000元以上為5元。本題100元屬未滿150元，故5分。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>150元以下5分，150元至1,000元一元，1,000元以上5元。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.577 第 52 題",
+   "label": "書 p.577 第 52 題",
+   "stem": "在有價證券集中交易之買賣申報價格，如遇上市公司盈餘或資本公積轉增資時，股票除權交易開始日升降幅度之計算，下列何者為是？",
+   "opts": [
+    "以前一日開盤價格減除權利價值後為計算之參考基準",
+    "以前一日收盤價格減除權利價值後為計算之參考基準",
+    "以當日收盤價格減除股息及紅利金額後為計算之參考基準",
+    "以當日開盤價格減除股息及紅利金額後為計算之參考基準"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>除權交易開始日的升降幅度基準。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>盈餘或資本公積轉增資時，除權交易開始日以前一日收盤價減除權利價值後，作為計算升降幅度的基準。（1）（4）用開盤價不對，（3）用當日收盤價也不對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.578 第 53 題",
+   "label": "書 p.578 第 53 題",
+   "stem": "有關盤後定價交易之時間，下列何者正確？",
+   "opts": [
+    "13:00~14:30",
+    "13:30~14:00",
+    "14:00~14:30",
+    "14:00~15:00"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>盤後定價交易時間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>14:00至14:30申報買賣，一律以當日收盤價撮合成交。其他時段都不符。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.578 第 54 題",
+   "label": "書 p.578 第 54 題",
+   "stem": "投資人因證券交易違背契約，經證交所或櫃買中心轉知各證券經紀商後未結案且未滿幾年者，證券商應拒絕接受開戶？",
+   "opts": [
+    "三年",
+    "五年",
+    "七年",
+    "一年"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>違約投資人拒絕開戶的期間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>因證券交易違背契約，經轉知各證券經紀商後未結案且未滿五年者，證券商應拒絕開戶，已開戶者拒絕受託。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>五年；與外國有價證券開戶的違約限制相同。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.578 第 55 題",
+   "label": "書 p.578 第 55 題",
+   "stem": "證券經紀商受理大陸地區人民開立之帳戶，可受託何種買賣？",
+   "opts": [
+    "可自由買賣上市股票",
+    "可自由買賣上櫃股票",
+    "僅得受託買入，不得受託賣出",
+    "僅得受託賣出，不得受託買入"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>大陸地區人民帳戶的受託限制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>僅得受託賣出，不得受託買入。（3）與規定相反。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.578 第 56 題",
+   "label": "書 p.578 第 56 題",
+   "stem": "關於經紀商對於客戶電話委託下單，下述說明何者為是？",
+   "opts": [
+    "主管機關依個案處理其是否必須同步錄音",
+    "法令對券商並未規定其必須進行同步錄音",
+    "券商必須進行同步錄音，並至少保存一年",
+    "券商必須進行同步錄音，並至少保存五年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>電話委託的錄音規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>電話委託應同步錄音，錄音紀錄至少保存一年。（1）（2）並非個案處理或不用錄音，（4）保存期限是一年不是五年。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.579 第 57 題",
+   "label": "書 p.579 第 57 題",
+   "stem": "有價證券依「證交所股份有限公司實施股市監視制度辦法」採處置措施者，經紀商受託買賣時應如何因應？",
+   "opts": [
+    "向委託人預先收取款券或融資自備價款或融券保證金",
+    "無須有特別作為",
+    "限制買賣金額",
+    "停止此一證券之下單買賣"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>採處置措施有價證券的受託作法。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>經證交所依股市監視制度採處置措施的證券，證券商應於受託買賣當日，向委託人預先收取款券或融資自備款、融券保證金。並非停止買賣或只限制金額。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.579 第 58 題",
+   "label": "書 p.579 第 58 題",
+   "stem": "證券經紀商不得受理下列何款之有價證券委託買賣？",
+   "opts": [
+    "全權代為選擇證券種類之委託買賣",
+    "全權代為決定買賣數量之委託買賣",
+    "全權代為決定買賣價格之委託買賣",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>全權委託代客買賣的禁止。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證券經紀商不得接受對有價證券買賣代為決定種類、數量、價格或買入賣出的全權委託。三項都是，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.579 第 59 題",
+   "label": "書 p.579 第 59 題",
+   "stem": "下列交易行為何者為證券商或其分支機構所禁止？",
+   "opts": [
+    "以全部或部分相同之上市證券之買入委託與賣出委託在場外私相抵算",
+    "與他證券商相互在場外為對敵之買賣",
+    "未經主管機關許可買賣未上市股票",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商禁止行為。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>不得在場外私相抵算買賣委託、與他證券商在場外對敵買賣、未經許可買賣非在證交所上市的證券。三項皆禁止，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.579 第 60 題",
+   "label": "書 p.579 第 60 題",
+   "stem": "於集中交易市場買賣在我國上市之外國股票使用之貨幣，以下何者為準？",
+   "opts": [
+    "中央銀行同意之幣別",
+    "證期局同意之幣別",
+    "財政部同意之幣別",
+    "外國發行人向證交所申請上市之幣別"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國股票買賣使用的貨幣。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>以外國發行人向證交所申請上市的幣別為準。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.579 第 61 題",
+   "label": "書 p.579 第 61 題",
+   "stem": "在證券集中交易市場為第一上市之外國股票交易單位為何？",
+   "opts": [
+    "一股",
+    "一百股",
+    "一千股",
+    "外國股票原流通市場之交易單位"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>第一上市外國股票的交易單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>第一上市的外國股票交易單位為一千股。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>第一上市是一千股；第二上市沿用原市場交易單位。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.580 第 62 題",
+   "label": "書 p.580 第 62 題",
+   "stem": "集中交易申報買賣第二上市之外國股票之交易單位應為何？",
+   "opts": [
+    "一千股",
+    "一萬股",
+    "十萬股",
+    "外國股票原流通市場之交易單位"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>第二上市外國股票的交易單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>第二上市的外國股票交易單位，依外國股票原流通市場的交易單位。（1）一千股是第一上市的單位。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>第二上市沿用原市場；第一上市一千股。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.580 第 63 題",
+   "label": "書 p.580 第 63 題",
+   "stem": "在證券集中交易市場第二上市之外國股票每日市價升降幅度，除證券主管機關另有規定者外，為下列何者？",
+   "opts": [
+    "7%",
+    "10%",
+    "20%",
+    "不予限制"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>第二上市外國股票的升降幅度。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>除主管機關另有規定外，一律不予限制。（1）7%、（2）10%、（3）20%都是升降幅度限制，不適用。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.580 第 64 題",
+   "label": "書 p.580 第 64 題",
+   "stem": "外國股票之買賣，其買賣申報之競價方式為：",
+   "opts": [
+    "集合競價及連續競價",
+    "逐筆交易及連續競價",
+    "集合競價及逐筆交易",
+    "協議競價及逐筆交易"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國股票的競價方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>準用營業細則規定，分為集合競價及逐筆交易。沒有「連續競價」「協議競價」這種分類，所以選（3）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.580 第 65 題",
+   "label": "書 p.580 第 65 題",
+   "stem": "在證券集中交易市場上市之外國股票分派股息、紅利之內容，外國發行人指定之專責機構應於外國發行人決定之日起，原則上至遲幾個營業日內應送達證交所？",
+   "opts": [
+    "三個",
+    "五個",
+    "十二個",
+    "十五個"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>外國股票分派股息、紅利的送達期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>專責機構應於外國發行人決定之日起十二個營業日內，送達證交所；若其法令規定較短，依其規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.580 第 66 題",
+   "label": "書 p.580 第 66 題",
+   "stem": "證券商受託買賣外國有價證券，對委託人委託買入有價證券權益之行使，應依何者法令規章為之？",
+   "opts": [
+    "依各交易市場當地之法規",
+    "依交易所及自律機構之規章",
+    "依「證券商受託買賣外國有價證券管理規則」規定",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商受託買賣外國有價證券的權益行使依據。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>應依該管理規則、各交易市場當地法規、交易所及自律機構規章，以及與委託人的約定辦理。三項都是，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.581 第 67 題",
+   "label": "書 p.581 第 67 題",
+   "stem": "下列何者非適用「境外結構型商品規則」第三條規定所稱之投資人？",
+   "opts": [
+    "專業投資人",
+    "非專業投資人",
+    "專業機構投資人",
+    "散戶投資人"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>境外結構型商品規則所稱投資人。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>適用的是專業投資人、專業機構投資人、非專業投資人這三種分類。「散戶投資人」不是規則中的用語，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.581 第 68 題",
+   "label": "書 p.581 第 68 題",
+   "stem": "證券商受託買賣外國有價證券契約，以下何種情況證券商不得接受其開戶，已開戶者應取消其開戶？",
+   "opts": [
+    "受破產之宣告尚未經復權",
+    "法人委託開戶未能提出該法人授權開戶之證明",
+    "未成年人未經法定代理人代理",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商不得接受開戶的情形。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>未成年人未經法定代理人代理、受破產宣告未經復權、法人委託未能提出授權證明，三項都不得開戶，已開戶者應取消。選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.581 第 69 題",
+   "label": "書 p.581 第 69 題",
+   "stem": "證券商接受委託人以定期定股及定期定額方式委託買賣外國有價證券，買賣標的以中長期投資為原則，且以下哪項不在投資範圍之內？",
+   "opts": [
+    "股票",
+    "受益憑證",
+    "存託憑證",
+    "選項（1）（2）（3）均在投資範圍之內"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考外國有價證券定期定股、定期定額的投資範圍。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>範圍限股票、受益憑證、存託憑證，且受益憑證只限不具槓桿或放空效果的 ETF。三項都在範圍內，故選全部。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.582 第 70 題",
+   "label": "書 p.582 第 70 題",
+   "stem": "證券商接受委託人以定期定股及定期定額方式委託買賣外國有價證券，買賣標的以中長期投資為原則，以下哪項不在投資範圍之內？",
+   "opts": [
+    "股票",
+    "存託憑證",
+    "反向型 ETF 受益憑證",
+    "選項（1）（2）（3）均在投資範圍之內"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>同樣考定期定股、定期定額的外國有價證券投資範圍。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>可投股票、存託憑證，以及不具槓桿或放空效果的 ETF。反向型 ETF 具放空效果，不在範圍內。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>槓桿型、反向型 ETF 都不行，只有一般型 ETF 可以。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.582 第 71 題",
+   "label": "書 p.582 第 71 題",
+   "stem": "證券商受託買進外國有價證券，除另有規定者外，一般應如何進行保管？",
+   "opts": [
+    "以證券商名義寄託於交易當地保管機構保管",
+    "以複受託金融機構名義寄託於交易當地保管機構保管",
+    "委由臺灣集中保管結算所股份有限公司保管",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考證券商受託買進外國有價證券的保管方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>三種方式都可以：以證券商名義、以複受託金融機構名義寄託於當地保管機構，或委由臺灣集中保管結算所保管。故三項皆是。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.582 第 72 題",
+   "label": "書 p.582 第 72 題",
+   "stem": "證券商受託買進外國有價證券，除專業機構投資人外，應如何保管？",
+   "opts": [
+    "以委託人名義寄託於交易當地保管機構保管",
+    "以往來銀行名義寄託於交易當地保管機構保管",
+    "委由臺灣集中保管結算所股份有限公司保管",
+    "選項（1）（2）（3）皆可"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考一般客戶買進外國有價證券的保管方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>規定是以證券商或複受託金融機構名義寄託當地保管機構，或委由集保保管。不是以委託人名義，也不是往來銀行名義，只有（3）符合。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>寄託名義是券商或複受託機構，不是委託人本人。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.582 第 73 題",
+   "label": "書 p.582 第 73 題",
+   "stem": "有關證券商受託買賣外國有價證券之規定，下列何者錯誤？",
+   "opts": [
+    "證券商受託買賣，應如期與委託人履行交割",
+    "委託人不以交割款項交付於證券商者，即為違約",
+    "委託人違約時，證券商應依契約關於不履行交割違約之處理事項處置，並得逕行解除受託契約",
+    "證券商對於違約事項之處置，屬於契約行為，不須函報金管會備查"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考證券商受託買賣外國有價證券的違約處理。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>委託人不如期交付款項或證券即違約，券商依契約處置並可逕行解除契約，但處置後應即函報金管會備查，並副本通知委託人。（4）說不須函報是錯的。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.583 第 74 題",
+   "label": "書 p.583 第 74 題",
+   "stem": "下列有關證券商受託買賣外國有價證券應提供投資人資料何者錯誤？",
+   "opts": [
+    "提供之資料除專業投資人書面同意外，應摘譯為中文",
+    "提供投資人之資料應以本公司或經授權證券商使用者為限",
+    "證券商得以資料或研究報告非本公司所核准發行為由，主張免除其責任",
+    "提供之資料或研究報告，不得有虛偽、隱匿等情事"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考券商提供外國有價證券資料或研究報告的規範。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>資料須以本公司或經授權券商使用為限、摘譯為中文（專業投資人書面同意可免），且不得虛偽隱匿。券商不得以資料非本公司所核准發行為由免責，（3）相反。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.583 第 75 題",
+   "label": "書 p.583 第 75 題",
+   "stem": "證券商受託買賣外國有價證券，應按月編製對帳單，於次月何日前分送委託人查對？",
+   "opts": [
+    "二日",
+    "四日",
+    "十日",
+    "八日"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考外國有價證券對帳單的寄送期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>券商應按月編製對帳單，於次月十日前分送委託人查對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.583 第 76 題",
+   "label": "書 p.583 第 76 題",
+   "stem": "證券商欲經營外國債券之經紀或自營買賣業務，須先取得下列哪一機關許可？",
+   "opts": [
+    "中央銀行",
+    "財政部",
+    "金管會",
+    "經濟部"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考經營外國債券業務須經哪個機關許可。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>券商經營外國債券經紀或自營買賣，須先取得中央銀行許可，不是金管會。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>外國債券牽涉外匯，所以由中央銀行許可。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.583 第 77 題",
+   "label": "書 p.583 第 77 題",
+   "stem": "集中交易市場存託憑證買賣之一個交易單位為何？",
+   "opts": [
+    "五百單位",
+    "一千單位",
+    "五千單位",
+    "一萬單位"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考存託憑證在集中市場的交易單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>存託憑證以一千單位為一個交易單位，申報數量須為其整倍數。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.584 第 78 題",
+   "label": "書 p.584 第 78 題",
+   "stem": "集中交易市場買賣存託憑證之申報升降單位為：",
+   "opts": [
+    "依該存託憑證所表彰之外國股票原流通市場之規定",
+    "準用上市股票升降單位",
+    "準用債券升降單位",
+    "由發行該存託憑證之機構自行訂定"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考存託憑證的申報升降單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>存託憑證買賣申報價格的升降單位，準用上市股票的規定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.584 第 79 題",
+   "label": "書 p.584 第 79 題",
+   "stem": "集中交易市場存託憑證每日之升降幅度為：",
+   "opts": [
+    "7%",
+    "10%",
+    "15%",
+    "不予限制"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考存託憑證每日升降幅度。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>存託憑證每日升降幅度準用上市股票規定，即以開盤競價基準的 10% 為限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.584 第 80 題",
+   "label": "書 p.584 第 80 題",
+   "stem": "證券集中交易市場上市證券拍賣程序，接受委託人委託申請拍賣者，應由下列何者填具申請書向證交所辦理？",
+   "opts": [
+    "證券經紀商",
+    "證券自營商",
+    "證券承銷商",
+    "選項（1）（2）（3）皆可"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考上市證券拍賣由誰向證交所申請。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>委託人委託申請拍賣時，由受託的證券經紀商填具申請書向證交所辦理。自營商、承銷商不是申請人。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.584 第 81 題",
+   "label": "書 p.584 第 81 題",
+   "stem": "證交所應於拍賣上市證券幾日前將拍賣條件公告之？",
+   "opts": [
+    "一日",
+    "二日",
+    "三日",
+    "五日"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考拍賣條件的公告時間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證交所於實施拍賣三日前公告拍賣條件。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.584 第 82 題",
+   "label": "書 p.584 第 82 題",
+   "stem": "證券集中交易市場拍賣上市證券，其拍賣底價及競買申報價格均以何者為計算基準？",
+   "opts": [
+    "每一千股",
+    "每一百股",
+    "每十股",
+    "每一股"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考拍賣底價與競買價格的計算基準。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>拍賣底價及競買申報價格都以每一股為計算基準（權證、受益權單位、存託憑證則以各自單位計算）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.585 第 83 題",
+   "label": "書 p.585 第 83 題",
+   "stem": "證券集中交易市場拍賣上市證券，證券商對於申報之競買數量及價格下列敘述何者正確？",
+   "opts": [
+    "均不得取消或變更",
+    "僅得部分取消或變更",
+    "於申報時間內得予以取消或變更",
+    "於申報時間內得予以變更，但不得取消"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考競買申報的取消與變更。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證券商對已申報的競買數量與價格，在申報時間內可以取消或變更。時間一過就不行。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.585 第 84 題",
+   "label": "書 p.585 第 84 題",
+   "stem": "依「證交所股份有限公司受託辦理上市證券拍賣辦法」規定，申請拍賣之證券，其拍賣數量不得少於：",
+   "opts": [
+    "十萬股",
+    "五十萬股",
+    "一百萬股",
+    "二百萬股"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考申請拍賣的最低數量。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>申請拍賣的證券數量不得少於二百萬股（政府以其持有證券申請者例外）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.585 第 85 題",
+   "label": "書 p.585 第 85 題",
+   "stem": "上市股票拍賣價格的決定為：",
+   "opts": [
+    "按申報數量比例分配",
+    "最低買價優先成交",
+    "最高賣價優先成交",
+    "最高買價優先成交"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考拍賣的成交順序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>拍賣依買價高低成交，申報買價較高者優先成交，故為最高買價優先。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.585 第 86 題",
+   "label": "書 p.585 第 86 題",
+   "stem": "證交所向申請拍賣之證券商收取之拍賣經手費為成交總額之多少？",
+   "opts": [
+    "0.1%",
+    "0.15%",
+    "0.1425%",
+    "0.3%"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考拍賣經手費。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證交所按拍賣成交總額千分之一，向申請拍賣的證券商收取經手費，即 0.1%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>0.1425% 是一般買賣的券商手續費上限，不是拍賣經手費。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.585 第 87 題",
+   "label": "書 p.585 第 87 題",
+   "stem": "參加證券集中交易市場標購上市證券，委託標購者如為本國公司，其轉投資總額最多不得超過實收股本之多少？",
+   "opts": [
+    "10%",
+    "30%",
+    "40%",
+    "50%"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考本國公司參加標購的轉投資上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>本國公司轉投資總額依公司法規定，原則上不得超過實收股本的 40%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.586 第 88 題",
+   "label": "書 p.586 第 88 題",
+   "stem": "上市證券標購底價，以標購當日開盤競價基準上下之多少幅度為限？",
+   "opts": [
+    "7%",
+    "10%",
+    "15%",
+    "無限制"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考標購底價的幅度。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>標購底價以標購當日開盤競價基準上下 15% 為限，比一般漲跌幅 10% 寬。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.586 第 89 題",
+   "label": "書 p.586 第 89 題",
+   "stem": "參加上市證券標購競賣之證券商，其每一張賣出申報單之數量：",
+   "opts": [
+    "不得超過十萬股",
+    "不得超過十二萬股",
+    "不得超過二十萬股",
+    "不受限制"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考標購競賣的申報數量限制。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>標購申報數量須合於交易單位或其整倍數，但不受一般委託每筆五百交易單位的限制，故每張申報單不受限制。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.586 第 90 題",
+   "label": "書 p.586 第 90 題",
+   "stem": "有關零股交易敘述，以下何者正確？",
+   "opts": [
+    "只可在盤後進行申報",
+    "申報時應以市價為之",
+    "變更買賣申報時，都不須撤銷原買賣申報",
+    "應以限價為之，且限當日有效"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考零股交易的申報方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>零股申報須以限價為之，且限當日有效，所以不能用市價。盤中與盤後都可申報。變更申報時，除減少數量外，要先撤銷原申報再重報。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>零股只能限價、當日有效；盤中盤後都可以申報。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.586 第 91 題",
+   "label": "書 p.586 第 91 題",
+   "stem": "上市有價證券零股交易盤後買賣之申報時間為何？",
+   "opts": [
+    "13:40~14:30",
+    "13:00~14:00",
+    "14:30~15:00",
+    "9:00~13:00"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考零股盤後申報時間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>零股申報時間是盤中 9:00 至 13:30，盤後 13:40 至 14:30。題目問盤後，故為 13:40 至 14:30。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.586 第 92 題",
+   "label": "書 p.586 第 92 題",
+   "stem": "下列有關證券零股交易買賣之敘述何者錯誤？",
+   "opts": [
+    "委託人需開立集保帳戶始得買賣",
+    "僅能在盤後交易",
+    "盤中以集合競價撮合成交",
+    "申報截止前會揭示未成交最高買進及最低賣出之價格"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考零股交易的特性，問何者錯誤。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>零股盤中 9:00 至 13:30 及盤後 13:40 至 14:30 都可申報，不是只能盤後，（2）錯。其餘：需開集保帳戶、集合競價撮合、截止前 5 分鐘揭示未成交最高買價與最低賣價，都正確。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.587 第 93 題",
+   "label": "書 p.587 第 93 題",
+   "stem": "目前電子下單進行盤中零股買賣時，撮合的間隔時間為：",
+   "opts": [
+    "1 秒",
+    "3 秒",
+    "5 秒",
+    "10 秒"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考盤中零股撮合間隔。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>零股自 9:10 起，每五秒以集合競價撮合一次。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.587 第 94 題",
+   "label": "書 p.587 第 94 題",
+   "stem": "盤中零股交易第一次撮合時間為？",
+   "opts": [
+    "09:00",
+    "09:05",
+    "09:10",
+    "09:30"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考盤中零股第一次撮合時間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>盤中零股自上午 9:10 起才開始撮合，之後每五秒一次。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>9:00 開始可申報，9:10 才第一次撮合。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.587 第 95 題",
+   "label": "書 p.587 第 95 題",
+   "stem": "零股交易之買賣，對證交所有應付有價證券者，應於成交日後何時前，辦理交割？",
+   "opts": [
+    "第一個營業日中午十二時前",
+    "第一個營業日下午三時三十分前",
+    "第二個營業日上午十時前",
+    "第二個營業日中午十二時前"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考零股交易應付證券的交割時限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>零股與普通交易一併交割，有應付有價證券者，應於成交日後第二營業日上午十時前辦理劃撥。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.587 第 96 題",
+   "label": "書 p.587 第 96 題",
+   "stem": "依證交所之規定，所謂「鉅額證券買賣」，係指申報單一上市證券數量達多少交易單位以上者？",
+   "opts": [
+    "一百交易單位",
+    "五百交易單位",
+    "一千交易單位",
+    "五千交易單位"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考鉅額買賣的數量門檻。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>單一證券申報數量達五百交易單位以上，即為鉅額買賣（五百交易單位等於五十萬股）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.587 第 97 題",
+   "label": "書 p.587 第 97 題",
+   "stem": "上市股票鉅額買賣之交易方式為：",
+   "opts": [
+    "採集合競價方式",
+    "一律以開盤價為計價標準",
+    "採個別議價方式",
+    "以逐筆交易或配對交易為限"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考鉅額買賣的交易方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>鉅額買賣只能採逐筆交易或配對交易，不採集合競價，也不是議價或一律開盤價。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.588 第 98 題",
+   "label": "書 p.588 第 98 題",
+   "stem": "某營業員接到客戶鉅額買進委託，要以參考基準價格下兩檔買進某電子股 500 張，若參考基準價格為 50 元，營業員應填寫之委託報價為：",
+   "opts": [
+    "49 元",
+    "49.8 元",
+    "49.9 元",
+    "49.98 元"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考鉅額買賣價格的申報單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>鉅額買賣價格升降單位為 0.01 元，不限一般股票的檔位。「下兩檔」是指兩個 0.01 元，即 50 減 0.02 為 49.98 元。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>鉅額一檔是 0.01 元，不是一般股價級距。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.588 第 99 題",
+   "label": "書 p.588 第 99 題",
+   "stem": "下列何者不在鉅額逐筆交易之交易時段？",
+   "opts": [
+    "8:00~9:00",
+    "9:30~9:50",
+    "11:30~11:50",
+    "15:00~17:00"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考鉅額逐筆交易的時段。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>鉅額逐筆交易時間為 9:00 至 17:00。8:00 至 9:00 不在內，故選（1）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.588 第 100 題",
+   "label": "書 p.588 第 100 題",
+   "stem": "關於鉅額配對交易之成交資料公告，下列何者正確？",
+   "opts": [
+    "即時經由交易資訊揭示系統公告",
+    "開市前之成交資料於開市前公告之",
+    "收盤後統一公告",
+    "毋須公告"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考鉅額配對交易成交資料的公告。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>成交資料即時經由交易資訊揭示系統公告。只有開市前的成交資料，要等開市後才公告。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.588 第 101 題",
+   "label": "書 p.588 第 101 題",
+   "stem": "有價證券借貸之交易型態不包括下列何者？",
+   "opts": [
+    "定價交易",
+    "配對交易",
+    "競價交易",
+    "議借交易"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考有價證券借貸的交易型態。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>借貸交易型態有定價、競價、議借三種，沒有配對交易。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>配對交易是鉅額買賣的方式，不是借貸型態。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.588 第 102 題",
+   "label": "書 p.588 第 102 題",
+   "stem": "有價證券借貸之競價交易，其升降單位為：",
+   "opts": [
+    "0.1%",
+    "0.3%",
+    "0.5%",
+    "1%"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考借貸競價交易的升降單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>競價交易最高年利率 16% 以下，以 0.1% 為升降單位。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>議借升降單位是 0.01%，競價是 0.1%。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.588 第 103 題",
+   "label": "書 p.588 第 103 題",
+   "stem": "有價證券借貸之議借交易，其升降單位為：",
+   "opts": [
+    "0.01%",
+    "0.1%",
+    "0.05%",
+    "0.3%"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考借貸議借交易的升降單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>議借交易最高年利率 16% 以下，以千分之 0.1，即 0.01% 為升降單位，費率與條件由雙方自行議定。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>議借 0.01%，競價 0.1%。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.589 第 104 題",
+   "label": "書 p.589 第 104 題",
+   "stem": "有價證券借貸期間，自借貸交易成交日起算，原則上不得超過：",
+   "opts": [
+    "一個月",
+    "三個月",
+    "六個月",
+    "一年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考有價證券借貸期間上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>借貸期間自成交日起算，最長不得超過六個月。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.589 第 105 題",
+   "label": "書 p.589 第 105 題",
+   "stem": "有價證券借貸規定，出借費率以不超過該種有價證券收盤價格多少為限？",
+   "opts": [
+    "10%",
+    "7%",
+    "5%",
+    "2%"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考出借費率上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>出借費率以不超過該種有價證券收盤價格的 7% 為限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.589 第 106 題",
+   "label": "書 p.589 第 106 題",
+   "stem": "標借證券之最高標借單價，以標借申請日開盤競價基準多少為限？",
+   "opts": [
+    "1.425‰",
+    "3%",
+    "5%",
+    "7%"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考標借證券的最高標借單價。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>最高標借單價以標借申請日開盤競價基準的 7% 為限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.589 第 107 題",
+   "label": "書 p.589 第 107 題",
+   "stem": "關於證券商辦理有價證券出借業務之借券之費率，下列何者為非？",
+   "opts": [
+    "年利率最高上限為 20%",
+    "0.01%為升降單位",
+    "證券商與客戶自行議定成交費率",
+    "借券費用之計算及收取方式載明於契約中"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考券商辦理出借的費率，問何者為非。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>券商與客戶依年利率 16% 以下、0.01% 為升降單位自行議定費率，費用計算方式載明於契約。年利率上限是 16%，不是 20%，（1）錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.589 第 108 題",
+   "label": "書 p.589 第 108 題",
+   "stem": "以下何者不是目前證券商可以接受的有價證券買賣委託方式？",
+   "opts": [
+    "全權委託",
+    "委託人之書面委託",
+    "網際網路",
+    "當面委託"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考經紀商可接受的委託方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>可接受書信、電報、電話、電子式交易（含網際網路）或當面委託。全權委託不是可接受的委託方式。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.590 第 109 題",
+   "label": "書 p.590 第 109 題",
+   "stem": "證券經紀商應於每月底編製對帳單，至遲於何時前分送客戶查對？",
+   "opts": [
+    "次月 7 日前",
+    "次月 10 日前",
+    "次月 12 日前",
+    "次月 15 日前"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考經紀商對帳單的寄送期限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>每月底編製對帳單，於次月十日前分送委託人查對。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.590 第 110 題",
+   "label": "書 p.590 第 110 題",
+   "stem": "證券經紀商受託買賣，於成交後應於何時通知客戶？",
+   "opts": [
+    "成交當日",
+    "成交次營業日以前",
+    "成交次二營業日以前",
+    "無須通知"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考成交後通知客戶的時間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>成交後列印成交回報單，並製作買賣報告書，於成交當日通知委託人。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.590 第 111 題",
+   "label": "書 p.590 第 111 題",
+   "stem": "證券經紀商接受普通交割之買賣委託，應於委辦時，或成交日後第二營業日何時前，向委託人收取買進證券之價金或賣出之證券？",
+   "opts": [
+    "下午二時",
+    "下午一時三十分",
+    "上午十時",
+    "上午九時"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考普通交割向客戶收取價金或證券的時限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>委辦時，或成交日後第二營業日上午十時前，向委託人收取買進價金或賣出證券。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.590 第 112 題",
+   "label": "書 p.590 第 112 題",
+   "stem": "委託人不按期履行交割代價或交割證券者，即為違約，證券商得收取之違約金上限相當成交金額之多少比例？",
+   "opts": [
+    "1%",
+    "3%",
+    "5%",
+    "7%"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考委託人違約時違約金上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>委託人不按期履行交割即為違約，券商得以相當成交金額 7% 為上限收取違約金。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.590 第 113 題",
+   "label": "書 p.590 第 113 題",
+   "stem": "下列何種證券商應向證交所繳存交割結算基金？",
+   "opts": [
+    "承銷商、自營商",
+    "自營商、經紀商",
+    "經紀商、承銷商",
+    "承銷商、自營商、經紀商"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考須繳存交割結算基金的券商。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證券經紀商與證券自營商，須依規定向證交所繳存交割結算基金，承銷商不用。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.591 第 114 題",
+   "label": "書 p.591 第 114 題",
+   "stem": "集中交易市場公債及公司債之申報買賣升降單位為：",
+   "opts": [
+    "一分",
+    "五分",
+    "一角",
+    "一元"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考公債及公司債的升降單位。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>公債與公司債申報買賣價格的升降單位為五分。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.591 第 115 題",
+   "label": "書 p.591 第 115 題",
+   "stem": "證交所外國債券交易價格之漲跌幅限制為何？",
+   "opts": [
+    "7%",
+    "5%",
+    "15%",
+    "無漲跌幅限制"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考外國債券交易的漲跌幅。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>外國債券交易價格無漲跌幅限制。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.591 第 116 題",
+   "label": "書 p.591 第 116 題",
+   "stem": "關於集中市場轉換公司債交易敘述，下列何者正確？",
+   "opts": [
+    "轉換公司債買賣一律為除息交易",
+    "成交日止賣方應得利息，由買方併同成交價金給賣方",
+    "成交日止買方支付予賣方應得利息之計算，以本期起息日算至成交日止，並按每日 30 天計算",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考集中市場轉換公司債的買賣規定。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>轉換公司債買賣一律為除息交易；賣方應得利息由買方連同價金給付；利息從本期起息日算至成交日，每月以 30 天計。三項都對，故選全部。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.591 第 117 題",
+   "label": "書 p.591 第 117 題",
+   "stem": "集中交易市場轉換公司債每日市價之升降幅度為：",
+   "opts": [
+    "1%",
+    "7%",
+    "10%",
+    "一律不予限制"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考轉換公司債每日升降幅度。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>轉換公司債每日升降幅度比照股票，為 10%。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.591 第 118 題",
+   "label": "書 p.591 第 118 題",
+   "stem": "證交所有價證券普通交割之買賣，應於何日辦理交割？",
+   "opts": [
+    "成交日後第二營業日",
+    "成交日後第一營業日",
+    "成交日當日",
+    "買賣當下即辦理交割"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考普通交割日。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>普通交割於成交日後第二營業日辦理，也就是 T+2。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.591 第 119 題",
+   "label": "書 p.591 第 119 題",
+   "stem": "證券集中市場交割作業目前由下列哪一機構負責統籌收付股票？",
+   "opts": [
+    "臺灣集中保管結算所",
+    "證交所",
+    "證券金融公司",
+    "綜合證券商"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考集中市場股票收付由誰統籌。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>成交證券的收付作業，證交所委由證券集中保管事業，即臺灣集中保管結算所辦理。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.592 第 120 題",
+   "label": "書 p.592 第 120 題",
+   "stem": "證券商依規定向證交所繳存交割結算基金，可用以下何者繳存？",
+   "opts": [
+    "股票",
+    "現金",
+    "債券",
+    "選項（1）（2）（3）任一皆可"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考交割結算基金的繳存方式。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>券商繳存交割結算基金，以現金為限，不能用股票或債券。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.592 第 121 題",
+   "label": "書 p.592 第 121 題",
+   "stem": "證交所應將提存所賠償準備金超過新臺幣十億元部分，繼續提列特別基金，以多少元為上限？",
+   "opts": [
+    "5 億元",
+    "10 億元",
+    "15 億元",
+    "20 億元"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考賠償準備金超過十億元後的特別基金上限。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>賠償準備金超過新臺幣十億元的部分，繼續提列特別基金，以二十億元為上限。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.592 第 122 題",
+   "label": "書 p.592 第 122 題",
+   "stem": "證券商自營部門與經紀部門之有價證券結算交割作業應：",
+   "opts": [
+    "不論是否為同一種證券均得互相流通",
+    "不論是否為同一種證券均應劃分清楚",
+    "若為同一種證券則互相流通，不同證券則劃分清楚",
+    "若為同一種證券則劃分清楚，不同證券則互相流通"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考自營與經紀部門的結算交割作業。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>券商自營部門與經紀部門的結算交割作業應劃分清楚，不論是不是同一種證券都不能互相流通。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.592 第 123 題",
+   "label": "書 p.592 第 123 題",
+   "stem": "證交所於每日收盤後，即分析有價證券之交易，發現有異常情形，即公告其下列何種交易資訊？",
+   "opts": [
+    "漲跌幅度、本益比",
+    "股價淨值比、券資比",
+    "溢折價百分比、借券賣出數量",
+    "選項（1）（2）（3）皆是"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考收盤後異常交易公告的資訊項目。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>證交所公告的交易資訊包括漲跌幅度、成交量、週轉率、集中度、本益比、股價淨值比、券資比、溢折價百分比、借券賣出數量等。選項所列都在其中。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.592 第 124 題",
+   "label": "書 p.592 第 124 題",
+   "stem": "下列何者為證交所每日收盤後應分析其是否有異常情形，並公告其交易資訊之有價證券？",
+   "opts": [
+    "上市股票",
+    "外國債券",
+    "政府債券",
+    "普通公司債"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考收盤後分析異常的對象。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>分析對象為上市有價證券，但不含外國債券、政府債券、普通公司債。選項中只有上市股票符合。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.593 第 125 題",
+   "label": "書 p.593 第 125 題",
+   "stem": "集中市場有價證券之交易，連續幾個營業日經發布注意交易資訊者，證交所即發布為處置之有價證券？",
+   "opts": [
+    "2 個",
+    "3 個",
+    "4 個",
+    "5 個"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考處置有價證券的連續營業日條件。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>連續五個營業日經發布注意交易資訊者，證交所即發布為處置證券。另有最近 10 日內 6 日、30 日內 12 日的條件。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.593 第 126 題",
+   "label": "書 p.593 第 126 題",
+   "stem": "經證交所列為變更交易方法之處置證券，採人工管制之撮合終端機執行撮合作業，該撮合作業約幾分鐘撮合一次？",
+   "opts": [
+    "1 分鐘",
+    "3 分鐘",
+    "5 分鐘",
+    "10 分鐘"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考變更交易方法的撮合頻率。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>處置證券以人工管制撮合，一般約每 5 分鐘撮合一次，變更交易方法的約每 10 分鐘一次。本題為變更交易方法，故 10 分鐘。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>一般處置約 5 分鐘，變更交易方法約 10 分鐘。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.593 第 127 題",
+   "label": "書 p.593 第 127 題",
+   "stem": "證券集中交易市場宣布有價證券停止交易或停市時，以下列何者作為當日收盤價格？",
+   "opts": [
+    "宣布停止交易或停市時，故障前最後一筆成交價格",
+    "開盤價",
+    "平均價",
+    "前一營業日收盤價格"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考停止交易或停市時的收盤價。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>宣布停止交易或停市時，以故障前最後一筆成交價格作為當日收盤價。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.593 第 128 題",
+   "label": "書 p.593 第 128 題",
+   "stem": "下列關於推介股票何者錯誤？",
+   "opts": [
+    "證券商兼營自營或承銷業務者，應維持推介業務之獨立性",
+    "證券商應訂定防範利益衝突之內部控制制度",
+    "券商進行安定操作之股票不得為推介之標的",
+    "券商可以推介其未處理完竣之包銷的股票"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考推介股票的限制，問何者錯誤。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>券商須維持推介獨立性、訂防範利益衝突的內控，安定操作的股票不得推介。包銷取得的證券在處理完竣前，經紀部門不得推介買進，（4）錯。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.593 第 129 題",
+   "label": "書 p.593 第 129 題",
+   "stem": "有價證券集中交易市場如遇偶發事故宣布暫停交易，在宣布前已成交之買賣應如何處理？",
+   "opts": [
+    "無效",
+    "仍屬有效",
+    "按當時委託數量比例重新撮合成交",
+    "視個案狀況決定有效與否"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考偶發事故暫停交易前的成交效力。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>市場遇偶發事故宣布暫停交易，宣布前已成交的買賣仍屬有效。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.594 第 130 題",
+   "label": "書 p.594 第 130 題",
+   "stem": "曾因證券交易違背契約未結案，或因偽造上市有價證券案件經法院諭知有罪判決確定須滿幾年始得再行開戶買賣上市證券？",
+   "opts": [
+    "二年",
+    "三年",
+    "五年",
+    "七年"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考違約或偽造案件的限制期間。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>因交易違背契約未結案，或因違法、偽造上市證券案經判有罪確定，須滿五年才能再開戶買賣。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.594 第 131 題",
+   "label": "書 p.594 第 131 題",
+   "stem": "集中交易市場之證券商若發生在場外私相抵算或對敲買賣或未經主管機關許可買賣非在證交所上市證券者，最重得為如何之處分？",
+   "opts": [
+    "暫停一年集中市場之買賣",
+    "停止其二個月以上集中市場之買賣",
+    "終止使用市場契約",
+    "追繳保證金"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考場外私相抵算或對敲的最重處分。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>券商場外私相抵算、對敲或未經許可買賣非上市證券，證交所得限制、停止買賣，最重可終止使用市場契約。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.594 第 132 題",
+   "label": "書 p.594 第 132 題",
+   "stem": "逐筆交易制度中，若委託不能全部成交時，則全數取消不予成交，此委託方式為：",
+   "opts": [
+    "ROD",
+    "IOC",
+    "FOK",
+    "ICO"
+   ],
+   "ans": 3,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考逐筆交易的委託類型。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>FOK 是立即全部成交，否則全數取消。題目「不能全部成交就全數取消」符合 FOK。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （3）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>ROD 當日有效；IOC 立即成交，成交不完的部分取消；FOK 要全部成交，否則全取消。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.594 第 133 題",
+   "label": "書 p.594 第 133 題",
+   "stem": "逐筆交易制度中，下列何種委託方式為委託單在當日沒有成交或投資人自行撤銷之前，委託單會留存在委託簿中，直至當日收盤仍未成交，該筆委託單則視為無效單？",
+   "opts": [
+    "ROD",
+    "IOC",
+    "FOK",
+    "ICO"
+   ],
+   "ans": 1,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考逐筆交易的委託類型。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>ROD 是當日有效單，沒成交會留在委託簿，收盤仍未成交即失效。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （1）。</span><span class=\"why-sec tipbox\"><span class=\"why-h\">易混淆</span>ROD 留簿到收盤；IOC、FOK 都是立即成交否則取消。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.595 第 134 題",
+   "label": "書 p.595 第 134 題",
+   "stem": "逐筆交易後，只有以下何種委託方式，可能會觸發瞬間價格穩定措施？",
+   "opts": [
+    "市價ROD",
+    "限價ROD",
+    "市價FOK",
+    "限價FOK"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考瞬間價格穩定措施。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>只有限價 ROD 可能觸發：未達標準部分先成交，其餘進入措施，2 分鐘後以集合競價撮合。其他委託超出區間的部分自動取消。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": false
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.595 第 135 題",
+   "label": "書 p.595 第 135 題",
+   "stem": "臺灣創新板漲跌幅限制為（除上市首5個交易日外）：",
+   "opts": [
+    "7%",
+    "10%",
+    "20%",
+    "無漲跌幅限制"
+   ],
+   "ans": 2,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考創新板漲跌幅。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>創新板上市首 5 個交易日不設漲跌幅，之後為 10%。題目已排除首 5 日。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
+   "calc": true
+  },
+  {
+   "id": "bank-reg/b09-exchange:書 p.595 第 136 題",
+   "label": "書 p.595 第 136 題",
+   "stem": "以下哪項「非」創新板公司上市後，主辦承銷商持續協助法遵作業之職責範圍？",
+   "opts": [
+    "每年實地訪察委任公司重要營業據點或子公司",
+    "協助委任公司在中華民國境內辦理法人說明會",
+    "重大訊息記者會前提供諮詢建議",
+    "協助編製財務預測"
+   ],
+   "ans": 4,
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>考創新板主辦承銷商的法遵協助範圍，問何者非。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>範圍包括每年實地訪察、協助辦理法人說明會、重大訊息記者會前提供諮詢建議。協助編製財務預測不在其中。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "calc": false
+  }
+ ],
+ "examples": []
+}

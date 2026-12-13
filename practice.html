@@ -373,6 +373,53 @@
 
         var state = null;
         var cur = 0;
+
+        // 測驗進行中的狀態存在 localStorage，離開頁面再回來可以接續。
+        // 只存題目來源（章節網址＋題號）和作答紀錄，不存整份 HTML，
+        // 避免「全部」題數時塞爆 Safari 的 localStorage、連帶讓錯題本存不進去。
+        var RUN_KEY = "gy-quiz-run";
+        function saveRun() {
+          if (!state || state.finished || !state.ids) return;
+          var picks = [];
+          var ans = "";
+          allQs().forEach(function (q) {
+            var opts = q.querySelectorAll(".opt");
+            var p = -1;
+            opts.forEach(function (o, k) {
+              if (o.classList.contains("picked")) p = k;
+            });
+            picks.push(p);
+            ans += q.classList.contains("answered") ? "1" : "0";
+          });
+          try {
+            localStorage.setItem(
+              RUN_KEY,
+              JSON.stringify({
+                v: 2,
+                exam: state.exam,
+                left: state.left,
+                cur: cur,
+                ids: state.ids,
+                picks: picks,
+                ans: ans,
+                at: Date.now(),
+              }),
+            );
+          } catch (e) {}
+        }
+        function clearRun() {
+          try {
+            localStorage.removeItem(RUN_KEY);
+          } catch (e) {}
+        }
+        function loadRun() {
+          try {
+            var r = JSON.parse(localStorage.getItem(RUN_KEY) || "null");
+            return r && r.v === 2 && r.ids && r.ids.length ? r : null;
+          } catch (e) {
+            return null;
+          }
+        }
         function allQs() {
           return $("quiz").querySelectorAll(".q-item");
         }
@@ -387,6 +434,7 @@
           $("prev").disabled = cur === 0;
           $("next").disabled = cur === qs.length - 1;
           updateChips();
+          saveRun();
           var top = $("status").getBoundingClientRect().top + window.scrollY - 60;
           window.scrollTo({ top: Math.max(top, 0), behavior: "smooth" });
         }
@@ -436,6 +484,7 @@
         function updateStatus() {
           var qs = $("quiz").querySelectorAll(".q-item");
           updateChips();
+          saveRun();
           var done, right;
           if (state.exam) {
             done = $("quiz").querySelectorAll(".opt.picked").length;
@@ -465,6 +514,23 @@
             sj0 === "c-regulations" || sj0 === "inv-fin" || sj0 === "chuye"
               ? "初業"
               : "高業";
+          renderItems(items, exam);
+          state = {
+            exam: exam,
+            total: items.length,
+            left: items.length * SEC_PER_Q,
+            ids: idsOf(items),
+          };
+          enterRun(0);
+        }
+
+        function idsOf(items) {
+          return items.map(function (it) {
+            return { u: it.ch.url, q: it.qno, s: it.ch.subj, t: it.ch.title };
+          });
+        }
+
+        function renderItems(items, exam) {
           var quiz = $("quiz");
           quiz.innerHTML = "";
           $("result").innerHTML = "";
@@ -493,11 +559,67 @@
             }
             quiz.appendChild(q);
           });
-          state = {
-            exam: exam,
-            total: items.length,
-            left: items.length * SEC_PER_Q,
-          };
+        }
+
+        // 依存下來的題目來源重新組出測驗，再把作答紀錄套回去
+        function restoreRun(run) {
+          var urls = [];
+          run.ids.forEach(function (id) {
+            if (urls.indexOf(id.u) === -1) urls.push(id.u);
+          });
+          return Promise.all(
+            urls.map(function (u) {
+              return fetchChapter({ url: u, subj: "", title: "" });
+            }),
+          ).then(function (lists) {
+            var map = {};
+            [].concat.apply([], lists).forEach(function (it) {
+              map[it.ch.url + "#" + it.qno] = it;
+            });
+            wrongItems().forEach(function (it) {
+              var k = it.ch.url + "#" + it.qno;
+              if (!map[k]) map[k] = it;
+            });
+            var items = [];
+            var picks = [];
+            var ans = [];
+            run.ids.forEach(function (id, i) {
+              var it = map[id.u + "#" + id.q];
+              if (!it) return;
+              items.push({
+                node: it.node,
+                ch: { url: id.u, subj: id.s, title: id.t },
+                qno: id.q,
+              });
+              picks.push(run.picks ? run.picks[i] : -1);
+              ans.push(run.ans ? run.ans.charAt(i) === "1" : false);
+            });
+            if (!items.length) {
+              clearRun();
+              $("panel").hidden = false;
+              updateInfo();
+              return;
+            }
+            renderItems(items, !!run.exam);
+            allQs().forEach(function (q, k) {
+              var opt = q.querySelectorAll(".opt")[picks[k]];
+              if (opt) opt.classList.add("picked");
+              if (ans[k]) q.classList.add("answered");
+            });
+            state = {
+              exam: !!run.exam,
+              total: items.length,
+              left: run.left,
+              ids: idsOf(items),
+            };
+            enterRun(Math.min(run.cur || 0, items.length - 1));
+          });
+        }
+
+        // 顯示測驗畫面（新開始或接續上次都走這裡）
+        function enterRun(startAt) {
+          var exam = state.exam;
+          var n = state.total;
           clearInterval(timerId);
           $("status").hidden = false;
           $("status").classList.remove("urgent");
@@ -508,21 +630,21 @@
               state.left -= 1;
               $("timer").textContent = fmtTime(Math.max(state.left, 0));
               $("status").classList.toggle("urgent", state.left <= 300);
+              if (state.left % 5 === 0) saveRun();
               if (state.left <= 0) submitExam();
             }, 1000);
           }
-          $("chips").innerHTML = items
-            .map(function (_, k) {
-              return '<button type="button" class="chip" data-i="' + k + '">' + (k + 1) + "</button>";
-            })
-            .join("");
+          var chipHtml = "";
+          for (var k = 0; k < n; k++)
+            chipHtml += '<button type="button" class="chip" data-i="' + k + '">' + (k + 1) + "</button>";
+          $("chips").innerHTML = chipHtml;
           $("panel").hidden = true;
           document.body.classList.add("quiz-running");
           $("qnav").hidden = false;
           $("qmap").hidden = false;
           $("qmap").open = false;
           cur = 0;
-          show(0);
+          show(startAt || 0);
           updateStatus();
         }
 
@@ -541,6 +663,8 @@
 
         function showResult() {
           clearInterval(timerId);
+          state.finished = true;
+          clearRun();
           var qs = $("quiz").querySelectorAll(".q-item");
           var right = $("quiz").querySelectorAll(".opt.picked.right").length;
           var blank = 0;
@@ -567,9 +691,11 @@
         }
 
         $("quiz").addEventListener("gy-graded", function () {
-          if (!state.exam) updateStatus();
+          if (state && !state.exam) updateStatus();
         });
-        $("quiz").addEventListener("gy-picked", updateStatus);
+        $("quiz").addEventListener("gy-picked", function () {
+          if (state) updateStatus();
+        });
         $("submit").addEventListener("click", function () {
           var left =
             $("quiz").querySelectorAll(".q-item").length -
@@ -580,7 +706,15 @@
         });
         $("start").addEventListener("click", start);
         $("reset").addEventListener("click", function () {
+          if (
+            state &&
+            !state.finished &&
+            !window.confirm("要放棄這次測驗、回到選題嗎？進度不會保留。")
+          )
+            return;
           clearInterval(timerId);
+          clearRun();
+          state = null;
           $("panel").hidden = false;
           document.body.classList.remove("quiz-running");
           $("panel").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -621,6 +755,29 @@
         var srcM = /[?&]src=(wrong|star|ws)/.exec(window.location.search);
         if (srcM) $("f-subj").value = srcM[1];
         loadSubject();
+
+        // 切到別的 App 或關掉分頁前先存一次
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) saveRun();
+        });
+        window.addEventListener("pagehide", saveRun);
+
+        // 有上次沒做完的測驗就直接接續（模擬考的倒數在離開期間會暫停）
+        var run = loadRun();
+        if (!run) {
+          // 舊版存的整份 HTML 很佔空間，直接清掉
+          try {
+            var old = JSON.parse(localStorage.getItem(RUN_KEY) || "null");
+            if (old && old.v !== 2) clearRun();
+          } catch (e) {
+            clearRun();
+          }
+        }
+        if (run) {
+          $("panel").hidden = true;
+          $("pool-info").textContent = "接續上次的測驗…";
+          restoreRun(run);
+        }
       })();
     </script>
   </body>

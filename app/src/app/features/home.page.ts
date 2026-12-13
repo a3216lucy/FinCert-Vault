@@ -37,6 +37,7 @@ import { RecordService } from '../core/record.service';
           <div class="chap-grid">
             <a class="chap-card" routerLink="/practice"><span class="num">PRACTICE</span>刷題・錯題・收藏</a>
             <a class="chap-card" routerLink="/page/memory-tips"><span class="num">TIPS</span>記憶技巧與口訣</a>
+            <a class="chap-card" routerLink="/page/formulas"><span class="num">FORMULAS</span>常用公式整理</a>
           </div>
         </section>
       }
@@ -53,6 +54,6 @@ export class HomePage implements OnInit {
     this.cat.getCatalog().subscribe((c) => (this.catalog = c));
   }
   subjectsOf(level: string) {
-    return (this.catalog?.subjects ?? []).filter((s) => s.level === level);
+    return (this.catalog?.subjects ?? []).filter((s) => s.level === level && s.chapters.some((c) => c.hasContent));
   }
 }

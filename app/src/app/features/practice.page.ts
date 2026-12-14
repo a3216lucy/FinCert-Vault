@@ -11,6 +11,8 @@ import { QuestionCardComponent } from '../shared/question-card.component';
 
 /** 高業各科考試時間（分鐘）：法規 60、投資學 60、財務分析 90；其餘預設 60 */
 const EXAM_MINUTES: Record<string, number> = { finance: 90, 'fin-extra': 90 };
+/** 作答進度暫存（離開頁面再回來可接續） */
+const RUN_KEY = 'gy-quiz-run';
 const CAT_TITLES: Record<string, string> = { reg: '初業錯題－法規與實務', inv: '初業錯題－投資學', fin: '初業錯題－財務分析' };
 
 interface SubjectOption {
@@ -104,9 +106,11 @@ export class PracticePage implements OnInit, OnDestroy {
       const sec = q.get('sec');
       this.sec = sec !== null && sec !== '' ? parseInt(sec, 10) : null;
       this.loadSubject(q.get('ch') || '');
+      this.restoreRun();
     });
   }
   ngOnDestroy(): void {
+    this.saveRun();
     clearInterval(this.timer);
     document.body.classList.remove('quiz-running');
   }
@@ -244,6 +248,74 @@ export class PracticePage implements OnInit, OnDestroy {
     return this.shuffle(out);
   }
 
+  // ---------- 作答進度暫存 ----------
+  private saveRun(): void {
+    try {
+      if (!this.running) return;
+      localStorage.setItem(
+        RUN_KEY,
+        JSON.stringify({
+          ids: this.items.map((it) => it.q.id),
+          picks: this.picks,
+          answered: this.answered,
+          cur: this.cur,
+          exam: this.exam,
+          subj: this.subj,
+          deadline: this.exam ? Date.now() + this.left * 1000 : 0,
+          finished: this.finished,
+        }),
+      );
+    } catch {
+      /* 空間不足或被封鎖時略過 */
+    }
+  }
+  private clearRun(): void {
+    try {
+      localStorage.removeItem(RUN_KEY);
+    } catch {
+      /* ignore */
+    }
+  }
+  private restoreRun(): void {
+    if (!this.catalog || this.running) return;
+    let st: any = null;
+    try {
+      st = JSON.parse(localStorage.getItem(RUN_KEY) || 'null');
+    } catch {
+      st = null;
+    }
+    if (!st || !Array.isArray(st.ids) || !st.ids.length) return;
+    this.cat.loadByIds(this.catalog, st.ids).subscribe((found) => {
+      const by = new Map(found.map((it) => [it.q.id, it]));
+      const items = (st.ids as string[]).map((id) => by.get(id)).filter((x): x is PoolItem => !!x);
+      if (items.length !== st.ids.length || this.running) {
+        this.clearRun();
+        return;
+      }
+      this.items = items;
+      this.picks = st.picks;
+      this.answered = st.answered;
+      this.cur = Math.min(st.cur ?? 0, items.length - 1);
+      this.subj = st.subj || this.subj;
+      this.exam = !!st.exam;
+      this.finished = !!st.finished;
+      this.reviewAll = false;
+      this.left = this.exam ? Math.round((st.deadline - Date.now()) / 1000) : 0;
+      this.running = true;
+      document.body.classList.add('quiz-running');
+      if (this.exam) {
+        if (this.left <= 0) {
+          this.submit();
+        } else {
+          this.timer = setInterval(() => {
+            this.left -= 1;
+            if (this.left <= 0) this.submit();
+          }, 1000);
+        }
+      }
+    });
+  }
+
   start(): void {
     const exam = this.mode === 'exam';
     const n = exam ? 50 : this.count;
@@ -276,11 +348,13 @@ export class PracticePage implements OnInit, OnDestroy {
     this.running = true;
     document.body.classList.add('quiz-running');
     window.scrollTo({ top: 0 });
+    this.saveRun();
   }
 
   reset(): void {
     clearInterval(this.timer);
     this.running = false;
+    this.clearRun();
     document.body.classList.remove('quiz-running');
     this.loadSubject(this.ch);
   }
@@ -300,11 +374,13 @@ export class PracticePage implements OnInit, OnDestroy {
     if (this.answered[i]) return;
     if (this.exam) {
       this.picks[i] = choice;
+      this.saveRun();
       return;
     }
     this.picks[i] = choice;
     this.grade(i);
     if (this.answered.every((a) => a)) this.finish();
+    this.saveRun();
   }
   private grade(i: number): void {
     this.answered[i] = true;
@@ -327,6 +403,7 @@ export class PracticePage implements OnInit, OnDestroy {
   private finish(): void {
     clearInterval(this.timer);
     this.finished = true;
+    this.saveRun();
   }
   get blankCount(): number {
     return this.picks.filter((p) => p === 0).length;
@@ -338,6 +415,7 @@ export class PracticePage implements OnInit, OnDestroy {
   go(i: number): void {
     this.cur = Math.max(0, Math.min(i, this.items.length - 1));
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.saveRun();
   }
   chipClass(i: number): string {
     let c = 'chip';

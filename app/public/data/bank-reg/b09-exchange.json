@@ -511,13 +511,13 @@
    "label": "書 p.573 第 37 題",
    "stem": "我國股市「開盤價」以何種方式決定及開盤時在同價位情況下，成交優先順序如何決定？",
    "opts": [
-    "採集合競價，同價位以電腦隨機排序決定",
     "採集合競價，同價位以時間決定",
+    "採集合競價，同價位以電腦隨機排序決定",
     "採逐筆交易，同價位以時間決定",
     "採逐筆交易，同價位以電腦隨機排序決定"
    ],
    "ans": 2,
-   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>開盤採集合競價，同價位的優先順序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>題庫答案：採集合競價，同價位以時間決定。</span><span class=\"why-sec\"><span class=\"why-h\">答案</span>（2）</span>",
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>開盤價採集合競價；開盤前輸入的同價位申報，以電腦隨機排序決定順序。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>開盤不是逐筆交易，先排除（3）（4）。開盤前收到的單一次撮合，不比先後，所以是電腦隨機排序；開盤後輸入的申報才依時間先後。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （2）。</span>",
    "calc": false
   },
   {
@@ -820,12 +820,12 @@
    "stem": "下列交易行為何者為證券商或其分支機構所禁止？",
    "opts": [
     "以全部或部分相同之上市證券之買入委託與賣出委託在場外私相抵算",
-    "與他證券商相互在場外為對敵之買賣",
+    "與他證券商相互在場外為對敲之買賣",
     "未經主管機關許可買賣未上市股票",
     "選項（1）（2）（3）皆是"
    ],
    "ans": 4,
-   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商禁止行為。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>不得在場外私相抵算買賣委託、與他證券商在場外對敵買賣、未經許可買賣非在證交所上市的證券。三項皆禁止，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
+   "why": "<span class=\"why-sec\"><span class=\"why-h\">重點</span>證券商禁止行為。</span><span class=\"why-sec\"><span class=\"why-h\">怎麼選</span>不得在場外私相抵算買賣委託、與他證券商在場外對敲買賣、未經許可買賣非在證交所上市的證券。三項皆禁止，選（4）。</span><span class=\"why-sec ans\"><span class=\"why-h\">答案</span>選 （4）。</span>",
    "calc": false
   },
   {

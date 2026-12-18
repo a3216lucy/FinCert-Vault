@@ -30,10 +30,10 @@ const OPTIONS: SubjectOption[] = [
   { key: 'reg-extra', label: '補充題｜法規（官方沒有的題目）', group: '補充題' },
   { key: 'inv-extra', label: '補充題｜投資學（官方沒有的題目）', group: '補充題' },
   { key: 'fin-extra', label: '補充題｜財務分析（官方沒有的題目）', group: '補充題' },
-  { key: 'wrong', label: '待複習的錯題', group: '我的記錄（全部科目）' },
-  { key: 'star', label: '收藏的題目', group: '我的記錄（全部科目）' },
-  { key: 'ws', label: '錯題＋收藏', group: '我的記錄（全部科目）' },
-  { key: 'learned', label: '已學會的錯題（再複習一輪）', group: '我的記錄（全部科目）' },
+  { key: 'wrong', label: '待複習的錯題', group: '我的記錄' },
+  { key: 'star', label: '收藏的題目', group: '我的記錄' },
+  { key: 'ws', label: '錯題＋收藏', group: '我的記錄' },
+  { key: 'learned', label: '已學會的錯題（再複習一輪）', group: '我的記錄' },
 ];
 /** 科目選項 → 用到哪些科目、初業錯題分類 */
 const SUBJECT_MAP: Record<string, { sids: string[]; cats: string[] }> = {
@@ -55,7 +55,7 @@ const SUBJECT_MAP: Record<string, { sids: string[]; cats: string[] }> = {
   templateUrl: './practice.page.html',
 })
 export class PracticePage implements OnInit, OnDestroy {
-  groups = ['初業', '高業', '補充題', '我的記錄（全部科目）'];
+  groups = ['初業', '高業', '補充題', '我的記錄'];
   options = OPTIONS;
   catalog: Catalog | null = null;
 
@@ -69,7 +69,11 @@ export class PracticePage implements OnInit, OnDestroy {
   }
   order: 'random' | 'seq' = 'random';
   startAt = 1;
-  calcOnly = false;
+  /** 計算題篩選：'' 全部、only 只做、none 不含 */
+  calc: '' | 'only' | 'none' = '';
+  /** 錯題／收藏依科目分開做 */
+  recSub = '';
+  recGroups: { key: string; count: number }[] = [];
   newOnly = false;
   doubtOnly = false;
   sec: number | null = null;
@@ -89,7 +93,9 @@ export class PracticePage implements OnInit, OnDestroy {
   finished = false;
   reviewAll = false;
   private timer: any = null;
-  private touchX: number | null = null;
+  private touch: { x: number; y: number; at: number } | null = null;
+  /** 題號總覽展開時才產生按鈕（全部題目時有上千顆） */
+  mapOpen = false;
 
   constructor(
     private route: ActivatedRoute,
@@ -176,16 +182,40 @@ export class PracticePage implements OnInit, OnDestroy {
 
   private setPool(items: PoolItem[], preferCh: string): void {
     this.pool = items;
+    this.recGroups = [];
+    if (this.isRecordSubj) {
+      this.recGroups = ['投資學', '財務分析', '法規', '初業']
+        .map((key) => ({ key, count: items.filter((it) => this.groupOf(it) === key).length }))
+        .filter((g) => g.count > 0);
+      const hit = items.find((it) => it.subjectId + '/' + it.chapterId === preferCh);
+      if (hit) this.recSub = this.groupOf(hit);
+      if (!this.recGroups.some((g) => g.key === this.recSub)) this.recSub = this.recGroups[0]?.key ?? '';
+    }
+    this.buildChapters(preferCh);
+    this.loading = false;
+  }
+
+  private groupOf(it: PoolItem): string {
+    if (it.subjectId === 'invest' || it.subjectId === 'inv-extra') return '投資學';
+    if (it.subjectId === 'bank-fin' || it.subjectId === 'fin-extra') return '財務分析';
+    if (it.subjectId === 'bank-reg' || it.subjectId === 'reg-extra') return '法規';
+    return '初業';
+  }
+  private inRecSub(it: PoolItem): boolean {
+    return !this.isRecordSubj || this.groupOf(it) === this.recSub;
+  }
+  buildChapters(preferCh = ''): void {
     const seen = new Set<string>();
     this.chapterOptions = [];
-    items.forEach((it) => {
-      const key = it.subjectId + '/' + it.chapterId;
-      if (seen.has(key)) return;
-      seen.add(key);
-      this.chapterOptions.push({ key, label: (this.isRecordSubj ? it.subjectTitle + ' ' : '') + it.chapterTitle });
-    });
+    this.pool
+      .filter((it) => this.inRecSub(it))
+      .forEach((it) => {
+        const key = it.subjectId + '/' + it.chapterId;
+        if (seen.has(key)) return;
+        seen.add(key);
+        this.chapterOptions.push({ key, label: it.chapterTitle });
+      });
     this.ch = seen.has(preferCh) ? preferCh : '';
-    this.loading = false;
   }
 
   get filtered(): PoolItem[] {
@@ -194,7 +224,9 @@ export class PracticePage implements OnInit, OnDestroy {
       (it) =>
         (!this.ch || it.subjectId + '/' + it.chapterId === this.ch) &&
         (this.sec === null || it.q.sec?.n === this.sec) &&
-        (!(this.calcOnly || this.mode === 'num') || it.q.calc) &&
+        this.inRecSub(it) &&
+        (!(this.calc === 'only' || this.mode === 'num') || it.q.calc) &&
+        (this.calc !== 'none' || !it.q.calc) &&
         (!this.doubtOnly || !!it.q.doubt) &&
         (!this.newOnly || !seen[it.q.id]),
     );
@@ -352,6 +384,7 @@ export class PracticePage implements OnInit, OnDestroy {
   }
 
   reset(): void {
+    if (!this.finished && this.doneCount && !window.confirm('要放棄這次作答，回到設定畫面嗎？')) return;
     clearInterval(this.timer);
     this.running = false;
     this.clearRun();
@@ -425,16 +458,23 @@ export class PracticePage implements OnInit, OnDestroy {
     return c;
   }
 
+  /** 左右滑換題：要「快、長、幾乎水平」才算，避免上下捲動或點選項時誤觸 */
   @HostListener('touchstart', ['$event'])
   onTouchStart(e: TouchEvent): void {
-    this.touchX = this.running ? e.touches[0].clientX : null;
+    this.touch = null;
+    if (!this.running || e.touches.length !== 1) return;
+    const el = e.target as Element;
+    if (el.closest('button, a, summary, table, .tbl-wrap, .qtbl, .diagram-card, .quiz-nav, .quiz-map')) return;
+    this.touch = { x: e.touches[0].clientX, y: e.touches[0].clientY, at: e.timeStamp };
   }
   @HostListener('touchend', ['$event'])
   onTouchEnd(e: TouchEvent): void {
-    if (this.touchX === null || !this.running || this.reviewAll) return;
-    const dx = e.changedTouches[0].clientX - this.touchX;
-    this.touchX = null;
-    if (Math.abs(dx) < 70) return;
+    const from = this.touch;
+    this.touch = null;
+    if (!from || !this.running || this.reviewAll || e.touches.length) return;
+    const dx = e.changedTouches[0].clientX - from.x;
+    const dy = e.changedTouches[0].clientY - from.y;
+    if (Math.abs(dx) < 100 || Math.abs(dx) < Math.abs(dy) * 3 || e.timeStamp - from.at > 500) return;
     this.go(dx < 0 ? this.cur + 1 : this.cur - 1);
   }
 }

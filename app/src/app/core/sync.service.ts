@@ -23,6 +23,8 @@ export class SyncService {
   private unsubs: Unsubscribe[] = [];
   private sub?: Subscription;
   private uid: string | null = null;
+  private pushing = false;
+  private pushAgain = false;
 
   constructor(
     private auth: AuthService,
@@ -64,6 +66,7 @@ export class SyncService {
       this.set('error', e?.code === 'permission-denied' ? '雲端沒有權限：請到 Firebase 貼上 firestore.rules 的規則' : e?.message || '同步失敗');
 
     // 雲端 → 本機
+    let first = true;
     this.unsubs.push(
       onSnapshot(
         collection(fb.db, `users/${uid}/finQ`),
@@ -74,7 +77,11 @@ export class SyncService {
               this.rec.mergeRemoteRecords((c.doc.data() as any).records || {});
             });
           });
-          this.push(); // 第一次登入時，把本機已有的記錄傳上去
+          // 只在第一次登入時把本機已有的記錄傳上去；之後的快照包含自己剛寫的資料，再傳會一直重複寫入
+          if (first) {
+            first = false;
+            this.push();
+          }
         },
         fail,
       ),
@@ -106,6 +113,11 @@ export class SyncService {
   async push(): Promise<void> {
     const fb = getFb();
     if (!fb || !this.uid) return;
+    if (this.pushing) {
+      this.pushAgain = true;
+      return;
+    }
+    this.pushing = true;
     const since = this.lastPush();
     const byChapter = this.rec.recordsSince(since);
     const keys = Object.keys(byChapter);
@@ -122,6 +134,12 @@ export class SyncService {
       this.set('ok');
     } catch (e: any) {
       this.set('error', e?.code === 'permission-denied' ? '雲端沒有權限：請到 Firebase 貼上 firestore.rules 的規則' : e?.message || '同步失敗');
+    } finally {
+      this.pushing = false;
+      if (this.pushAgain) {
+        this.pushAgain = false;
+        this.push();
+      }
     }
   }
 

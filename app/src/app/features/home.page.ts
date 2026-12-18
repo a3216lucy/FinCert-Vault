@@ -35,6 +35,9 @@ import { RecordService } from '../core/record.service';
         <section class="home-group">
           <h2>考前速記</h2>
           <div class="chap-grid">
+            @if (resume) {
+              <a class="chap-card" routerLink="/practice"><span class="num">{{ resume }}</span>繼續上次作答</a>
+            }
             <a class="chap-card" routerLink="/practice"><span class="num">PRACTICE</span>刷題・錯題・收藏</a>
             <a class="chap-card" routerLink="/page/memory-tips"><span class="num">TIPS</span>記憶技巧與口訣</a>
             <a class="chap-card" routerLink="/page/formulas"><span class="num">FORMULAS</span>常用公式整理</a>
@@ -46,11 +49,19 @@ import { RecordService } from '../core/record.service';
 })
 export class HomePage implements OnInit {
   catalog: Catalog | null = null;
+  /** 有做到一半的測驗時顯示「第幾題 / 共幾題」 */
+  resume = '';
   constructor(
     private cat: CatalogService,
     public rec: RecordService,
   ) {}
   ngOnInit(): void {
+    try {
+      const run = JSON.parse(localStorage.getItem('gy-quiz-run') || 'null');
+      if (run?.ids?.length && !run.finished) this.resume = `第 ${(run.cur ?? 0) + 1} / ${run.ids.length} 題`;
+    } catch {
+      /* 讀不到就不顯示 */
+    }
     this.cat.getCatalog().subscribe((c) => (this.catalog = c));
   }
   subjectsOf(level: string) {

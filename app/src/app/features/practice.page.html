@@ -21,6 +21,16 @@
               }
             </select>
           </label>
+        @if (isRecordSubj && recGroups.length) {
+          <label class="tool-field"
+            >分科
+            <select [(ngModel)]="recSub" (ngModelChange)="buildChapters(); sec = null">
+              @for (g of recGroups; track g.key) {
+                <option [value]="g.key">{{ g.key }}（{{ g.count }} 題）</option>
+              }
+            </select>
+          </label>
+        }
           <label class="tool-field"
             >方式
             <select [(ngModel)]="mode" (ngModelChange)="$event === 'exam' && (ch = ''); sec = null">
@@ -63,9 +73,14 @@
               <input type="number" min="1" [max]="filtered.length || 1" [(ngModel)]="startAt" />
             </label>
           }
-          <label class="tool-check"
-            ><input type="checkbox" [(ngModel)]="calcOnly" /> 只出計算／數字題</label
-          >
+          <label class="tool-field"
+          >計算題
+          <select [(ngModel)]="calc">
+            <option value="">不篩選</option>
+            <option value="only">只做計算／數字題</option>
+            <option value="none">不含計算／數字題</option>
+          </select>
+        </label>
           <label class="tool-check"
             ><input type="checkbox" [(ngModel)]="newOnly" /> 只出還沒做過的題目</label
           >
@@ -134,15 +149,17 @@
               下一題 →
             </button>
           </div>
-          <details class="quiz-map">
+          <details class="quiz-map" (toggle)="mapOpen = $any($event.target).open">
             <summary>題號總覽（點數字跳題）</summary>
-            <div class="chips">
-              @for (it of items; track $index) {
-                <button type="button" [class]="chipClass($index)" (click)="go($index)">
-                  {{ $index + 1 }}
-                </button>
-              }
-            </div>
+            @if (mapOpen) {
+              <div class="chips">
+                @for (it of items; track $index) {
+                  <button type="button" [class]="chipClass($index)" (click)="go($index)">
+                    {{ $index + 1 }}
+                  </button>
+                }
+              </div>
+            }
           </details>
         } @else if (reviewAll) {
           <div class="quiz">

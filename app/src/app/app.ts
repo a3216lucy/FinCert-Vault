@@ -1,4 +1,4 @@
-import { Component, HostListener, OnInit } from '@angular/core';
+import { Component, HostListener, NgZone, OnInit } from '@angular/core';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet, NavigationEnd } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
@@ -29,9 +29,18 @@ export class App implements OnInit {
   acctOpen = false;
   showTop = false;
 
-  @HostListener('window:scroll')
-  onScroll(): void {
-    this.showTop = window.scrollY > window.innerHeight * 0.8;
+  /** 捲動事件放在 Angular 外面聽：只有按鈕要顯示或隱藏時才重繪，省電 */
+  private watchScroll(): void {
+    this.zone.runOutsideAngular(() =>
+      window.addEventListener(
+        'scroll',
+        () => {
+          const show = window.scrollY > window.innerHeight * 0.8;
+          if (show !== this.showTop) this.zone.run(() => (this.showTop = show));
+        },
+        { passive: true },
+      ),
+    );
   }
 
   toTop(): void {
@@ -58,6 +67,7 @@ export class App implements OnInit {
   private index: SearchItem[] | null = null;
 
   constructor(
+    private zone: NgZone,
     private cat: CatalogService,
     private http: HttpClient,
     private router: Router,
@@ -66,6 +76,7 @@ export class App implements OnInit {
   ) {}
 
   ngOnInit(): void {
+    this.watchScroll();
     this.cat.getCatalog().subscribe((c) => (this.catalog = c));
     try {
       this.collapsed = false;

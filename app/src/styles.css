@@ -515,6 +515,9 @@ footer.page-footer{max-width:920px; margin:0 auto 50px; padding:20px 24px 0; bor
 }
 .q-star:hover{background:var(--jade-soft);}
 .q-star.on{color:var(--gold);}
+/* 刷題畫面：星號跟「第 N 題」同一列，離上方的「重新設定」遠一點 */
+.quiz-single .q-item{padding-top:30px;}
+.quiz-single .q-item .q-star{top:20px; right:-8px;}
 /* 備份區、清單分頁 */
 .wb-tabs{display:flex; gap:6px; flex-wrap:wrap; margin:6px 0 12px;}
 .wb-tabs .tool-btn{padding:5px 14px; font-size:13px;}

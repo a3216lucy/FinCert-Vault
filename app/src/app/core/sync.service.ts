@@ -1,6 +1,6 @@
 import { Injectable, NgZone } from '@angular/core';
 import { BehaviorSubject, Subscription } from 'rxjs';
-import { debounceTime } from 'rxjs/operators';
+import { auditTime } from 'rxjs/operators';
 import { Unsubscribe, collection, doc, onSnapshot, setDoc } from 'firebase/firestore';
 import { AuthService } from './auth.service';
 import { getFb } from './firebase';
@@ -25,6 +25,8 @@ export class SyncService {
   private uid: string | null = null;
   private pushing = false;
   private pushAgain = false;
+  /** 有還沒送上雲端的操作 */
+  private dirty = false;
 
   constructor(
     private auth: AuthService,
@@ -32,6 +34,10 @@ export class SyncService {
     private zone: NgZone,
   ) {
     this.auth.user$.subscribe((u) => (u ? this.start(u.uid) : this.stop()));
+    // 切到別的 app 或關掉分頁時，不等 30 秒，立刻送出
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden' && this.dirty) this.push();
+    });
   }
 
   private lastPush(): number {
@@ -96,8 +102,13 @@ export class SyncService {
         fail,
       ),
     );
-    // 本機 → 雲端（操作後 2 秒一起送出）
-    this.sub = this.rec.localChange$.pipe(debounceTime(2000)).subscribe(() => this.push());
+    // 本機 → 雲端（累積 30 秒一起送出，減少手機網路喚醒次數、省電）
+    this.sub = this.rec.localChange$.subscribe(() => (this.dirty = true));
+    this.sub.add(
+      this.rec.localChange$.pipe(auditTime(30000)).subscribe(() => {
+        if (this.dirty) this.push();
+      }),
+    );
   }
 
   private stop(): void {
@@ -118,6 +129,7 @@ export class SyncService {
       return;
     }
     this.pushing = true;
+    this.dirty = false;
     const since = this.lastPush();
     const byChapter = this.rec.recordsSince(since);
     const keys = Object.keys(byChapter);
@@ -133,6 +145,7 @@ export class SyncService {
       this.setLastPush(maxTs);
       this.set('ok');
     } catch (e: any) {
+      this.dirty = true;
       this.set('error', e?.code === 'permission-denied' ? '雲端沒有權限：請到 Firebase 貼上 firestore.rules 的規則' : e?.message || '同步失敗');
     } finally {
       this.pushing = false;
